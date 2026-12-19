@@ -176,7 +176,32 @@
     renderCard();
   }
 
+  const modeButtons = document.querySelectorAll('.mode-toggle');
+
+  function renderMode() {
+    const dark = document.documentElement.dataset.mode === 'dark';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#131722' : '#faf9f6';
+    for (const button of modeButtons) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.title = dark ? 'Chuyển sang nền sáng' : 'Chuyển sang nền tối';
+      button.textContent = dark ? '☀︎' : '☾';
+    }
+  }
+
+  function toggleMode() {
+    const root = document.documentElement;
+    root.dataset.mode = root.dataset.mode === 'dark' ? 'light' : 'dark';
+    renderMode();
+    try {
+      localStorage.setItem('study-n2-mode', root.dataset.mode);
+    } catch {
+      // The current page still works when storage is disabled.
+    }
+  }
+
   function setupEvents() {
+    renderMode();
+    for (const button of modeButtons) button.addEventListener('click', toggleMode);
     for (const button of document.querySelectorAll('[data-library]')) {
       button.addEventListener('click', () => selectLibrary(button.dataset.library));
     }
@@ -193,6 +218,7 @@
 
     document.addEventListener('keydown', event => {
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) return;
+      if (event.key === ' ' && event.target.closest?.('.mode-toggle')) return;
       if (event.key === 'ArrowLeft') {
         event.preventDefault();
         move(-1);

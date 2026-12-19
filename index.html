@@ -3,9 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0f1628">
-  <meta name="description" content="Học Kanji và từ vựng Tango N2 theo chương bằng flashcard.">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Học Kanji Master và Tango 2500 N2 theo chương bằng flashcard.">
   <title>Study N2 · Flashcards</title>
+  <script>
+    try {
+      document.documentElement.dataset.mode = localStorage.getItem('study-n2-mode') || 'light';
+    } catch {
+      document.documentElement.dataset.mode = 'light';
+    }
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script defer src="data/cards.js"></script>
   <script defer src="data/tango.js"></script>
@@ -17,10 +24,11 @@
       <div class="brand">
         <span class="brand-mark" aria-hidden="true"><i class="cat"><b></b></i></span>
         <div class="brand-name">Study <span>N2</span></div>
+        <button class="mode-toggle" type="button" aria-label="Chế độ tối" aria-pressed="false"></button>
       </div>
       <nav class="library-switch" aria-label="Chọn nội dung học">
-        <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji</button>
-        <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Từ vựng</button>
+        <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji Master</button>
+        <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Tango 2500</button>
         <button type="button" data-library="affixes" aria-pressed="false"><span lang="ja">＋</span> Phụ tố</button>
       </nav>
       <div class="sidebar-heading">
@@ -35,14 +43,15 @@
       <div class="mobile-brand">
         <span class="brand-mark" aria-hidden="true"><i class="cat"><b></b></i></span>
         <span class="brand-name">Study <span>N2</span></span>
+        <button class="mode-toggle" type="button" aria-label="Chế độ tối" aria-pressed="false"></button>
         <div class="mobile-picker">
           <label for="chapter-select">Chọn chủ đề</label>
           <select id="chapter-select"></select>
         </div>
       </div>
       <nav class="library-switch" aria-label="Chọn nội dung học">
-        <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji</button>
-        <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Từ vựng</button>
+        <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji Master</button>
+        <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Tango 2500</button>
         <button type="button" data-library="affixes" aria-pressed="false"><span lang="ja">＋</span> Phụ tố</button>
       </nav>
 
@@ -68,16 +77,6 @@
           <div id="flashcard" class="flashcard" role="button" tabindex="0" aria-label="Lật thẻ">
             <div class="card-inner">
               <div class="card-face card-front" id="front-face">
-                <div class="scenery" aria-hidden="true">
-                  <i class="moon"></i>
-                  <i class="stars"></i>
-                  <i class="fuji"></i>
-                  <i class="hills"></i>
-                  <i class="water"></i>
-                  <i class="shore"></i>
-                  <i class="gate"></i>
-                  <i class="cat"><b></b></i>
-                </div>
                 <div class="card-top"><span id="front-kind" class="card-type"></span><span id="front-page" class="source-page"></span></div>
                 <div class="front-content" lang="ja"><span id="front-term"></span></div>
                 <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật thẻ</span><span class="key-hint">Space</span></div>
