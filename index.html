@@ -15,7 +15,7 @@
   <div class="app">
     <aside class="sidebar" aria-label="Danh sách chương">
       <div class="brand">
-        <span class="brand-mark" lang="ja">漢</span>
+        <span class="brand-mark" aria-hidden="true"><i class="cat"><b></b></i></span>
         <div class="brand-name">Study <span>N2</span></div>
       </div>
       <nav class="library-switch" aria-label="Chọn nội dung học">
@@ -33,18 +33,19 @@
 
     <main class="main">
       <div class="mobile-brand">
-        <span class="brand-mark" lang="ja">漢</span>
+        <span class="brand-mark" aria-hidden="true"><i class="cat"><b></b></i></span>
         <span class="brand-name">Study <span>N2</span></span>
+        <div class="mobile-picker">
+          <label for="chapter-select">Chọn chủ đề</label>
+          <select id="chapter-select"></select>
+        </div>
       </div>
       <nav class="library-switch" aria-label="Chọn nội dung học">
         <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji</button>
         <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Từ vựng</button>
         <button type="button" data-library="affixes" aria-pressed="false"><span lang="ja">＋</span> Phụ tố</button>
       </nav>
-      <div class="mobile-picker">
-        <label for="chapter-select">Chương học</label>
-        <select id="chapter-select"></select>
-      </div>
+
 
       <div class="study">
         <header class="study-header">
@@ -67,6 +68,16 @@
           <div id="flashcard" class="flashcard" role="button" tabindex="0" aria-label="Lật thẻ">
             <div class="card-inner">
               <div class="card-face card-front" id="front-face">
+                <div class="scenery" aria-hidden="true">
+                  <i class="moon"></i>
+                  <i class="stars"></i>
+                  <i class="fuji"></i>
+                  <i class="hills"></i>
+                  <i class="water"></i>
+                  <i class="shore"></i>
+                  <i class="gate"></i>
+                  <i class="cat"><b></b></i>
+                </div>
                 <div class="card-top"><span id="front-kind" class="card-type"></span><span id="front-page" class="source-page"></span></div>
                 <div class="front-content" lang="ja"><span id="front-term"></span></div>
                 <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật thẻ</span><span class="key-hint">Space</span></div>

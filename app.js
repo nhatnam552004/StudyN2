@@ -74,6 +74,7 @@
   function selectLibrary(id) {
     if (!libraries[id]?.length) return;
     library = id;
+    document.body.dataset.theme = id;
     decks = libraries[id];
     for (const button of document.querySelectorAll('[data-library]')) {
       button.setAttribute('aria-pressed', String(button.dataset.library === id));
