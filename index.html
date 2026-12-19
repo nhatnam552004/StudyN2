@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f0f5ff">
+  <meta name="theme-color" content="#0f1628">
   <meta name="description" content="Học Kanji Master N2 theo chương bằng flashcard.">
   <title>Kanji Master N2 · Flashcards</title>
   <link rel="stylesheet" href="styles.css">
@@ -44,10 +44,10 @@
           </div>
           <div class="order-switch" role="group" aria-label="Thứ tự học">
             <button id="ordered" class="selected" type="button" aria-pressed="true">
-              <span aria-hidden="true">≡</span> Theo thứ tự
+              <span class="icon icon-list" aria-hidden="true"></span> Theo thứ tự
             </button>
             <button id="shuffled" type="button" aria-pressed="false">
-              <span aria-hidden="true">⤨</span> Trộn thẻ
+              <span class="icon icon-shuffle" aria-hidden="true"><i></i><i></i></span> Trộn thẻ
             </button>
           </div>
         </header>
@@ -58,7 +58,7 @@
               <div class="card-face card-front" id="front-face">
                 <div class="card-top"><span id="front-kind" class="card-type"></span><span id="front-page" class="source-page"></span></div>
                 <div class="front-content" lang="ja"><span id="front-term"></span></div>
-                <div class="card-bottom"><span class="flip-hint"><span class="flip-icon" aria-hidden="true">↻</span> Nhấn để lật thẻ</span><span class="key-hint">Space</span></div>
+                <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật thẻ</span><span class="key-hint">Space</span></div>
               </div>
               <div class="card-face card-back" id="back-face" aria-hidden="true">
                 <div class="card-top"><span class="card-type answer-label">Mặt sau</span><span id="back-page" class="source-page"></span></div>
@@ -70,21 +70,21 @@
                   <div id="back-context" class="context" lang="ja" hidden></div>
                   <div id="back-warning" class="warning" hidden>† Mục cần đối chiếu lại với sách.</div>
                 </div>
-                <div class="card-bottom"><span class="flip-hint"><span class="flip-icon" aria-hidden="true">↻</span> Nhấn để lật lại</span><span class="key-hint">Space</span></div>
+                <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật lại</span><span class="key-hint">Space</span></div>
               </div>
             </div>
           </div>
         </div>
 
         <div class="study-controls">
-          <button class="nav-button" id="prev" type="button" aria-label="Thẻ trước" title="Thẻ trước (←)">←</button>
+          <button class="nav-button" id="prev" type="button" aria-label="Thẻ trước" title="Thẻ trước (←)"><span class="icon icon-arrow icon-left" aria-hidden="true"></span></button>
           <div class="counter" aria-live="polite" aria-atomic="true"><strong id="current">1</strong><span>/</span><span id="total">1</span></div>
-          <button class="nav-button" id="next" type="button" aria-label="Thẻ tiếp theo" title="Thẻ tiếp theo (→)">→</button>
+          <button class="nav-button" id="next" type="button" aria-label="Thẻ tiếp theo" title="Thẻ tiếp theo (→)"><span class="icon icon-arrow" aria-hidden="true"></span></button>
         </div>
         <div id="progress" class="progress" role="progressbar" aria-label="Vị trí trong bộ thẻ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
         <div class="study-footer">
           <span class="keyboard-help"><kbd>←</kbd><kbd>→</kbd> Chuyển thẻ <span class="separator">·</span> <kbd>Space</kbd> Lật thẻ</span>
-          <button id="restart" class="restart" type="button">↻ Học lại từ đầu</button>
+          <button id="restart" class="restart" type="button"><span class="icon icon-refresh" aria-hidden="true"></span> Học lại từ đầu</button>
         </div>
       </div>
     </main>
