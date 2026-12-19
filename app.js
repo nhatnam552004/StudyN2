@@ -1,7 +1,13 @@
 (() => {
   'use strict';
 
-  const decks = window.KANJI_DECKS;
+  const libraries = {
+    kanji: window.KANJI_DECKS,
+    vocabulary: window.TANGO_DECKS.vocabulary,
+    affixes: window.TANGO_DECKS.affixes
+  };
+  let library = 'kanji';
+  let decks = libraries[library];
   const $ = id => document.getElementById(id);
   const chapterList = $('chapter-list');
   const chapterSelect = $('chapter-select');
@@ -28,10 +34,13 @@
   }
 
   function chapterCaption(item) {
+    if (library === 'affixes') return item.id.startsWith('v') ? 'Động từ đa nghĩa' : `Phụ tố ${item.id}`;
     return item.id === 'special' ? 'Phụ lục' : `Chương ${item.id}`;
   }
 
   function makeChapterButtons() {
+    chapterList.replaceChildren();
+    chapterSelect.replaceChildren();
     for (const item of decks) {
       const button = document.createElement('button');
       button.type = 'button';
@@ -40,7 +49,7 @@
 
       const index = document.createElement('span');
       index.className = 'chapter-index';
-      index.textContent = item.id === 'special' ? '読' : item.id.padStart(2, '0');
+      index.textContent = item.id === 'special' ? '読' : item.id.startsWith('v') ? '動' : item.id.padStart(2, '0');
 
       const description = document.createElement('span');
       const title = document.createElement('span');
@@ -60,6 +69,19 @@
       option.textContent = `${chapterCaption(item)} — ${item.title} (${item.cards.length} thẻ)`;
       chapterSelect.append(option);
     }
+  }
+
+  function selectLibrary(id) {
+    if (!libraries[id]?.length) return;
+    library = id;
+    decks = libraries[id];
+    for (const button of document.querySelectorAll('[data-library]')) {
+      button.setAttribute('aria-pressed', String(button.dataset.library === id));
+    }
+    makeChapterButtons();
+    $('deck-count').textContent = `${decks.length} chủ đề`;
+    $('total-cards').textContent = `${formatNumber(decks.reduce((sum, item) => sum + item.cards.length, 0))} thẻ`;
+    selectDeck(decks[0].id);
   }
 
   function updateChapter() {
@@ -123,9 +145,9 @@
     term.classList.toggle('medium', length >= 3 && length <= 7);
     term.classList.toggle('long', length > 7);
 
-    const kindLabels = { kanji: 'Hán tự', word: 'Từ vựng', special: 'Cách đọc đặc biệt' };
+    const kindLabels = { kanji: 'Hán tự', word: 'Từ vựng', special: 'Cách đọc đặc biệt', vocab: 'Từ vựng', affix: 'Từ mở rộng' };
     $('front-kind').textContent = kindLabels[card.kind] || 'Từ vựng';
-    const page = card.page ? `Trang ${card.page}` : '';
+    const page = card.page ? `Trang ${card.page}` : card.number ? `Mục ${card.number}` : '';
     $('front-page').textContent = page;
     $('back-page').textContent = page;
     $('back-term').textContent = card.term;
@@ -154,6 +176,9 @@
   }
 
   function setupEvents() {
+    for (const button of document.querySelectorAll('[data-library]')) {
+      button.addEventListener('click', () => selectLibrary(button.dataset.library));
+    }
     flashcard.addEventListener('click', () => setFlipped(!flipped));
     previousButton.addEventListener('click', () => move(-1));
     nextButton.addEventListener('click', () => move(1));
@@ -185,8 +210,6 @@
     return;
   }
 
-  makeChapterButtons();
-  $('total-cards').textContent = `${formatNumber(decks.reduce((sum, item) => sum + item.cards.length, 0))} thẻ`;
   setupEvents();
-  selectDeck(decks[0].id);
+  selectLibrary('kanji');
 })();

@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f1628">
-  <meta name="description" content="Học Kanji Master N2 theo chương bằng flashcard.">
-  <title>Kanji Master N2 · Flashcards</title>
+  <meta name="description" content="Học Kanji và từ vựng Tango N2 theo chương bằng flashcard.">
+  <title>Study N2 · Flashcards</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="data/cards.js"></script>
+  <script defer src="data/tango.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -15,11 +16,16 @@
     <aside class="sidebar" aria-label="Danh sách chương">
       <div class="brand">
         <span class="brand-mark" lang="ja">漢</span>
-        <div class="brand-name">Kanji Master <span>N2</span></div>
+        <div class="brand-name">Study <span>N2</span></div>
       </div>
+      <nav class="library-switch" aria-label="Chọn nội dung học">
+        <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji</button>
+        <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Từ vựng</button>
+        <button type="button" data-library="affixes" aria-pressed="false"><span lang="ja">＋</span> Phụ tố</button>
+      </nav>
       <div class="sidebar-heading">
         <h2>Chương học</h2>
-        <span>18 chương</span>
+        <span id="deck-count"></span>
       </div>
       <nav id="chapter-list" class="chapter-list" aria-label="Chọn chương"></nav>
       <div class="sidebar-footer"><span id="total-cards">3.259 thẻ</span><span>JLPT N2</span></div>
@@ -28,8 +34,13 @@
     <main class="main">
       <div class="mobile-brand">
         <span class="brand-mark" lang="ja">漢</span>
-        <span class="brand-name">Kanji Master <span>N2</span></span>
+        <span class="brand-name">Study <span>N2</span></span>
       </div>
+      <nav class="library-switch" aria-label="Chọn nội dung học">
+        <button type="button" data-library="kanji" aria-pressed="true"><span lang="ja">漢</span> Kanji</button>
+        <button type="button" data-library="vocabulary" aria-pressed="false"><span lang="ja">語</span> Từ vựng</button>
+        <button type="button" data-library="affixes" aria-pressed="false"><span lang="ja">＋</span> Phụ tố</button>
+      </nav>
       <div class="mobile-picker">
         <label for="chapter-select">Chương học</label>
         <select id="chapter-select"></select>
