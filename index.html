@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f5ff">
+  <meta name="description" content="Học Kanji Master N2 theo chương bằng flashcard.">
+  <title>Kanji Master N2 · Flashcards</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/cards.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Danh sách chương">
+      <div class="brand">
+        <span class="brand-mark" lang="ja">漢</span>
+        <div class="brand-name">Kanji Master <span>N2</span></div>
+      </div>
+      <div class="sidebar-heading">
+        <h2>Chương học</h2>
+        <span>18 chương</span>
+      </div>
+      <nav id="chapter-list" class="chapter-list" aria-label="Chọn chương"></nav>
+      <div class="sidebar-footer"><span id="total-cards">3.259 thẻ</span><span>JLPT N2</span></div>
+    </aside>
+
+    <main class="main">
+      <div class="mobile-brand">
+        <span class="brand-mark" lang="ja">漢</span>
+        <span class="brand-name">Kanji Master <span>N2</span></span>
+      </div>
+      <div class="mobile-picker">
+        <label for="chapter-select">Chương học</label>
+        <select id="chapter-select"></select>
+      </div>
+
+      <div class="study">
+        <header class="study-header">
+          <div class="chapter-heading">
+            <div id="chapter-number" class="eyebrow"></div>
+            <h1 id="chapter-title"></h1>
+            <p id="chapter-subtitle" class="chapter-subtitle"></p>
+          </div>
+          <div class="order-switch" role="group" aria-label="Thứ tự học">
+            <button id="ordered" class="selected" type="button" aria-pressed="true">
+              <span aria-hidden="true">≡</span> Theo thứ tự
+            </button>
+            <button id="shuffled" type="button" aria-pressed="false">
+              <span aria-hidden="true">⤨</span> Trộn thẻ
+            </button>
+          </div>
+        </header>
+
+        <div class="card-stage">
+          <div id="flashcard" class="flashcard" role="button" tabindex="0" aria-label="Lật thẻ">
+            <div class="card-inner">
+              <div class="card-face card-front" id="front-face">
+                <div class="card-top"><span id="front-kind" class="card-type"></span><span id="front-page" class="source-page"></span></div>
+                <div class="front-content" lang="ja"><span id="front-term"></span></div>
+                <div class="card-bottom"><span class="flip-hint"><span class="flip-icon" aria-hidden="true">↻</span> Nhấn để lật thẻ</span><span class="key-hint">Space</span></div>
+              </div>
+              <div class="card-face card-back" id="back-face" aria-hidden="true">
+                <div class="card-top"><span class="card-type answer-label">Mặt sau</span><span id="back-page" class="source-page"></span></div>
+                <div class="back-content">
+                  <div id="back-term" lang="ja" class="back-term"></div>
+                  <div id="back-han" class="han"></div>
+                  <div id="back-reading" lang="ja" class="hiragana"></div>
+                  <div id="back-meaning" class="meaning"></div>
+                  <div id="back-context" class="context" lang="ja" hidden></div>
+                  <div id="back-warning" class="warning" hidden>† Mục cần đối chiếu lại với sách.</div>
+                </div>
+                <div class="card-bottom"><span class="flip-hint"><span class="flip-icon" aria-hidden="true">↻</span> Nhấn để lật lại</span><span class="key-hint">Space</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="study-controls">
+          <button class="nav-button" id="prev" type="button" aria-label="Thẻ trước" title="Thẻ trước (←)">←</button>
+          <div class="counter" aria-live="polite" aria-atomic="true"><strong id="current">1</strong><span>/</span><span id="total">1</span></div>
+          <button class="nav-button" id="next" type="button" aria-label="Thẻ tiếp theo" title="Thẻ tiếp theo (→)">→</button>
+        </div>
+        <div id="progress" class="progress" role="progressbar" aria-label="Vị trí trong bộ thẻ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
+        <div class="study-footer">
+          <span class="keyboard-help"><kbd>←</kbd><kbd>→</kbd> Chuyển thẻ <span class="separator">·</span> <kbd>Space</kbd> Lật thẻ</span>
+          <button id="restart" class="restart" type="button">↻ Học lại từ đầu</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <noscript><p class="noscript">Bật JavaScript để học flashcard.</p></noscript>
+</body>
+</html>

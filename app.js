@@ -1,0 +1,192 @@
+(() => {
+  'use strict';
+
+  const decks = window.KANJI_DECKS;
+  const $ = id => document.getElementById(id);
+  const chapterList = $('chapter-list');
+  const chapterSelect = $('chapter-select');
+  const flashcard = $('flashcard');
+  const ordered = $('ordered');
+  const shuffled = $('shuffled');
+  const previousButton = $('prev');
+  const nextButton = $('next');
+  const formatNumber = number => new Intl.NumberFormat('vi-VN').format(number);
+
+  let deck = decks[0];
+  let cards = [];
+  let position = 0;
+  let randomOrder = false;
+  let flipped = false;
+
+  function shuffle(list) {
+    const result = [...list];
+    for (let i = result.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+  }
+
+  function chapterCaption(item) {
+    return item.id === 'special' ? 'Phụ lục' : `Chương ${item.id}`;
+  }
+
+  function makeChapterButtons() {
+    for (const item of decks) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'chapter-button';
+      button.dataset.id = item.id;
+
+      const index = document.createElement('span');
+      index.className = 'chapter-index';
+      index.textContent = item.id === 'special' ? '読' : item.id.padStart(2, '0');
+
+      const description = document.createElement('span');
+      const title = document.createElement('span');
+      title.className = 'chapter-name';
+      title.textContent = item.title;
+      const meta = document.createElement('span');
+      meta.className = 'chapter-meta';
+      meta.textContent = `${item.japanese} · ${formatNumber(item.cards.length)} thẻ`;
+
+      description.append(title, meta);
+      button.append(index, description);
+      button.addEventListener('click', () => selectDeck(item.id));
+      chapterList.append(button);
+
+      const option = document.createElement('option');
+      option.value = item.id;
+      option.textContent = `${chapterCaption(item)} — ${item.title} (${item.cards.length} thẻ)`;
+      chapterSelect.append(option);
+    }
+  }
+
+  function updateChapter() {
+    $('chapter-number').textContent = chapterCaption(deck);
+    $('chapter-title').textContent = deck.title;
+    $('chapter-subtitle').textContent = `${deck.japanese} · ${formatNumber(deck.cards.length)} thẻ ghi nhớ`;
+    chapterSelect.value = deck.id;
+    for (const button of chapterList.children) {
+      const active = button.dataset.id === deck.id;
+      button.classList.toggle('active', active);
+      if (active) button.setAttribute('aria-current', 'true');
+      else button.removeAttribute('aria-current');
+    }
+  }
+
+  function resetCards() {
+    cards = randomOrder ? shuffle(deck.cards) : [...deck.cards];
+    position = 0;
+    renderCard();
+  }
+
+  function selectDeck(id) {
+    const selected = decks.find(item => item.id === id);
+    if (!selected) return;
+    deck = selected;
+    updateChapter();
+    resetCards();
+  }
+
+  function setOrder(isRandom) {
+    randomOrder = isRandom;
+    ordered.classList.toggle('selected', !isRandom);
+    shuffled.classList.toggle('selected', isRandom);
+    ordered.setAttribute('aria-pressed', String(!isRandom));
+    shuffled.setAttribute('aria-pressed', String(isRandom));
+    resetCards();
+  }
+
+  function setFlipped(value, instant = false) {
+    flipped = value;
+    if (instant) flashcard.classList.add('instant');
+    flashcard.classList.toggle('flipped', value);
+    flashcard.setAttribute('aria-label', value ? 'Lật về mặt trước' : 'Lật thẻ để xem nghĩa');
+    $('front-face').setAttribute('aria-hidden', String(value));
+    $('back-face').setAttribute('aria-hidden', String(!value));
+    if (instant) {
+      // Reset orientation before the next card is drawn.
+      void flashcard.offsetWidth;
+      flashcard.classList.remove('instant');
+    }
+  }
+
+  function renderCard() {
+    const card = cards[position];
+    if (!card) return;
+    setFlipped(false, true);
+
+    const term = $('front-term');
+    term.textContent = card.term;
+    const length = [...card.term].length;
+    term.classList.toggle('medium', length >= 3 && length <= 7);
+    term.classList.toggle('long', length > 7);
+
+    const kindLabels = { kanji: 'Hán tự', word: 'Từ vựng', special: 'Cách đọc đặc biệt' };
+    $('front-kind').textContent = kindLabels[card.kind] || 'Từ vựng';
+    const page = card.page ? `Trang ${card.page}` : '';
+    $('front-page').textContent = page;
+    $('back-page').textContent = page;
+    $('back-term').textContent = card.term;
+    $('back-han').textContent = card.han;
+    $('back-reading').textContent = card.reading;
+    $('back-meaning').textContent = card.meaning;
+    $('back-context').textContent = card.context || '';
+    $('back-context').hidden = !card.context;
+    $('back-warning').hidden = !card.check;
+    $('back-face').querySelector('.back-content').scrollTop = 0;
+
+    $('current').textContent = formatNumber(position + 1);
+    $('total').textContent = formatNumber(cards.length);
+    previousButton.disabled = position === 0;
+    nextButton.disabled = position === cards.length - 1;
+    const percent = (position + 1) / cards.length * 100;
+    $('progress-fill').style.width = `${percent}%`;
+    $('progress').setAttribute('aria-valuenow', String(Math.round(percent)));
+  }
+
+  function move(change) {
+    const next = position + change;
+    if (next < 0 || next >= cards.length) return;
+    position = next;
+    renderCard();
+  }
+
+  function setupEvents() {
+    flashcard.addEventListener('click', () => setFlipped(!flipped));
+    previousButton.addEventListener('click', () => move(-1));
+    nextButton.addEventListener('click', () => move(1));
+    ordered.addEventListener('click', () => setOrder(false));
+    shuffled.addEventListener('click', () => setOrder(true));
+    $('restart').addEventListener('click', () => {
+      position = 0;
+      renderCard();
+    });
+    chapterSelect.addEventListener('change', event => selectDeck(event.target.value));
+
+    document.addEventListener('keydown', event => {
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) return;
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        move(-1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        move(1);
+      } else if (event.key === ' ' || (event.key === 'Enter' && event.target === flashcard)) {
+        event.preventDefault();
+        if (!event.repeat) setFlipped(!flipped);
+      }
+    });
+  }
+
+  if (!Array.isArray(decks) || !decks.length) {
+    $('chapter-title').textContent = 'Không tìm thấy dữ liệu';
+    return;
+  }
+
+  makeChapterButtons();
+  $('total-cards').textContent = `${formatNumber(decks.reduce((sum, item) => sum + item.cards.length, 0))} thẻ`;
+  setupEvents();
+  selectDeck(decks[0].id);
+})();
