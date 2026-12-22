@@ -139,6 +139,8 @@
     const card = cards[position];
     if (!card) return;
     setFlipped(false, true);
+    stopReading();
+    if (autoRead) readCard();
 
     const term = $('front-term');
     term.textContent = card.term;
@@ -174,6 +176,76 @@
     if (next < 0 || next >= cards.length) return;
     position = next;
     renderCard();
+  }
+
+  const speech = window.speechSynthesis;
+  const listen = $('listen');
+  const autoButton = $('auto-read');
+  const audioStatus = $('audio-status');
+  let activeSpeech = null;
+  let autoRead = false;
+
+  function stopReading() {
+    audioStatus.textContent = '';
+    if (!activeSpeech) return;
+    activeSpeech = null;
+    listen.classList.remove('playing');
+    speech.cancel();
+  }
+
+  function readCard() {
+    stopReading();
+    const card = cards[position];
+    const reading = card.reading.replace(/[・／/、]+/g, '、').replace(/[～〜-]/g, '');
+    const utterance = new SpeechSynthesisUtterance(/[ぁ-んァ-ヶ]/.test(reading) ? reading : card.term);
+    utterance.lang = 'ja-JP';
+    const voice = speech.getVoices().find(item => /^ja([-_]|$)/i.test(item.lang));
+    if (voice) utterance.voice = voice;
+    utterance.rate = 0.9;
+    activeSpeech = utterance;
+    listen.classList.add('playing');
+    const finish = event => {
+      if (activeSpeech !== utterance) return;
+      activeSpeech = null;
+      listen.classList.remove('playing');
+      if (event.error) {
+        audioStatus.textContent = 'Chưa phát được âm thanh. Hãy kiểm tra giọng tiếng Nhật trên thiết bị rồi nhấn loa.';
+      }
+    };
+    utterance.onend = finish;
+    utterance.onerror = finish;
+    try {
+      speech.speak(utterance);
+    } catch {
+      finish({ error: true });
+    }
+  }
+
+  function setupAudio() {
+    if (!speech || !window.SpeechSynthesisUtterance) {
+      listen.disabled = autoButton.disabled = true;
+      audioStatus.textContent = 'Trình duyệt này chưa hỗ trợ đọc văn bản.';
+      return;
+    }
+    try {
+      autoRead = localStorage.getItem('study-n2-auto-read') === 'true';
+    } catch {
+      // Use the session default when storage is disabled.
+    }
+    autoButton.setAttribute('aria-checked', String(autoRead));
+    listen.addEventListener('click', readCard);
+    autoButton.addEventListener('click', () => {
+      autoRead = !autoRead;
+      autoButton.setAttribute('aria-checked', String(autoRead));
+      if (autoRead) readCard();
+      else stopReading();
+      try {
+        localStorage.setItem('study-n2-auto-read', String(autoRead));
+      } catch {
+        // Keep the selection for the current session.
+      }
+    });
+    window.addEventListener('pagehide', stopReading);
   }
 
   const modeButtons = document.querySelectorAll('.mode-toggle');
@@ -218,7 +290,7 @@
 
     document.addEventListener('keydown', event => {
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) return;
-      if (event.key === ' ' && event.target.closest?.('.mode-toggle')) return;
+      if (event.key === ' ' && event.target.closest?.('.mode-toggle, .audio-controls')) return;
       if (event.key === 'ArrowLeft') {
         event.preventDefault();
         move(-1);
@@ -239,4 +311,5 @@
 
   setupEvents();
   selectLibrary('kanji');
+  setupAudio();
 })();

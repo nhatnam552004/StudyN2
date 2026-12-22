@@ -79,7 +79,7 @@
               <div class="card-face card-front" id="front-face">
                 <div class="card-top"><span id="front-kind" class="card-type"></span><span id="front-page" class="source-page"></span></div>
                 <div class="front-content" lang="ja"><span id="front-term"></span></div>
-                <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật thẻ</span><span class="key-hint">Space</span></div>
+                <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật thẻ</span></div>
               </div>
               <div class="card-face card-back" id="back-face" aria-hidden="true">
                 <div class="card-top"><span class="card-type answer-label">Mặt sau</span><span id="back-page" class="source-page"></span></div>
@@ -91,11 +91,20 @@
                   <div id="back-context" class="context" lang="ja" hidden></div>
                   <div id="back-warning" class="warning" hidden>† Mục cần đối chiếu lại với sách.</div>
                 </div>
-                <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật lại</span><span class="key-hint">Space</span></div>
+                <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật lại</span></div>
               </div>
             </div>
           </div>
+          <div class="audio-controls">
+            <button id="auto-read" type="button" role="switch" aria-checked="false">Tự đọc</button>
+            <button id="listen" type="button" aria-label="Nghe phát âm tiếng Nhật" title="Nghe phát âm">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                <path d="M3 9h4l5-4v14l-5-4H3zM16 9a4.5 4.5 0 0 1 0 6M19 6a8.5 8.5 0 0 1 0 12"/>
+              </svg>
+            </button>
+          </div>
         </div>
+        <div id="audio-status" role="status"></div>
 
         <div class="study-controls">
           <button class="nav-button" id="prev" type="button" aria-label="Thẻ trước" title="Thẻ trước (←)"><span class="icon icon-arrow icon-left" aria-hidden="true"></span></button>
