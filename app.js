@@ -123,6 +123,7 @@
 
   function setFlipped(value, instant = false) {
     flipped = value;
+    flashcard.classList.toggle('animate-flip', !instant);
     if (instant) flashcard.classList.add('instant');
     flashcard.classList.toggle('flipped', value);
     flashcard.setAttribute('aria-label', value ? 'Lật về mặt trước' : 'Lật thẻ để xem nghĩa');

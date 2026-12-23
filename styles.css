@@ -78,8 +78,10 @@ h1 { margin: 0; font-size: clamp(27px, 3vw, 43px); letter-spacing: -0.045em; lin
 #front-term.long { font-size: clamp(28px, 4.3vw, 57px); }
 .flip-hint { font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 7px; }
 .flip-hint .icon { color: var(--accent); }
-.back-content { display: flex; flex-direction: column; align-items: center; justify-content: safe center; text-align: center; gap: 7px; min-height: 0; flex: 1; padding: 12px 12px; overflow-y: auto; scrollbar-width: thin; }
-.back-term { font-size: clamp(27px, 4.5vw, 47px); line-height: 1.2; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+.back-content { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; gap: 7px; min-height: 0; flex: 1; padding: 12px 12px; overflow-y: auto; scrollbar-width: thin; }
+.back-content > * { flex: none; max-width: 100%; overflow-wrap: anywhere; }
+.back-content::after { content: ""; margin-top: auto; }
+.back-term { margin-top: auto; font-size: clamp(27px, 4.5vw, 47px); line-height: 1.2; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
 .han { font-size: 12px; font-weight: 750; letter-spacing: .09em; color: var(--accent); }
 .hiragana { font-size: clamp(18px, 3vw, 28px); font-weight: 550; color: var(--accent-dark); overflow-wrap: anywhere; }
 .meaning { font-size: clamp(17px, 2.4vw, 23px); line-height: 1.4; font-weight: 550; max-width: 730px; overflow-wrap: anywhere; }
@@ -96,7 +98,7 @@ h1 { margin: 0; font-size: clamp(27px, 3vw, 43px); letter-spacing: -0.045em; lin
 .counter strong { color: var(--accent-dark); font-weight: 750; }
 .progress { height: 6px; border-radius: 99px; background: var(--border); overflow: hidden; }
 .progress > div { height: 100%; border-radius: inherit; background: var(--accent); transition: width 180ms ease; width: 0%; }
-.study-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 15px; color: var(--muted); }
+.study-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-top: 15px; color: var(--muted); }
 .keyboard-help { font-size: 11px; }
 kbd { font-family: inherit; font-size: 10px; color: var(--muted); border-radius: 8px; border: 1px solid var(--border); background: var(--paper); padding: 4px 6px; margin-right: 3px; }
 .separator { margin: 0 4px; }
@@ -144,7 +146,7 @@ kbd { font-family: inherit; font-size: 10px; color: var(--muted); border-radius:
   .back-content { padding: 10px 0; gap: 6px; }
   .study-controls { margin: 22px 0 19px; gap: 18px; }
   .keyboard-help { display: none; }
-  .study-footer { justify-content: flex-end; }
+  .study-footer { justify-content: space-between; }
 }
 @media (max-width: 400px) {
   .main { padding-inline: 12px; }
@@ -153,7 +155,7 @@ kbd { font-family: inherit; font-size: 10px; color: var(--muted); border-radius:
   .card-bottom { gap: 5px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: 0s !important; }
+  *, *::before, *::after { transition-duration: 0s !important; animation: none !important; }
 }
 
 
@@ -325,9 +327,6 @@ body {
 }
 
 .audio-controls {
-  position: absolute;
-  right: 22px;
-  bottom: 12px;
   display: flex;
   gap: 8px;
   align-items: center;
@@ -366,8 +365,21 @@ body {
 #audio-status { color: var(--warning); text-align: center; font-size: 13px; }
 #audio-status:not(:empty) { margin-top: 10px; }
 @media (max-width: 760px) {
-  .audio-controls { right: 12px; bottom: 8px; gap: 2px; }
-  .card-bottom { min-height: 24px; }
+  .audio-controls { gap: 2px; }
+  .card-bottom { min-height: 24px; justify-content: center; }
+  .card-inner { transform-style: flat; transition: none; }
+  .flashcard.flipped .card-inner, .card-back { transform: none; }
+  .card-face[aria-hidden="true"] { display: none; }
+  .flashcard.animate-flip .card-face[aria-hidden="false"] {
+    animation: reveal-face 220ms ease-out;
+  }
+  .front-content { padding-block: 8px; }
+  .front-content { align-items: flex-start; }
+  #front-term { margin-block: auto; }
+}
+@keyframes reveal-face {
+  from { transform: perspective(900px) rotateY(60deg); opacity: .4; }
+  to { transform: none; opacity: 1; }
 }
 @media (max-width: 365px) {
   .flip-hint .icon { display: none; }
