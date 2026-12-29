@@ -24,6 +24,202 @@
   let randomOrder = false;
   let flipped = false;
 
+  const app = document.querySelector('.app');
+  const catalog = new Map();
+  const keys = new Map();
+  for (const [name, groups] of Object.entries(libraries)) {
+    for (const group of groups) {
+      for (const card of group.cards) {
+        const key = name + ':' + card.id;
+        catalog.set(key, card);
+        keys.set(card, key);
+      }
+    }
+  }
+
+  const sessionKey = 'study-n2-session';
+  const progressKey = 'study-n2-nam-progress';
+  let stars = new Set();
+  let reviewing = false;
+  let resume = null;
+  let signedIn = false;
+  let restoring = false;
+
+  function load(key) {
+    try { return JSON.parse(localStorage.getItem(key)); }
+    catch { $('storage-warning').hidden = false; return null; }
+  }
+
+  function save(key, value) {
+    try {
+      if (value === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, JSON.stringify(value));
+    } catch { $('storage-warning').hidden = false; }
+  }
+
+  function snapshot() {
+    return { library, chapter: deck.id, randomOrder, position, flipped,
+      order: randomOrder ? cards.map(card => keys.get(card)) : null };
+  }
+
+  // The transfer code contains only card IDs and study settings, never credentials.
+  const transfer = $('transfer');
+  const code = $('study-code');
+  const message = $('transfer-status');
+  function studyData() {
+    return { stars: [...stars], normal: reviewing ? resume : snapshot(),
+      review: reviewing ? snapshot() : null };
+  }
+
+  function validView(view, pool) {
+    return view && Number.isInteger(view.position) && view.position >= 0 &&
+      view.position < pool.length && typeof view.flipped === 'boolean' &&
+      typeof view.randomOrder === 'boolean' && (view.randomOrder
+        ? Array.isArray(view.order) && view.order.length === pool.length &&
+          new Set(view.order).size === pool.length && view.order.every(key => pool.includes(key))
+        : view.order === null);
+  }
+
+  function parseCode(value) {
+    if (!value.startsWith('N2-1-') || value.length > 500000) throw Error();
+    const data = JSON.parse(atob(value.slice(5)));
+    const group = libraries[data.normal.library]?.find(item => item.id === data.normal.chapter);
+    if (!group || !Array.isArray(data.stars) || data.stars.length > catalog.size ||
+        !data.stars.every(key => catalog.has(key)) || new Set(data.stars).size !== data.stars.length ||
+        !validView(data.normal, group.cards.map(card => keys.get(card))) ||
+        (data.review !== null && !validView(data.review, data.stars))) throw Error();
+    return data;
+  }
+
+  $('transfer-open').addEventListener('click', () => {
+    code.value = '';
+    message.textContent = '';
+    transfer.showModal();
+  });
+  $('copy-study').addEventListener('click', async () => {
+    code.value = 'N2-1-' + btoa(JSON.stringify(studyData()));
+    code.select();
+    try {
+      await navigator.clipboard.writeText(code.value);
+      message.textContent = 'Đã sao chép. Dán mã này trên thiết bị nhận.';
+    } catch {
+      message.textContent = 'Hãy sao chép mã trong ô rồi dán trên thiết bị nhận.';
+    }
+  });
+  $('import-study').addEventListener('click', () => {
+    let data;
+    try { data = parseCode(code.value.trim()); }
+    catch { message.textContent = 'Mã không hợp lệ. Vui lòng sao chép lại toàn bộ mã.'; return; }
+    if (!confirm('Thay tiến độ và danh sách sao trên máy này bằng dữ liệu trong mã (' +
+      data.stars.length + ' thẻ đánh sao)?')) return;
+    signedIn = false;
+    stars = new Set(data.stars);
+    restore(data.normal);
+    if (data.review) startReview(data.review);
+    signedIn = true;
+    remember();
+    transfer.close();
+    $('card-status').textContent = 'Đã nhập tiến độ và ' + stars.size + ' thẻ đánh sao.';
+  });
+
+  function remember() {
+    if (!signedIn || restoring) return;
+    save(progressKey, studyData());
+  }
+
+  function restore(state) {
+    restoring = true;
+    reviewing = false;
+    selectLibrary(Object.hasOwn(libraries, state?.library) ? state.library : 'kanji');
+    if (state?.chapter) selectDeck(state.chapter);
+    setOrder(Boolean(state?.randomOrder));
+    if (randomOrder && Array.isArray(state.order)) {
+      const saved = state.order.map(key => catalog.get(key));
+      const valid = new Set(saved);
+      if (saved.length === cards.length && cards.every(card => valid.has(card))) cards = saved;
+    }
+    if (Number.isInteger(state?.position) && cards[state.position]) position = state.position;
+    restoring = false;
+    renderCard();
+    if (state?.flipped) setFlipped(true, true);
+  }
+
+  function startReview(state) {
+    if (!stars.size) {
+      $('card-status').textContent = 'Chọn ☆ Đánh sao trên những thẻ bạn muốn ôn lại.';
+      return;
+    }
+    resume = snapshot();
+    reviewing = true;
+    restoring = true;
+    setOrder(state?.randomOrder ?? randomOrder);
+    if (randomOrder && Array.isArray(state?.order)) {
+      const order = new Set(state.order.filter(key => stars.has(key)));
+      cards = [...new Set([...order, ...stars])].map(key => catalog.get(key));
+    }
+    if (Number.isInteger(state?.position) && cards[state.position]) position = state.position;
+    restoring = false;
+    renderCard();
+    if (state?.flipped) setFlipped(true, true);
+  }
+
+  function updateTools() {
+    const marked = stars.has(keys.get(cards[position]));
+    $('star').textContent = marked ? '★ Bỏ sao' : '☆ Đánh sao';
+    $('star').setAttribute('aria-pressed', String(marked));
+    $('review').textContent = reviewing ? '← Về bài học' : 'Ôn từ đã đánh sao (' + stars.size + ')';
+    $('review').setAttribute('aria-pressed', String(reviewing));
+    $('card-status').textContent = '';
+    if (reviewing) {
+      $('chapter-number').textContent = 'Ôn tập';
+      $('chapter-title').textContent = 'Từ đã đánh sao';
+      $('chapter-subtitle').textContent = stars.size + ' thẻ từ tất cả chủ đề';
+      chapterSelect.value = '';
+      for (const button of chapterList.children) {
+        button.classList.remove('active');
+        button.removeAttribute('aria-current');
+      }
+    }
+  }
+
+  function toggleStar() {
+    const key = keys.get(cards[position]);
+    if (!stars.delete(key)) stars.add(key);
+    if (!reviewing) {
+      updateTools();
+      remember();
+    } else if (!stars.size) {
+      restore(resume);
+      $('card-status').textContent = 'Đã bỏ sao thẻ cuối cùng. Bạn đã trở lại bài học.';
+    } else {
+      cards.splice(position, 1);
+      position = Math.min(position, cards.length - 1);
+      renderCard();
+    }
+  }
+
+  function openStudy() {
+    const data = load(progressKey);
+    stars = new Set(Array.isArray(data?.stars) ? data.stars.filter(key => catalog.has(key)) : []);
+    $('login').hidden = true;
+    app.hidden = false;
+    restore(data?.normal);
+    if (data?.review && stars.size) startReview(data.review);
+    signedIn = true;
+    remember();
+  }
+
+  function signOut() {
+    transfer.close();
+    signedIn = false;
+    stopReading();
+    save(sessionKey, null);
+    app.hidden = true;
+    $('login').hidden = false;
+    $('signin').reset();
+    $('username').focus();
+  }
+
   function shuffle(list) {
     const result = [...list];
     for (let i = result.length - 1; i > 0; i -= 1) {
@@ -99,7 +295,8 @@
   }
 
   function resetCards() {
-    cards = randomOrder ? shuffle(deck.cards) : [...deck.cards];
+    const pool = reviewing ? [...stars].map(key => catalog.get(key)) : deck.cards;
+    cards = randomOrder ? shuffle(pool) : [...pool];
     position = 0;
     renderCard();
   }
@@ -107,6 +304,7 @@
   function selectDeck(id) {
     const selected = decks.find(item => item.id === id);
     if (!selected) return;
+    reviewing = false;
     deck = selected;
     updateChapter();
     resetCards();
@@ -123,6 +321,7 @@
 
   function setFlipped(value, instant = false) {
     flipped = value;
+    remember();
     flashcard.classList.toggle('animate-flip', !instant);
     if (instant) flashcard.classList.add('instant');
     flashcard.classList.toggle('flipped', value);
@@ -138,10 +337,11 @@
 
   function renderCard() {
     const card = cards[position];
-    if (!card) return;
+    if (!card || restoring) return;
+    updateTools();
     setFlipped(false, true);
     stopReading();
-    if (autoRead) readCard();
+    if (autoRead && signedIn) readCard();
 
     const term = $('front-term');
     term.textContent = card.term;
@@ -238,7 +438,7 @@
     autoButton.addEventListener('click', () => {
       autoRead = !autoRead;
       autoButton.setAttribute('aria-checked', String(autoRead));
-      if (autoRead) readCard();
+      if (autoRead && signedIn) readCard();
       else stopReading();
       try {
         localStorage.setItem('study-n2-auto-read', String(autoRead));
@@ -290,8 +490,9 @@
     chapterSelect.addEventListener('change', event => selectDeck(event.target.value));
 
     document.addEventListener('keydown', event => {
+      if (!signedIn || transfer.open) return;
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) return;
-      if (event.key === ' ' && event.target.closest?.('.mode-toggle, .audio-controls')) return;
+      if (event.key === ' ' && event.target.closest?.('.mode-toggle, .audio-controls, .study-tools')) return;
       if (event.key === 'ArrowLeft') {
         event.preventDefault();
         move(-1);
@@ -311,6 +512,35 @@
   }
 
   setupEvents();
-  selectLibrary('kanji');
   setupAudio();
+  $('star').addEventListener('click', toggleStar);
+  $('review').addEventListener('click', () => reviewing ? restore(resume) : startReview());
+  $('logout').addEventListener('click', () => signOut());
+  $('signin').addEventListener('submit', async event => {
+    event.preventDefault();
+    const username = $('username').value.trim();
+    const password = $('password').value;
+    const button = event.target.querySelector('button');
+    button.disabled = true;
+    try {
+      // Local profile selector only. This static app has no remote authentication.
+      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(username + ':' + password));
+      const hex = [...new Uint8Array(digest)].map(n => n.toString(16).padStart(2, '0')).join('');
+      if (username !== 'nam' || hex !== '3c0a401b386004bcca3540dea7bcea54aca80b7ce7fcf9165265a4423d410419') {
+        $('login-error').textContent = 'Tài khoản hoặc mật khẩu chưa đúng.';
+        $('password').select();
+        return;
+      }
+      $('login-error').textContent = '';
+      $('signin').reset();
+      save(sessionKey, 'nam');
+      openStudy();
+    } catch {
+      $('login-error').textContent = 'Hãy mở Study N2 qua HTTPS hoặc trực tiếp từ máy.';
+    } finally { button.disabled = false; }
+  });
+  window.addEventListener('storage', event => {
+    if (signedIn && (event.key === sessionKey || !event.key) && !event.newValue) signOut();
+  });
+  if (load(sessionKey) === 'nam') openStudy();
 })();

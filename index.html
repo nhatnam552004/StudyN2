@@ -19,7 +19,19 @@
   <script defer src="app.js"></script>
 </head>
 <body>
-  <div class="app">
+  <div id="storage-warning" role="alert" hidden>Không lưu được trên trình duyệt này. Tiến độ có thể mất khi đóng trang.</div>
+  <section id="login" aria-label="Đăng nhập">
+    <form id="signin">
+      <div class="brand-name">Study <span>N2</span></div>
+      <h1>Đăng nhập</h1>
+      <label>Tài khoản<input id="username" autocomplete="username" required></label>
+      <label>Mật khẩu<input id="password" type="password" autocomplete="current-password" required></label>
+      <p id="login-error" role="alert"></p>
+      <button>Đăng nhập</button>
+      <small>Phiên đăng nhập, tiến độ và từ đã đánh sao được lưu trong trình duyệt này.</small>
+    </form>
+  </section>
+  <div class="app" hidden>
     <aside class="sidebar" aria-label="Danh sách chương">
       <div class="brand">
         <span class="brand-mark" aria-hidden="true"><i class="cat"><b></b></i></span>
@@ -73,6 +85,13 @@
           </div>
         </header>
 
+        <div class="study-tools">
+          <button id="star" type="button" aria-pressed="false">☆ Đánh sao</button>
+          <button id="review" type="button" aria-pressed="false">Ôn từ đã đánh sao</button>
+          <button type="button" id="transfer-open">Chuyển tiến độ</button>
+          <button id="logout" type="button" title="nam">Đăng xuất</button>
+        </div>
+        <div id="card-status" role="status"></div>
         <div class="card-stage">
           <div id="flashcard" class="flashcard" role="button" tabindex="0" aria-label="Lật thẻ">
             <div class="card-inner">
@@ -119,6 +138,17 @@
       </div>
     </main>
   </div>
+  <dialog id="transfer" aria-labelledby="transfer-title">
+    <form method="dialog"><button aria-label="Đóng">×</button></form>
+    <h2 id="transfer-title">Chuyển tiến độ</h2>
+    <p>Trên máy đang học, chọn “Sao chép mã”. Trên máy nhận, dán mã vào ô bên dưới rồi chọn “Nhập tiến độ”.</p>
+    <textarea id="study-code" aria-label="Mã tiến độ" placeholder="Dán mã tiến độ vào đây" maxlength="500000" spellcheck="false"></textarea>
+    <div class="study-tools">
+      <button id="copy-study" type="button">Sao chép mã</button>
+      <button id="import-study" type="button">Nhập tiến độ</button>
+    </div>
+    <div id="transfer-status" role="status"></div>
+  </dialog>
   <noscript><p class="noscript">Bật JavaScript để học flashcard.</p></noscript>
 </body>
 </html>

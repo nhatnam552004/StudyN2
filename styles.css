@@ -385,3 +385,30 @@ body {
   .flip-hint .icon { display: none; }
   .audio-controls button { padding: 2px; font-size: 12px; }
 }
+
+#login { min-height: 100dvh; display: grid; place-items: center; padding: 20px; }
+#signin { width: min(100%, 390px); padding: 32px; background: var(--paper); border: 1px solid var(--border); border-radius: 24px; box-shadow: 0 14px 48px #142c520e; }
+#signin h1 { margin: 22px 0; font-size: 26px; }
+#signin label, #signin small { display: block; margin-top: 16px; font-size: 14px; font-weight: 600; }
+#signin small { color: var(--muted); font-weight: 400; line-height: 1.5; }
+#signin input, #signin button { display: block; margin-top: 6px; width: 100%; padding: 12px; border-radius: 12px; font: inherit; font-size: 16px; color: var(--text); background: var(--background); border: 1px solid var(--border); }
+#signin button, #review[aria-pressed=true] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 600; }
+#login-error, #storage-warning, #card-status { color: var(--warning); font-size: 14px; }
+#storage-warning, #card-status:not(:empty) { padding: 10px; text-align: center; }
+.study-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+.study-tools button { background: var(--paper); color: var(--text); padding: 9px 13px; border: 1px solid var(--border); border-radius: 12px; font-size: 14px; font-weight: 600; }
+.study-tools button:hover { border-color: var(--accent); }
+#star[aria-pressed=true] { background: #fff3c7; border-color: #e8b43b; color: #855000; }
+#logout { margin-left: auto; background: transparent; border-color: transparent; color: var(--muted); }
+@media(max-width: 520px) {
+  .study-tools { gap: 4px; }
+  .study-tools button { padding: 9px 6px; font-size: 12px; }
+}
+#transfer { width: min(440px, 94vw); color: var(--text); background: var(--paper); border: 1px solid var(--border); border-radius: 20px; padding: 24px; }
+#transfer::backdrop { background: #10192888; }
+#transfer form { float: right; }
+#transfer form button { background: transparent; font-size: 24px; border: none; }
+#transfer h2 { margin: 0; font-size: 21px; }
+#transfer p, #transfer-status { line-height: 1.5; font-size: 14px; }
+#study-code { display: block; width: 100%; height: 100px; resize: vertical; padding: 10px; margin-bottom: 14px; border: 1px solid var(--border); border-radius: 12px; color: var(--text); background: var(--background); font-size: 16px; }
+#import-study { background: var(--accent); color: var(--on-accent); }
