@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="styles.css">
   <script defer src="data/cards.js"></script>
   <script defer src="data/tango.js"></script>
+  <script defer src="data/tango-examples.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -88,6 +89,7 @@
         <div class="study-tools">
           <button id="star" type="button" aria-pressed="false">☆ Đánh sao</button>
           <button id="review" type="button" aria-pressed="false">Ôn từ đã đánh sao</button>
+          <button id="clear-stars" type="button" disabled>Bỏ tất cả sao</button>
           <button type="button" id="transfer-open">Chuyển tiến độ</button>
           <button type="button" id="sync" title="Đồng bộ ngay" aria-live="polite">Đang kết nối…</button>
           <button id="logout" type="button" title="nam">Đăng xuất</button>
@@ -109,6 +111,7 @@
                   <div id="back-reading" lang="ja" class="hiragana"></div>
                   <div id="back-meaning" class="meaning"></div>
                   <div id="back-context" class="context" lang="ja" hidden></div>
+                  <section id="back-example" class="example" hidden><div class="example-heading"><div class="example-title">Ví dụ trong sách Tango</div><button id="example-zoom" type="button">Phóng to</button></div><img id="example-image" loading="lazy" alt="Câu ví dụ tiếng Nhật và bản dịch trong sách Tango"><small id="example-source"></small></section>
                   <div id="back-warning" class="warning" hidden>† Mục cần đối chiếu lại với sách.</div>
                 </div>
                 <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật lại</span></div>
@@ -139,6 +142,10 @@
       </div>
     </main>
   </div>
+  <dialog id="example-dialog" aria-label="Ví dụ Tango phóng to">
+    <form method="dialog"><button aria-label="Đóng ví dụ">Đóng ×</button></form>
+    <div class="example-scroll"><img id="large-example" alt="Câu ví dụ tiếng Nhật kèm bản dịch trong sách Tango"></div>
+  </dialog>
   <dialog id="transfer" aria-labelledby="transfer-title">
     <form method="dialog"><button aria-label="Đóng">×</button></form>
     <h2 id="transfer-title">Chuyển tiến độ</h2>

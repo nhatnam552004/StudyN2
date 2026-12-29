@@ -250,6 +250,7 @@
     $('star').setAttribute('aria-pressed', String(marked));
     $('review').textContent = reviewing ? '← Về bài học' : 'Ôn từ đã đánh sao (' + stars.size + ')';
     $('review').setAttribute('aria-pressed', String(reviewing));
+    $('clear-stars').disabled = !stars.size;
     $('card-status').textContent = '';
     if (reviewing) {
       $('chapter-number').textContent = 'Ôn tập';
@@ -278,6 +279,21 @@
       position = Math.min(position, cards.length - 1);
       renderCard();
     }
+  }
+
+  function clearStars() {
+    if (!stars.size || !confirm('Bỏ sao tất cả ' + stars.size + ' thẻ?')) return;
+    if (!localFile) {
+      const at = stamp();
+      for (const key of stars) pending.stars[key] = { on: false, at };
+    }
+    stars.clear();
+    if (reviewing) restore(resume);
+    else {
+      updateTools();
+      remember();
+    }
+    $('card-status').textContent = 'Đã bỏ toàn bộ sao.';
   }
 
   function applyData(data) {
@@ -465,6 +481,15 @@
     $('back-meaning').textContent = card.meaning;
     $('back-context').textContent = card.context || '';
     $('back-context').hidden = !card.context;
+    const example = window.TANGO_EXAMPLES?.[card.id];
+    $('back-example').hidden = !example;
+    const exampleImage = $('example-image');
+    if (example) {
+      exampleImage.src = example.image;
+      $('example-source').textContent = 'Tango 2500 N2 · Trang ' + example.page;
+    } else {
+      exampleImage.removeAttribute('src');
+    }
     $('back-warning').hidden = !card.check;
     $('back-face').querySelector('.back-content').scrollTop = 0;
 
@@ -583,7 +608,13 @@
     for (const button of document.querySelectorAll('[data-library]')) {
       button.addEventListener('click', () => selectLibrary(button.dataset.library));
     }
-    flashcard.addEventListener('click', () => setFlipped(!flipped));
+    flashcard.addEventListener('click', event => {
+      if (!event.target.closest('.example')) setFlipped(!flipped);
+    });
+    $('example-zoom').addEventListener('click', () => {
+      $('large-example').src = $('example-image').src;
+      $('example-dialog').showModal();
+    });
     previousButton.addEventListener('click', () => move(-1));
     nextButton.addEventListener('click', () => move(1));
     ordered.addEventListener('click', () => setOrder(false));
@@ -595,7 +626,7 @@
     chapterSelect.addEventListener('change', event => selectDeck(event.target.value));
 
     document.addEventListener('keydown', event => {
-      if (!signedIn || transfer.open) return;
+      if (!signedIn || transfer.open || $('example-dialog').open || event.target.id === 'example-zoom') return;
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) return;
       if (event.key === ' ' && event.target.closest?.('.mode-toggle, .audio-controls, .study-tools')) return;
       if (event.key === 'ArrowLeft') {
@@ -619,6 +650,7 @@
   setupEvents();
   setupAudio();
   $('star').addEventListener('click', toggleStar);
+  $('clear-stars').addEventListener('click', clearStars);
   $('review').addEventListener('click', () => reviewing ? restore(resume) : startReview());
   $('sync').addEventListener('click', synchronize);
   window.addEventListener('online', synchronize);
