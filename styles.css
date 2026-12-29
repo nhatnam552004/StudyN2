@@ -444,3 +444,9 @@ body {
   .flashcard.flipped:has(.example:not([hidden])) .card-back { position: relative; min-height: 360px; }
   .flashcard.flipped:has(.example:not([hidden])) .back-content { overflow: visible; }
 }
+
+.flashcard { touch-action: pan-y pinch-zoom; }
+.swipe-hint { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .swipe-hint { display: inline; }
+}

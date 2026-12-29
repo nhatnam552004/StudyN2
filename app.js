@@ -608,12 +608,67 @@
     }
   }
 
+  function setupSwipe() {
+    let gesture = null;
+    let suppressClickUntil = 0;
+
+    flashcard.addEventListener('touchstart', event => {
+      suppressClickUntil = 0;
+      if (!signedIn || event.touches.length !== 1 || event.target.closest('a, button')) {
+        gesture = null;
+        return;
+      }
+      const touch = event.touches[0];
+      gesture = { id: touch.identifier, x: touch.clientX, y: touch.clientY, axis: null };
+    }, { passive: true });
+
+    flashcard.addEventListener('touchmove', event => {
+      if (!gesture || event.touches.length !== 1) {
+        gesture = null;
+        return;
+      }
+      const touch = event.touches[0];
+      if (touch.identifier !== gesture.id) return;
+      const dx = Math.abs(touch.clientX - gesture.x);
+      const dy = Math.abs(touch.clientY - gesture.y);
+      if (!gesture.axis && Math.max(dx, dy) >= 12) {
+        if (dx > dy * 1.3) gesture.axis = 'horizontal';
+        else if (dy > dx * 1.3) gesture.axis = 'vertical';
+      }
+    }, { passive: true });
+
+    flashcard.addEventListener('touchcancel', () => { gesture = null; }, { passive: true });
+    flashcard.addEventListener('touchend', event => {
+      if (!gesture) return;
+      const current = gesture;
+      gesture = null;
+      const touch = [...event.changedTouches].find(item => item.identifier === current.id);
+      if (!touch || event.touches.length || current.axis === 'vertical') return;
+      const dx = touch.clientX - current.x;
+      const dy = touch.clientY - current.y;
+      const threshold = Math.max(45, Math.min(80, flashcard.clientWidth * 0.14));
+      if (Math.abs(dx) < threshold || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      // Suppress the synthetic tap that some browsers emit after a swipe.
+      if (event.cancelable) event.preventDefault();
+      suppressClickUntil = performance.now() + 350;
+      move(dx < 0 ? 1 : -1);
+    }, { passive: false });
+
+    flashcard.addEventListener('click', event => {
+      if (performance.now() < suppressClickUntil && event.detail > 0) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+      }
+    }, { capture: true });
+  }
+
   function setupEvents() {
     renderMode();
     for (const button of modeButtons) button.addEventListener('click', toggleMode);
     for (const button of document.querySelectorAll('[data-library]')) {
       button.addEventListener('click', () => selectLibrary(button.dataset.library));
     }
+    setupSwipe();
     flashcard.addEventListener('click', event => {
       if (!event.target.closest('.example')) setFlipped(!flipped);
     });
