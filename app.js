@@ -483,12 +483,18 @@
     $('back-context').hidden = !card.context;
     const example = window.TANGO_EXAMPLES?.[card.id];
     $('back-example').hidden = !example;
-    const exampleImage = $('example-image');
-    if (example) {
-      exampleImage.src = example.image;
-      $('example-source').textContent = 'Tango 2500 N2 · Trang ' + example.page;
-    } else {
-      exampleImage.removeAttribute('src');
+    $('example-ja').textContent = example?.ja || '';
+    $('example-vi').textContent = example?.vi || '';
+    const source = example ? [example.source, example.page && 'Trang ' + example.page,
+      example.author && 'Tác giả: ' + example.author].filter(Boolean).join(' · ') : '';
+    $('example-source').textContent = source;
+    if (example?.id) {
+      const link = document.createElement('a');
+      link.href = 'https://tatoeba.org/en/sentences/show/' + encodeURIComponent(example.id);
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = ' · Nguồn Tatoeba (CC BY 2.0 FR)';
+      $('example-source').append(link);
     }
     $('back-warning').hidden = !card.check;
     $('back-face').querySelector('.back-content').scrollTop = 0;
@@ -611,10 +617,7 @@
     flashcard.addEventListener('click', event => {
       if (!event.target.closest('.example')) setFlipped(!flipped);
     });
-    $('example-zoom').addEventListener('click', () => {
-      $('large-example').src = $('example-image').src;
-      $('example-dialog').showModal();
-    });
+
     previousButton.addEventListener('click', () => move(-1));
     nextButton.addEventListener('click', () => move(1));
     ordered.addEventListener('click', () => setOrder(false));
@@ -626,7 +629,7 @@
     chapterSelect.addEventListener('change', event => selectDeck(event.target.value));
 
     document.addEventListener('keydown', event => {
-      if (!signedIn || transfer.open || $('example-dialog').open || event.target.id === 'example-zoom') return;
+      if (!signedIn || transfer.open) return;
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) return;
       if (event.key === ' ' && event.target.closest?.('.mode-toggle, .audio-controls, .study-tools')) return;
       if (event.key === 'ArrowLeft') {

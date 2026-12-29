@@ -111,7 +111,12 @@
                   <div id="back-reading" lang="ja" class="hiragana"></div>
                   <div id="back-meaning" class="meaning"></div>
                   <div id="back-context" class="context" lang="ja" hidden></div>
-                  <section id="back-example" class="example" hidden><div class="example-heading"><div class="example-title">Ví dụ trong sách Tango</div><button id="example-zoom" type="button">Phóng to</button></div><img id="example-image" loading="lazy" alt="Câu ví dụ tiếng Nhật và bản dịch trong sách Tango"><small id="example-source"></small></section>
+                  <section id="back-example" class="example" hidden>
+                    <div class="example-title">Câu ví dụ</div>
+                    <p id="example-ja" lang="ja"></p>
+                    <p id="example-vi" lang="vi"></p>
+                    <small id="example-source"></small>
+                  </section>
                   <div id="back-warning" class="warning" hidden>† Mục cần đối chiếu lại với sách.</div>
                 </div>
                 <div class="card-bottom"><span class="flip-hint"><span class="icon icon-refresh" aria-hidden="true"></span> Nhấn để lật lại</span></div>
@@ -142,10 +147,7 @@
       </div>
     </main>
   </div>
-  <dialog id="example-dialog" aria-label="Ví dụ Tango phóng to">
-    <form method="dialog"><button aria-label="Đóng ví dụ">Đóng ×</button></form>
-    <div class="example-scroll"><img id="large-example" alt="Câu ví dụ tiếng Nhật kèm bản dịch trong sách Tango"></div>
-  </dialog>
+
   <dialog id="transfer" aria-labelledby="transfer-title">
     <form method="dialog"><button aria-label="Đóng">×</button></form>
     <h2 id="transfer-title">Chuyển tiến độ</h2>
