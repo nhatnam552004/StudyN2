@@ -28,7 +28,7 @@
       <label>Mật khẩu<input id="password" type="password" autocomplete="current-password" required></label>
       <p id="login-error" role="alert"></p>
       <button>Đăng nhập</button>
-      <small>Phiên đăng nhập, tiến độ và từ đã đánh sao được lưu trong trình duyệt này.</small>
+      <small>Đăng nhập cùng tài khoản để đồng bộ tiến độ và từ đã đánh sao.</small>
     </form>
   </section>
   <div class="app" hidden>
@@ -89,6 +89,7 @@
           <button id="star" type="button" aria-pressed="false">☆ Đánh sao</button>
           <button id="review" type="button" aria-pressed="false">Ôn từ đã đánh sao</button>
           <button type="button" id="transfer-open">Chuyển tiến độ</button>
+          <button type="button" id="sync" title="Đồng bộ ngay" aria-live="polite">Đang kết nối…</button>
           <button id="logout" type="button" title="nam">Đăng xuất</button>
         </div>
         <div id="card-status" role="status"></div>

@@ -110,21 +110,102 @@
     let data;
     try { data = parseCode(code.value.trim()); }
     catch { message.textContent = 'Mã không hợp lệ. Vui lòng sao chép lại toàn bộ mã.'; return; }
-    if (!confirm('Thay tiến độ và danh sách sao trên máy này bằng dữ liệu trong mã (' +
+    if (!confirm('Thay tiến độ và danh sách sao trên tài khoản bằng dữ liệu trong mã (' +
       data.stars.length + ' thẻ đánh sao)?')) return;
-    signedIn = false;
-    stars = new Set(data.stars);
-    restore(data.normal);
-    if (data.review) startReview(data.review);
-    signedIn = true;
+    const oldStars = stars;
+    applyData(data);
+    for (const key of new Set([...oldStars, ...stars])) {
+      if (oldStars.has(key) !== stars.has(key)) pending.stars[key] = { on: stars.has(key), at: stamp() };
+    }
     remember();
     transfer.close();
     $('card-status').textContent = 'Đã nhập tiến độ và ' + stars.size + ' thẻ đánh sao.';
   });
 
+  const localFile = location.protocol === 'file:';
+  const queueKey = 'study-n2-nam-pending';
+  let pending = load(queueKey) || { stars: {} };
+  let version = -1;
+  let generation = 0;
+  let running = null;
+  let timer;
+  let lastEdit = 0;
+
+  function stamp() {
+    lastEdit = Math.max(Date.now(), lastEdit + 1);
+    return lastEdit;
+  }
+
+  async function request(body) {
+    const result = await fetch('/api/study', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Study': '1' },
+      body: JSON.stringify(body), signal: AbortSignal.timeout(15000)
+    });
+    if (!result.ok) throw Object.assign(new Error('Study API'), { status: result.status });
+    return result.json();
+  }
+
+  function schedule() {
+    save(queueKey, pending);
+    $('sync').textContent = 'Đang lưu…';
+    clearTimeout(timer);
+    timer = setTimeout(synchronize, 1200);
+  }
+
+  function synchronize() {
+    if (!signedIn || localFile) return;
+    if (running) return running;
+    const session = generation;
+    clearTimeout(timer);
+    running = exchange(session).finally(() => {
+      if (session === generation) running = null;
+    });
+    return running;
+  }
+
+  async function exchange(session) {
+    const sent = { ...pending.stars };
+    const progress = pending.progress;
+    try {
+      const data = await request({ action: 'sync', version, stars: sent, progress });
+      if (session !== generation) return;
+      // Only acknowledge the edits included in this request.
+      for (const [key, value] of Object.entries(sent)) {
+        if (pending.stars[key] === value) delete pending.stars[key];
+      }
+      if (pending.progress === progress) delete pending.progress;
+      save(queueKey, pending);
+      if (pending.progress || Object.keys(pending.stars).length) {
+        schedule();
+        return;
+      }
+      if (data.stars && data.progress) {
+        const incoming = { stars: data.stars, normal: data.progress.normal, review: data.progress.review };
+        if (JSON.stringify(studyData()) !== JSON.stringify(incoming)) {
+          applyData(incoming);
+          save(progressKey, studyData());
+        }
+      }
+      version = data.version;
+      $('sync').textContent = '✓ Đã đồng bộ';
+    } catch (error) {
+      if (session !== generation) return;
+      if (error.status === 401) {
+        signOut();
+        $('login-error').textContent = 'Đăng nhập lại để đồng bộ dữ liệu trên máy này.';
+      } else {
+        $('sync').textContent = 'Chưa đồng bộ · Thử lại';
+      }
+    }
+  }
+
   function remember() {
     if (!signedIn || restoring) return;
-    save(progressKey, studyData());
+    const data = studyData();
+    save(progressKey, data);
+    if (localFile) return;
+    pending.progress = { normal: data.normal, review: data.review, at: stamp() };
+    schedule();
   }
 
   function restore(state) {
@@ -185,6 +266,7 @@
   function toggleStar() {
     const key = keys.get(cards[position]);
     if (!stars.delete(key)) stars.add(key);
+    if (!localFile) pending.stars[key] = { on: stars.has(key), at: stamp() };
     if (!reviewing) {
       updateTools();
       remember();
@@ -198,18 +280,41 @@
     }
   }
 
-  function openStudy() {
-    const data = load(progressKey);
+  function applyData(data) {
+    signedIn = false;
     stars = new Set(Array.isArray(data?.stars) ? data.stars.filter(key => catalog.has(key)) : []);
-    $('login').hidden = true;
-    app.hidden = false;
     restore(data?.normal);
     if (data?.review && stars.size) startReview(data.review);
     signedIn = true;
-    remember();
+  }
+
+  function openStudy() {
+    const data = load(progressKey);
+    $('login').hidden = true;
+    app.hidden = false;
+    applyData(data);
+    $('sync').hidden = localFile;
+    if (localFile) return;
+    version = -1;
+    pending = load(queueKey) || { stars: {} };
+    // Existing browser data seeds only missing entries, including after a failed login.
+    if (!load(queueKey)) {
+      for (const key of stars) pending.stars[key] = { on: true, at: 0 };
+      const view = data?.normal;
+      if (view && (stars.size || view.position || view.flipped || view.randomOrder ||
+          view.library !== 'kanji' || view.chapter !== '1')) {
+        pending.progress = { normal: view, review: data.review, at: 0 };
+      }
+      save(queueKey, pending);
+    }
+    $('sync').textContent = 'Đang kết nối…';
+    synchronize();
   }
 
   function signOut() {
+    generation++;
+    clearTimeout(timer);
+    running = null;
     transfer.close();
     signedIn = false;
     stopReading();
@@ -515,7 +620,20 @@
   setupAudio();
   $('star').addEventListener('click', toggleStar);
   $('review').addEventListener('click', () => reviewing ? restore(resume) : startReview());
-  $('logout').addEventListener('click', () => signOut());
+  $('sync').addEventListener('click', synchronize);
+  window.addEventListener('online', synchronize);
+  window.addEventListener('focus', synchronize);
+  document.addEventListener('visibilitychange', synchronize);
+  setInterval(() => { if (!document.hidden) synchronize(); }, 20000);
+  $('logout').addEventListener('click', async () => {
+    if (!localFile) {
+      if (pending.progress || running) await synchronize();
+      if (pending.progress && signedIn) await synchronize();
+      if (!signedIn) return;
+      request({ action: 'logout' }).catch(() => {});
+    }
+    signOut();
+  });
   $('signin').addEventListener('submit', async event => {
     event.preventDefault();
     const username = $('username').value.trim();
@@ -523,24 +641,29 @@
     const button = event.target.querySelector('button');
     button.disabled = true;
     try {
-      // Local profile selector only. This static app has no remote authentication.
-      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(username + ':' + password));
-      const hex = [...new Uint8Array(digest)].map(n => n.toString(16).padStart(2, '0')).join('');
-      if (username !== 'nam' || hex !== '3c0a401b386004bcca3540dea7bcea54aca80b7ce7fcf9165265a4423d410419') {
-        $('login-error').textContent = 'Tài khoản hoặc mật khẩu chưa đúng.';
-        $('password').select();
-        return;
+      if (localFile) {
+        // Offline mode has no access to the remote account.
+        const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(username + ':' + password));
+        const hex = [...new Uint8Array(digest)].map(n => n.toString(16).padStart(2, '0')).join('');
+        if (username !== 'nam' || hex !== '3c0a401b386004bcca3540dea7bcea54aca80b7ce7fcf9165265a4423d410419') {
+          throw Object.assign(new Error('Invalid profile'), { status: 401 });
+        }
+      } else {
+        await request({ action: 'login', username, password });
       }
       $('login-error').textContent = '';
       $('signin').reset();
-      save(sessionKey, 'nam');
+      save(sessionKey, localFile ? 'nam' : 'nam-cloud');
       openStudy();
-    } catch {
-      $('login-error').textContent = 'Hãy mở Study N2 qua HTTPS hoặc trực tiếp từ máy.';
+    } catch (error) {
+      $('login-error').textContent = error.status === 401 ? 'Tài khoản hoặc mật khẩu chưa đúng.'
+        : error.status === 429 ? 'Vui lòng thử lại sau một phút.'
+        : 'Không thể kết nối. Vui lòng thử lại.';
+      $('password').select();
     } finally { button.disabled = false; }
   });
   window.addEventListener('storage', event => {
     if (signedIn && (event.key === sessionKey || !event.key) && !event.newValue) signOut();
   });
-  if (load(sessionKey) === 'nam') openStudy();
+  if (load(sessionKey) === (localFile ? 'nam' : 'nam-cloud')) openStudy();
 })();
