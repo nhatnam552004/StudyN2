@@ -29,13 +29,21 @@ function validView(v) {
 async function sync(body, res) {
   const changes = Object.entries(body.stars || {});
   const progress = body.progress;
-  const timeOK = t => Number.isSafeInteger(t) && t >= 0 && t <= Date.now() + 300000;
+  const serverNow = Date.now();
+  const timeOK = t => Number.isSafeInteger(t) && t >= 0;
+  if (changes.some(([, value]) => timeOK(value?.at) && value.at > serverNow + 300000) ||
+      (progress && timeOK(progress.at) && progress.at > serverNow + 300000)) {
+    return res.status(400).json({ error: 'clock', serverNow });
+  }
   if (changes.length > 6000 || changes.some(([k,v]) => !validKey(k) || !timeOK(v?.at) || typeof v.on !== 'boolean') ||
       (progress && (!timeOK(progress.at) || !validView(progress.normal) || (progress.review && !validView(progress.review))))) {
     return res.status(400).json({ error: 'invalid' });
   }
-  for (let i = 0; i < 5; i++) {
-    const { data, etag } = await storage.read();
+  const hasEdits = changes.length > 0 || Boolean(progress);
+  for (let i = 0; i < 6; i++) {
+    if (i) await new Promise(resolve => setTimeout(resolve, 100 * 2 ** (i - 1) + Math.random() * 100));
+    const { data, etag, retry } = await storage.read(hasEdits);
+    if (retry) continue;
     let changed = false;
     // Retain removals so a device returning from offline cannot resurrect old stars.
     for (const [key, value] of changes) {
@@ -52,11 +60,11 @@ async function sync(body, res) {
       data.version++;
       if (!await storage.write(data, etag)) continue;
     }
-    if (!changes.length && !progress && body.version === data.version) return res.json({ version: data.version });
+    if (!changes.length && !progress && body.version === data.version) return res.json({ version: data.version, serverNow: Date.now() });
     const stars = Object.keys(data.stars).filter(key => data.stars[key].on);
-    return res.json({ stars, version: data.version, progress: data.progress });
+    return res.json({ stars, version: data.version, progress: data.progress, serverNow: Date.now() });
   }
-  return res.status(409).json({ error: 'retry' });
+  return res.status(409).json({ error: 'retry', serverNow: Date.now() });
 }
 
 module.exports = async (req, res) => {
@@ -90,7 +98,7 @@ module.exports = async (req, res) => {
     attempts.delete(ip);
     const token = (now + lifetime * 1000) + '.' + randomBytes(16).toString('hex');
     res.setHeader('Set-Cookie', 'study_n2=' + token + '.' + sign(token) + '; Max-Age=' + lifetime + cookie);
-    return res.json({});
+    return res.json({ serverNow: Date.now() });
   }
   if (!validSession(req)) return res.status(401).json({});
   try { return await sync(body, res); }

@@ -130,31 +130,52 @@
   let running = null;
   let timer;
   let lastEdit = 0;
+  let clockOffset = 0;
+  let retryCount = 0;
+  let retryAfter = 0;
+
+  function updateClock(serverNow, started) {
+    if (Number.isFinite(serverNow)) clockOffset = serverNow - (started + Date.now()) / 2;
+  }
+
+  function retrySync(delay) {
+    clearTimeout(timer);
+    retryAfter = Date.now() + delay;
+    timer = setTimeout(synchronize, delay);
+  }
 
   function stamp() {
-    lastEdit = Math.max(Date.now(), lastEdit + 1);
+    lastEdit = Math.max(Math.round(Date.now() + clockOffset), lastEdit + 1);
     return lastEdit;
   }
 
   async function request(body) {
+    const started = Date.now();
     const result = await fetch('/api/study', {
       method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Study': '1' },
       body: JSON.stringify(body), signal: AbortSignal.timeout(15000)
     });
-    if (!result.ok) throw Object.assign(new Error('Study API'), { status: result.status });
-    return result.json();
+    const data = await result.json().catch(() => ({}));
+    updateClock(data.serverNow, started);
+    if (!result.ok) throw Object.assign(new Error('Study API'), { status: result.status, code: data.error, serverNow: data.serverNow });
+    return data;
   }
 
   function schedule() {
     save(queueKey, pending);
     $('sync').textContent = 'Đang lưu…';
     clearTimeout(timer);
-    timer = setTimeout(synchronize, 1200);
+    timer = setTimeout(synchronize, Math.max(1200, retryAfter - Date.now()));
   }
 
-  function synchronize() {
+  function synchronize(force = false) {
     if (!signedIn || localFile) return;
     if (running) return running;
+    if (force !== true && Date.now() < retryAfter) return;
+    if (!navigator.onLine) {
+      $('sync').textContent = 'Đã lưu trên máy · Chờ mạng';
+      return;
+    }
     const session = generation;
     clearTimeout(timer);
     running = exchange(session).finally(() => {
@@ -169,6 +190,8 @@
     try {
       const data = await request({ action: 'sync', version, stars: sent, progress });
       if (session !== generation) return;
+      retryCount = 0;
+      retryAfter = 0;
       // Only acknowledge the edits included in this request.
       for (const [key, value] of Object.entries(sent)) {
         if (pending.stars[key] === value) delete pending.stars[key];
@@ -187,14 +210,32 @@
         }
       }
       version = data.version;
+      if (Number.isFinite(data.progress?.at)) lastEdit = Math.max(lastEdit, data.progress.at);
       $('sync').textContent = '✓ Đã đồng bộ';
+      $('sync').title = 'Đồng bộ ngay';
     } catch (error) {
       if (session !== generation) return;
       if (error.status === 401) {
         signOut();
         $('login-error').textContent = 'Đăng nhập lại để đồng bộ dữ liệu trên máy này.';
+      } else if (error.code === 'clock' && Number.isFinite(error.serverNow)) {
+        // Repair queued timestamps created on devices with incorrect clocks.
+        const edits = [...Object.values(pending.stars), pending.progress].filter(Boolean);
+        const future = edits.filter(edit => edit.at > error.serverNow + 300000);
+        if (future.length) {
+          const adjustment = Math.max(...future.map(edit => edit.at)) - error.serverNow;
+          for (const edit of future) edit.at = Math.max(1, edit.at - adjustment);
+          lastEdit = Math.round(error.serverNow);
+          save(queueKey, pending);
+        }
+        $('sync').textContent = 'Đã lưu trên máy · Đang thử lại';
+        retrySync(1200);
       } else {
-        $('sync').textContent = 'Chưa đồng bộ · Thử lại';
+        retryCount++;
+        $('sync').textContent = 'Đã lưu trên máy · Chờ đồng bộ';
+        $('sync').title = error.status === 409 ? 'Có thay đổi đồng thời. Nhấn để thử lại.'
+          : 'Kết nối máy chủ tạm thời gián đoạn. Tiến độ được giữ trên thiết bị.';
+        retrySync(Math.min(60000, 2000 * 2 ** Math.min(retryCount, 5)));
       }
     }
   }
@@ -312,6 +353,7 @@
     $('sync').hidden = localFile;
     if (localFile) return;
     version = -1;
+    retryAfter = retryCount = 0;
     pending = load(queueKey) || { stars: {} };
     // Existing browser data seeds only missing entries, including after a failed login.
     if (!load(queueKey)) {
@@ -710,15 +752,16 @@
   $('star').addEventListener('click', toggleStar);
   $('clear-stars').addEventListener('click', clearStars);
   $('review').addEventListener('click', () => reviewing ? restore(resume) : startReview());
-  $('sync').addEventListener('click', synchronize);
-  window.addEventListener('online', synchronize);
+  $('sync').addEventListener('click', () => synchronize(true));
+  window.addEventListener('online', () => synchronize(true));
+  window.addEventListener('offline', () => { if (signedIn && !localFile) $('sync').textContent = 'Đã lưu trên máy · Chờ mạng'; });
   window.addEventListener('focus', synchronize);
   document.addEventListener('visibilitychange', synchronize);
   setInterval(() => { if (!document.hidden) synchronize(); }, 20000);
   $('logout').addEventListener('click', async () => {
     if (!localFile) {
-      if (pending.progress || running) await synchronize();
-      if (pending.progress && signedIn) await synchronize();
+      if (pending.progress || running || Object.keys(pending.stars).length) await synchronize(true);
+      if ((pending.progress || Object.keys(pending.stars).length) && signedIn) await synchronize(true);
       if (!signedIn) return;
       request({ action: 'logout' }).catch(() => {});
     }
