@@ -19,8 +19,8 @@ window.TANGO_EXAMPLES = {
   },
   "t2": {
     "ja": "家族は本当にありがたい存在だ。",
-    "vi": "Gia đình thật y | sự là sự tôn tại đáng quý.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Gia đình thực sự là điều đáng trân quý.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 12
   },
   "x2-1": {
@@ -32,14 +32,14 @@ window.TANGO_EXAMPLES = {
   },
   "t3": {
     "ja": "家族みんなで問題に向き合っている。",
-    "vi": "Cả gia đình đối diện với van dé.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cả gia đình đang cùng nhau đối mặt với vấn đề.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 12
   },
   "t4": {
-    "ja": "最、家族のありがたさをつくづくと感じる。",
-    "vi": "Gan đây, tôi cảm nhận sâu sắc sự quý giá của gia đình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "最近、家族のありがたさをつくづくと感じる。",
+    "vi": "Gần đây, tôi thực sự cảm nhận được sự quý giá của gia đình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 12
   },
   "x4-1": {
@@ -57,9 +57,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông có một gia đình đông con phải chu cấp."
   },
   "t6": {
-    "ja": "とどゃを育てることが親の役目だ。",
-    "vi": "Nuôi day con là trách nhiệm của cha mẹ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "子どもを育てることが親の役目だ。",
+    "vi": "Nuôi dạy con là trách nhiệm của cha mẹ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 12
   },
   "t7": {
@@ -84,21 +84,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Các bậc cha mẹ trẻ thường chiều theo ý con."
   },
   "t8": {
-    "ja": "父に「おまえは世間知らずだと言われた。",
-    "vi": "Tôi bi cha nói “con thật khờ khao”.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "父に「おまえは世間知らずだ」と言われた。",
+    "vi": "Bố nói với tôi: “Con chẳng hiểu gì về thế sự cả.”",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 13
   },
   "t9": {
     "ja": "子どものしつけは、親の義務だ。",
-    "vi": "Việc giáo dục khuôn phép cho con cái là nghĩa vụ của cha mẹ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nuôi dạy con có nề nếp là nghĩa vụ của cha mẹ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 13
   },
   "t10": {
     "ja": "兄は妹のいたずらを母に言いつけた。",
-    "vi": "Anh tôi méc mẹ về việc em gái nghịch ngợm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh trai mách mẹ chuyện em gái nghịch ngợm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 13
   },
   "t11": {
@@ -110,14 +110,14 @@ window.TANGO_EXAMPLES = {
   },
   "t12": {
     "ja": "妹はアメリカに語学留学したいと言い出した。",
-    "vi": "Em gái tôi ngỏ ý muôn di Mỹ du học de học tiếng (Anh).",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Em gái tôi nói rằng muốn sang Mỹ du học để học ngoại ngữ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 13
   },
   "t13": {
     "ja": "親に自分の意思を伝えるのは難しい。",
-    "vi": "That khó dé truyền đạt ý chí của minh cho cha mẹ biết.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thật khó để truyền đạt ý muốn của mình cho cha mẹ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 13
   },
   "t14": {
@@ -154,9 +154,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t18": {
-    "ja": "革抽に遂らったことを、今は反省している。",
-    "vi": "Nay tôi phản tinh việc chống đối bó mẹ ngày xưa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "昔、親に逆らったことを、今は反省している。",
+    "vi": "Bây giờ tôi đang hối lỗi vì trước đây đã chống đối cha mẹ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 14
   },
   "x18-1": {
@@ -172,9 +172,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Con cái sẽ lớn ngay cả khi bạn để chúng yên."
   },
   "t20": {
-    "ja": "家族みんなで福母を介護している。",
-    "vi": "Mọi người trong gia đình cùng chăm sóc bà.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "家族みんなで祖母を介護している。",
+    "vi": "Cả gia đình cùng chăm sóc bà.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 14
   },
   "t21": {
@@ -200,9 +200,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t23": {
-    "ja": "来年、父の会社を継ぐとことになった。",
-    "vi": "Sang năm, tôi sẽ kế thừa công ty bố tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "来年、父の会社を継ぐことになった。",
+    "vi": "Tôi sẽ tiếp quản công ty của bố vào năm sau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 15
   },
   "x23-1": {
@@ -228,8 +228,8 @@ window.TANGO_EXAMPLES = {
   },
   "t25": {
     "ja": "実家の近くの病院で出産することにした。",
-    "vi": "Tôi quyet định sinh ở bệnh viện gần nhà bố mẹ ruột.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi quyết định sinh con ở bệnh viện gần nhà cha mẹ ruột.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 15
   },
   "x25-1": {
@@ -252,9 +252,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Những phát minh được sinh ra, có thể nói là cần thiết."
   },
   "t27": {
-    "ja": "国から友人が導びに米た。",
-    "vi": "Ban than từ nước sang chơi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "国から友人が遊びに来た。",
+    "vi": "Một người bạn từ quê nhà đến thăm tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 16
   },
   "t28": {
@@ -280,8 +280,8 @@ window.TANGO_EXAMPLES = {
   },
   "t30": {
     "ja": "彼と私はニックネームで呼び合っている。",
-    "vi": "Anh ay và tôi gọi nhau bằng biệt danh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy và tôi gọi nhau bằng biệt danh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 16
   },
   "x30-1": {
@@ -293,14 +293,14 @@ window.TANGO_EXAMPLES = {
   },
   "t31": {
     "ja": "一日の大半の時間を友達と過ごしている。",
-    "vi": "Tôi dành phân lớn thời gian trong ngày với bạn bè.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi dành phần lớn thời gian trong ngày với bạn bè.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 16
   },
   "t32": {
     "ja": "私は、いつも友人に恵まれている。",
     "vi": "Tôi luôn may mắn có được bạn bè.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 16
   },
   "t33": {
@@ -345,27 +345,27 @@ window.TANGO_EXAMPLES = {
     "vi": "Bạn nên bắt chước cách cư xử của người đó."
   },
   "t36": {
-    "ja": "親友起#秘密を打ち明けた。",
-    "vi": "Tôi chỉ bày tỏ bi mật với bạn thân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "親友だけに秘密を打ち明けた。",
+    "vi": "Tôi chỉ thổ lộ bí mật với bạn thân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 17
   },
   "t37": {
-    "ja": "私が試験に落ちたときり友達が励ましてくれた。",
-    "vi": "Khi tôi thi rớt, ban bè đã động viên tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私が試験に落ちたとき、友達が励ましてくれた。",
+    "vi": "Khi tôi thi trượt, bạn đã động viên tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 17
   },
   "t38": {
-    "ja": "大切な友達だから、/あえて厳しい也告もする。",
-    "vi": "Vi là bạn bè quan trọng, mới đám cảnh báo nghiêm khắc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "大切な友達だから、あえて厳しい忠告もする。",
+    "vi": "Vì là bạn quan trọng nên tôi cũng chủ động đưa ra lời khuyên nghiêm khắc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 17
   },
   "t39": {
-    "ja": "後多にふられたとき、友達がなぐさめてくれた。",
-    "vi": "Khi bị bạn gái chia tay, bạn bè đã an ủi tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼女にふられたとき、友達がなぐさめてくれた。",
+    "vi": "Khi tôi bị bạn gái chia tay, bạn đã an ủi tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 17
   },
   "t40": {
@@ -390,15 +390,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông đã chọn các tờ báo và liếc nhìn tình cờ trên trang đầu."
   },
   "t43": {
-    "ja": "彼女ができて、/友達にからかわれた。",
-    "vi": "Có bạn gái rồi thì tôi bị bạn bè trêu chọc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼女ができて、友達にからかわれた。",
+    "vi": "Khi có bạn gái, tôi bị bạn bè trêu chọc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 18
   },
   "t44": {
-    "ja": "仲間の飲み会では、放っも私が幹事だ。",
-    "vi": "Những budi ăn uống với bạn bè, tôi luôn làm cán sự.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "仲間の飲み会では、いつも私が幹事だ。",
+    "vi": "Trong các buổi nhậu của nhóm bạn, tôi luôn là người tổ chức.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 18
   },
   "t45": {
@@ -423,9 +423,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Thật quá đáng khi anh nên tiêu quá nhiều tiền."
   },
   "t48": {
-    "ja": "友達とふざけていたら『転んで中の骨を折った。",
-    "vi": "Tôi đùa giỡn với bạn, té ngã và gay xương chân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "友達とふざけていたら、転んで足の骨を折った。",
+    "vi": "Khi đùa nghịch với bạn, tôi bị ngã và gãy xương chân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 18
   },
   "t49": {
@@ -455,9 +455,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy tự nấu theo cách của mình."
   },
   "t52": {
-    "ja": "束大家さんに会ったので、おじぎした。",
-    "vi": "Hoi sáng, vì gặp chủ nhà nên tôi da cúi chào.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "朝、大家さんに会ったので、おじぎした。",
+    "vi": "Sáng nay gặp chủ nhà nên tôi đã cúi chào.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 19
   },
   "t53": {
@@ -476,14 +476,14 @@ window.TANGO_EXAMPLES = {
   },
   "t54": {
     "ja": "私のアパートの大家さんは、とても親切な人だ。",
-    "vi": "Chủ căn hộ của tôi là người rat tử té.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chủ nhà trọ của tôi là một người rất tốt bụng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 19
   },
   "t55": {
-    "ja": "大の飼い主同士が公園でおしゃべりをしている。",
-    "vi": "Những người cùng là chủ nuôi chó trò chuyện ở công viên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "犬の飼い主同士が公園でおしゃべりをしている。",
+    "vi": "Những người nuôi chó đang trò chuyện trong công viên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 19
   },
   "t56": {
@@ -502,14 +502,14 @@ window.TANGO_EXAMPLES = {
   },
   "t58": {
     "ja": "後ろから名前を呼ばれて、振り返った。",
-    "vi": "O Bị gọi tên từ phía sau, tôi ngoanh lại nhin.@Nhin lại thời sinh viên, thấy thật nhớ nhung.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi được ai đó gọi tên từ phía sau nên quay lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 20
   },
   "t59": {
     "ja": "以前お世話になった人に再会した。",
-    "vi": "Toi gặp lại người mình da chịu on lúc trước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi gặp lại người từng giúp đỡ mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 20
   },
   "t60": {
@@ -527,15 +527,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Trí nhớ của tôi trống rỗng về chủ đề này."
   },
   "t61": {
-    "ja": "心当たりのない番号から電話が、/かかってきた。",
-    "vi": "Một cuộc điện ) | thoại từ số mà tôi không biết gọi đến.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "心当たりのない番号から電話がかかってきた。",
+    "vi": "Có cuộc gọi đến từ số điện thoại tôi không biết.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 20
   },
   "t62": {
-    "ja": "川田きんの名前と顔が結びつかない。",
-    "vi": "chị Kawada dù biết tên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "川田さんの名前と顔が結びつかない。",
+    "vi": "Tôi không thể liên hệ tên anh Kawata với khuôn mặt của anh ấy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 20
   },
   "x62-1": {
@@ -570,9 +570,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t66": {
-    "ja": "いろいろな団の人とコミュニケーションを持ちたい。",
-    "vi": "Tôi muốn giao tiếp với người của nhiều nước khác nhau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "いろいろな国の人とコミュニケーションを持ちたい。",
+    "vi": "Tôi muốn giao tiếp với người ở nhiều quốc gia khác nhau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 21
   },
   "t67": {
@@ -581,9 +581,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t68": {
-    "ja": "衣なではない\r\n彼とは直接の友達ではない。",
-    "vi": "Tôi không phải là bạn trực tiếp với anh ấy.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼とは直接の友達ではない。",
+    "vi": "Tôi không phải là bạn trực tiếp của anh ấy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 21
   },
   "x68-1": {
@@ -621,8 +621,8 @@ window.TANGO_EXAMPLES = {
   },
   "t73": {
     "ja": "彼は会社の同期と、とても仲がいい。",
-    "vi": "Anh ấy là bạn cùng kỳ ở công ty, rất thân thiết.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy rất thân thiết với đồng nghiệp vào công ty cùng đợt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 22
   },
   "t74": {
@@ -688,8 +688,8 @@ window.TANGO_EXAMPLES = {
   },
   "t80": {
     "ja": "僕が彼女とつり合っているかどうか心配だ。",
-    "vi": "Tôi lo không biết có hợp với cô ay không.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi lo không biết mình có xứng với cô ấy không.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 23
   },
   "t81": {
@@ -707,15 +707,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Có thể nói là nó đã trưởng thành rồi."
   },
   "t83": {
-    "ja": "人はしばらく視線を合わせなかった。",
-    "vi": "Hai người không nhìn vào mắt nhau một thời gian.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "二人はしばらく視線を合わせなかった。",
+    "vi": "Hai người đã không nhìn vào mắt nhau trong một lúc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 24
   },
   "t84": {
     "ja": "彼は彼女をじっと見つめていた。",
     "vi": "Anh ấy nhìn chằm chằm vào cô ấy.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 24
   },
   "x84-1": {
@@ -725,8 +725,8 @@ window.TANGO_EXAMPLES = {
   },
   "t85": {
     "ja": "彼女に気づかれて、目をそらした。",
-    "vi": "Bi cô ấy nhận ra, nên tôi lang tránh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bị cô ấy nhận ra nên tôi quay mắt đi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 24
   },
   "t86": {
@@ -744,9 +744,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy nháy mắt với anh ta."
   },
   "t87": {
-    "ja": "もしかすると、/彼は私のことが好きかもしれない。",
-    "vi": "Biết đâu chừng, có lẽ anh ấy thích tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "もしかすると、彼は私のことが好きかもしれない。",
+    "vi": "Có lẽ anh ấy thích tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 24
   },
   "x87-1": {
@@ -792,15 +792,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Ngài không đến đây vì cớ bệnh tật."
   },
   "t91": {
-    "ja": "彼女は恥ずかしそうにうつむぃた。",
-    "vi": "Cô ấy cúi xuống trông có vẻ xấu ho.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼女は恥ずかしそうにうつむいた。",
+    "vi": "Cô ấy cúi mặt xuống với vẻ ngượng ngùng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 25
   },
   "t92": {
-    "ja": "親に内縮にして、こそこそ付き合うのは嫌だ。",
-    "vi": "Tôi ghét việc giấu bb me, lén lút quen nhau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "親に内緒にして、こそこそ付き合うのは嫌だ。",
+    "vi": "Tôi không thích yêu đương lén lút, giấu cha mẹ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 25
   },
   "x92-1": {
@@ -921,9 +921,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông tìm nơi trú mưa."
   },
   "t105": {
-    "ja": "きなことが彼女の誤解を招いてしまった。",
-    "vi": "Một việc nhỏ đã dẫn đến sự hiểu nhằm của cô ấy.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "小さなことが彼女の誤解を招いてしまった。",
+    "vi": "Một việc nhỏ đã khiến cô ấy hiểu lầm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 28
   },
   "t106": {
@@ -935,8 +935,8 @@ window.TANGO_EXAMPLES = {
   },
   "t107": {
     "ja": "彼女は言い訳が多い人だ。",
-    "vi": "Cô ấy là người nhiều biện bạch.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy là người hay viện cớ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 28
   },
   "t108": {
@@ -949,7 +949,7 @@ window.TANGO_EXAMPLES = {
   "t109": {
     "ja": "あの人は、いつも私をばかにしている。",
     "vi": "Người đó lúc nào cũng xem thường tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 28
   },
   "t110": {
@@ -966,20 +966,20 @@ window.TANGO_EXAMPLES = {
   },
   "t112": {
     "ja": "彼は人をほめず、いつもけなしている。",
-    "vi": "Anh ta không khen ngợi ma luôn bôi nhọ người khác.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy chẳng khen ai mà luôn chê bai người khác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 30
   },
   "t113": {
-    "ja": "彼女が稀っているときは、だまるしかない。",
-    "vi": "Khi cô ấy tức giận thì chỉ có im lặng mà thôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼女が怒っているときは、だまるしかない。",
+    "vi": "Khi cô ấy giận, tôi chỉ còn cách im lặng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 30
   },
   "t114": {
     "ja": "彼女は怖い顔で、じっと彼をにらんだ。",
-    "vi": "Cô ay chăm chăm lườm anh ấy với nét mặt đáng sợ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy nhìn chằm chằm vào anh ấy với nét mặt đáng sợ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 30
   },
   "t115": {
@@ -991,14 +991,14 @@ window.TANGO_EXAMPLES = {
   },
   "t116": {
     "ja": "知り合いにだまされて、お金を貸してしまった。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 30,
-    "vi": "Tôi bị một người quen lừa và cho anh vay tiền."
+    "vi": "Tôi bị một người quen lừa và cho người đó vay tiền."
   },
   "t117": {
     "ja": "うそをついたせいで、彼とけんかになった。",
     "vi": "Vì nói dối mà tôi đã cãi nhau với anh ấy.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 30
   },
   "x117-1": {
@@ -1010,8 +1010,8 @@ window.TANGO_EXAMPLES = {
   },
   "t118": {
     "ja": "彼女の行為が、どうしても許せない。",
-    "vi": "Hành vi của cô ấy thật không thê tha thứ được.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi không thể tha thứ cho hành vi của cô ấy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 30
   },
   "x118-1": {
@@ -1050,9 +1050,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi không trách anh vì đánh anh ta."
   },
   "t122": {
-    "ja": "色進とは、お金の貸し借りをしない方がいい。",
-    "vi": "Bạn bè thì không nên vay va cho vay tiền.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "友達とは、お金の貸し借りをしない方がいい。",
+    "vi": "Tốt nhất không nên vay mượn tiền bạc với bạn bè.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 31
   },
   "t123": {
@@ -1094,9 +1094,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t128": {
-    "ja": "鍛とけんかして、家を追い出された。",
-    "vi": "Tôi cãi nhau với bố và bị đuôi ra khỏi nhà.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "父とけんかして、家を追い出された。",
+    "vi": "Tôi cãi nhau với bố và bị đuổi ra khỏi nhà.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 32
   },
   "t129": {
@@ -1182,7 +1182,7 @@ window.TANGO_EXAMPLES = {
   "t137": {
     "ja": "ここではペットを飼ってはいけない決まりがある。",
     "vi": "Ở đây có quy định không được nuôi thú cưng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 35
   },
   "x137-1": {
@@ -1208,14 +1208,14 @@ window.TANGO_EXAMPLES = {
   },
   "t139": {
     "ja": "日本でマイホームを買うのが夢だ。",
-    "vi": "Mua nhà riêng ở Nhat là mo ước của tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi mơ ước mua một ngôi nhà riêng ở Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 36
   },
   "t140": {
     "ja": "やっぱりふるさとの我が家が一番だ。",
-    "vi": "Đúng là nhà minh ở quê van là nhất.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Quả nhiên nhà mình ở quê vẫn là tuyệt nhất.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 36
   },
   "x140-1": {
@@ -1231,21 +1231,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Giới trẻ của đất nước chúng ta thờ ơ với chính trị."
   },
   "t141": {
-    "ja": "守家は家屋は大きくないが、/麻がとても広い。",
-    "vi": "Nha bố mẹ ruột tôi nhà cửa không lớn nhưng vườn rất rộng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "実家は家屋は大きくないが、庭がとても広い。",
+    "vi": "Nhà ở quê tôi không lớn nhưng khu vườn rất rộng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 36
   },
   "t142": {
     "ja": "あの青い屋根が山田さんの家です。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 36,
-    "vi": "Ngôi nhà có mái nhà màu xanh là nhà của gia đình Yamada."
+    "vi": "Ngôi nhà có mái xanh kia là nhà anh/chị Yamada."
   },
   "t143": {
     "ja": "この家には洗面所に洗濯機を置くスペースがある。",
-    "vi": "Nhà này có khoảng trong ở phòng rửa mặt de đặt máy giặt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ngôi nhà này có chỗ để đặt máy giặt trong phòng rửa mặt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 36
   },
   "t144": {
@@ -1278,8 +1278,8 @@ window.TANGO_EXAMPLES = {
   },
   "t148": {
     "ja": "そのドアは手前に引いてください。",
-    "vi": "Vui lòng kéo cánh cửa đó về phía trước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vui lòng kéo cánh cửa đó về phía mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 37
   },
   "t149": {
@@ -1308,20 +1308,20 @@ window.TANGO_EXAMPLES = {
   },
   "t150": {
     "ja": "この家は木の温もりが感じられる。",
-    "vi": "Ngôi nhà này có cảm giác ấm áp của gỗ cây.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ngôi nhà này mang lại cảm giác ấm áp của gỗ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 37
   },
   "t151": {
-    "ja": "うちは頑丈なので、地震が起きでも大丈夫だ。",
-    "vi": "Nhà tôi vững chắc nên động đất có xảy ra cũng không sao.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "うちは頑丈なので、地震が起きても大丈夫だ。",
+    "vi": "Nhà tôi chắc chắn nên dù có động đất cũng không sao.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 37
   },
   "t152": {
-    "ja": "今日はマンションのエレベーターが点検中で、生\r\nよでんけんちゅトー\r\nかない。",
-    "vi": "Hôm nay thang may của căn hộ dang trong thời gian bảo dưỡng nên không hoạt động.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今日はマンションのエレベーターが点検中で、動かない。",
+    "vi": "Hôm nay thang máy chung cư đang được kiểm tra nên không hoạt động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 37
   },
   "t153": {
@@ -1333,14 +1333,14 @@ window.TANGO_EXAMPLES = {
   },
   "t154": {
     "ja": "上の部屋で大きな物音がする。",
-    "vi": "Phòng trên có tiếng động lớn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Có tiếng động lớn từ phòng phía trên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 39
   },
   "t155": {
     "ja": "防犯のために、ドアに特別な鍵をつけた。",
-    "vi": "Để phòng chống tội phạm, tôi đã khóa cửa băng chìa khóa đặc biệt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Để phòng chống trộm cắp, tôi đã lắp khóa đặc biệt cho cửa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 39
   },
   "x155-1": {
@@ -1354,9 +1354,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t156": {
-    "ja": "同じアパートに犯人が住んでいたなんて、ぞっと\r\nする。",
-    "vi": "Gì chứ tên tội phạm đã sống cùng căn hộ thì sợ ghê.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "同じアパートに犯人が住んでいたなんて、ぞっとする。",
+    "vi": "Nghĩ đến việc thủ phạm từng sống cùng khu căn hộ khiến tôi rùng mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 39
   },
   "t157": {
@@ -1476,8 +1476,8 @@ window.TANGO_EXAMPLES = {
   },
   "t166": {
     "ja": "私は税金を、きちんと納めている。",
-    "vi": "Tôi nộp thuế day | đủ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nộp thuế đầy đủ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 41
   },
   "t167": {
@@ -1496,8 +1496,8 @@ window.TANGO_EXAMPLES = {
   },
   "t168": {
     "ja": "日本の公共料金は私の国よりずっと高い。",
-    "vi": "Tiền công cộng ở Nhật cao hơn hăn so với nước tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Phí dịch vụ công ích ở Nhật cao hơn hẳn nước tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 41
   },
   "t169": {
@@ -1515,9 +1515,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Làm ơn chuyển 450 đô cho tài khoản của tôi."
   },
   "t170": {
-    "ja": "光欠偶は銀行の引き落としにしている。",
-    "vi": "Tiền điện nước ga được rút từ ngân hàng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "光熱費は銀行の引き落としにしている。",
+    "vi": "Tôi thanh toán tiền điện, nước, gas bằng hình thức trích nợ ngân hàng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 41
   },
   "x170-1": {
@@ -1538,9 +1538,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t173": {
-    "ja": "人暮らしの自炊は高くつくこともある。",
-    "vi": "Việc tự nấu ăn khi sống một mình cũng có khi đắt đỏ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "一人暮らしの自炊は高くつくこともある。",
+    "vi": "Tự nấu ăn khi sống một mình đôi khi cũng tốn kém.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 42
   },
   "x173-1": {
@@ -1550,14 +1550,14 @@ window.TANGO_EXAMPLES = {
   },
   "t174": {
     "ja": "ときどき銀行の残高をチェックする。",
-    "vi": "Thinh thoảng, tôi kiểm tra số du trong ngân hàng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thỉnh thoảng tôi kiểm tra số dư ngân hàng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 42
   },
   "t175": {
-    "ja": "せっせとパイトして、少しでも貯金したい。",
-    "vi": "Tôi cham chi lam thêm dé tiết kiệm dù chi một chút.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "せっせとバイトして、少しでも貯金したい。",
+    "vi": "Tôi muốn chăm chỉ làm thêm để tiết kiệm dù chỉ một chút.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 42
   },
   "t176": {
@@ -1569,14 +1569,14 @@ window.TANGO_EXAMPLES = {
   },
   "t177": {
     "ja": "給料から生活費を差し引くと、貯金はできない。",
-    "vi": "Nếu trừ chi phí sinh hoạt từ tiền lương thì không thể tiết kiệm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nếu trừ chi phí sinh hoạt từ tiền lương thì không thể tiết kiệm được.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 42
   },
   "t178": {
     "ja": "いつも節約に努めている。",
-    "vi": "Toi luôn cô gắng tiết kiệm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi luôn cố gắng tiết kiệm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 42
   },
   "x178-1": {
@@ -1586,8 +1586,8 @@ window.TANGO_EXAMPLES = {
   },
   "t179": {
     "ja": "友達に飲み会の勘定を立て替えてもらった。",
-    "vi": "TOi nhờ bạn tạm ứng trước tiền budi ăn uống.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nhờ bạn trả hộ tiền buổi nhậu trước.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 42
   },
   "t180": {
@@ -1631,9 +1631,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh có quá nhiều sở thích và không thích."
   },
   "t184": {
-    "ja": "色の好物は内料理と革い物だ。",
-    "vi": "Món yêu thích của tôi là món thịt và đồ ngọt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私の好物は肉料理と甘い物だ。",
+    "vi": "Món tôi thích là các món thịt và đồ ngọt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 44
   },
   "x184-1": {
@@ -1644,9 +1644,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Pizza là món tôi thích nhất."
   },
   "t185": {
-    "ja": "味の渡料理は、すぐ飽きる。",
-    "vi": "Món ăn dậm da thì ngán liền.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "味の濃い料理は、すぐ飽きる。",
+    "vi": "Tôi nhanh chán những món có vị đậm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 44
   },
   "t186": {
@@ -1656,8 +1656,8 @@ window.TANGO_EXAMPLES = {
   },
   "t187": {
     "ja": "この店の料理は、とてもボリュームがある。",
-    "vi": "Món ăn ở tiệm này lượng rất nhiều.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Món ăn ở quán này có khẩu phần rất lớn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 44
   },
   "t188": {
@@ -1688,8 +1688,8 @@ window.TANGO_EXAMPLES = {
   },
   "t191": {
     "ja": "こんなにうまいラーメンは食べたことがない。",
-    "vi": "Tôi chưa từng ăn món mi ramen ngon như thé này.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi chưa từng ăn mì ramen ngon đến thế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 45
   },
   "t192": {
@@ -1715,8 +1715,8 @@ window.TANGO_EXAMPLES = {
   },
   "t195": {
     "ja": "昼ご飯はファミレスで食べた。",
-    "vi": "Tôi đã ăn trưa ở nhà hàng gia đình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi ăn trưa tại nhà hàng gia đình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 46
   },
   "x195-1": {
@@ -1725,9 +1725,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t196": {
-    "ja": "彼にフランス料理のフルコースを、ごちそうして\r\nもらった。",
-    "vi": "Tôi được anh ấy đãi bữa ăn Pháp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼にフランス料理のフルコースを、ごちそうしてもらった。",
+    "vi": "Tôi được anh ấy chiêu đãi một bữa món Pháp đầy đủ các món.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 46
   },
   "t197": {
@@ -1739,15 +1739,15 @@ window.TANGO_EXAMPLES = {
   },
   "t198": {
     "ja": "料理がなかなか来ないので、催促した。",
-    "vi": "Mãi không thay thức ăn đem lên nên tôi đã hồi thúc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Món ăn mãi chưa được mang lên nên tôi đã giục.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 46
   },
   "t199": {
     "ja": "カードで会計を済ませた。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 46,
-    "vi": "Tôi trả bằng thẻ tín dụng."
+    "vi": "Tôi thanh toán hóa đơn bằng thẻ."
   },
   "x199-1": {
     "ja": "食事が終わって勘定を頼んだ。",
@@ -1769,9 +1769,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh có thể cho tôi xem anh phục vụ gì trong bữa tiệc được không?"
   },
   "t201": {
-    "ja": "ビュッフェでトレイの上に食べたいものを工せた。",
-    "vi": "An buffet nên tôi đã cho những gì muốn ăn lên khay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "ビュッフェでトレイの上に食べたいものを載せた。",
+    "vi": "Ở tiệc buffet, tôi đặt các món muốn ăn lên khay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 47
   },
   "t202": {
@@ -1790,8 +1790,8 @@ window.TANGO_EXAMPLES = {
   },
   "t204": {
     "ja": "パーティーの会場にずらりとごちそうが並んだ。",
-    "vi": "O hội trường bữa tiệc, thức ăn được bày biện trai dài.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Các món ngon được bày thành hàng dài ở địa điểm tổ chức tiệc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 47
   },
   "x204-1": {
@@ -1801,8 +1801,8 @@ window.TANGO_EXAMPLES = {
   },
   "t205": {
     "ja": "日本人の主食は米だ。",
-    "vi": "Thức ăn chính của người Nhật là com.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Lương thực chính của người Nhật là gạo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 47
   },
   "t206": {
@@ -1840,8 +1840,8 @@ window.TANGO_EXAMPLES = {
   },
   "t208": {
     "ja": "私の特製ケーキで彼の誕生日を祝う。",
-    "vi": "Tôi chúc mừng sinh nhật anh ay băng chiếc bánh kem làm đặc biệt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi chúc mừng sinh nhật anh ấy bằng chiếc bánh kem đặc biệt do mình làm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 48
   },
   "t209": {
@@ -1906,21 +1906,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Xin hãy ghi lại tài khoản của tôi về món đồ đã trả lại."
   },
   "t216": {
-    "ja": "商品の代金は返金してもらえたが、手数料を取ら\r\n電だいきん。",
-    "vi": "Được hoàn tiền mua hàng nhưng bị lấy tiền phí dịch vụ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "商品の代金は返金してもらえたが、手数料を取られた。",
+    "vi": "Tôi được hoàn tiền hàng nhưng bị thu phí.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 50
   },
   "t217": {
     "ja": "二つのスーパーが価格の競争をしている。",
-    "vi": "Hai siêu thị đang cạnh tranh giá cả.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hai siêu thị đang cạnh tranh về giá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 50
   },
   "t218": {
     "ja": "ネットでは高価な物は買わないことにしている。",
-    "vi": "Tôi quyết định không mua hàng dat tiền qua mạng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi quyết định không mua đồ đắt tiền trên mạng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 50
   },
   "x218-1": {
@@ -1953,8 +1953,8 @@ window.TANGO_EXAMPLES = {
   },
   "t222": {
     "ja": "この価格には消費税が入っていますか。",
-    "vi": "Giá này đã có thuế tiêu thụ chưa?",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Mức giá này đã bao gồm thuế tiêu dùng chưa?",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 50
   },
   "t223": {
@@ -1975,9 +1975,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t225": {
-    "ja": "ご年に数回、北海道のお菓子を取り寄せている。",
-    "vi": "Một năm may lần, tôi đặt mua bánh kẹo Hokkaido gửi đến.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "一年に数回、北海道のお菓子を取り寄せている。",
+    "vi": "Mỗi năm vài lần, tôi đặt mua bánh kẹo từ Hokkaido.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 51
   },
   "x225-1": {
@@ -2003,8 +2003,8 @@ window.TANGO_EXAMPLES = {
   },
   "t227": {
     "ja": "そろそろ車を買い換えようと考えている。",
-    "vi": "Tôi dang định chuẩn bị mua đổi xe hơi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đang nghĩ đến việc sắp đổi xe.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 51
   },
   "x227-1": {
@@ -2034,9 +2034,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Thầy giáo phân phát tờ rơi."
   },
   "t230": {
-    "ja": "支払いのときに、この導を切り取って出すと安くなる\r\nしはらけん。",
-    "vi": "Cắt phiếu này đưa ra khi trả tiền sẽ rẻ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "支払いのときに、この券を切り取って出すと安くなる。",
+    "vi": "Khi thanh toán, cắt phiếu này ra và đưa cho nhân viên thì sẽ được giảm giá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 52
   },
   "t231": {
@@ -2067,8 +2067,8 @@ window.TANGO_EXAMPLES = {
   },
   "t234": {
     "ja": "スカートは試着して買わないと心配だ。",
-    "vi": "Toi thấy lo lắng nếu mua váy đầm mà không mặc thử.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi thấy lo nếu mua váy mà không thử.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 52
   },
   "x234-1": {
@@ -2105,15 +2105,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi đã khuyến khích chị đừng lợi dụng người khác vì lợi ích của chị."
   },
   "t238": {
-    "ja": "あの店は広くないが、わりと商品が充実してぃる。",
-    "vi": "Cửa tiệm đó không rộng nhưng hàng hóa khá là đầy đủ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "あの店は広くないが、わりと商品が充実している。",
+    "vi": "Cửa hàng đó không rộng nhưng hàng hóa khá phong phú.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 53
   },
   "t239": {
-    "ja": "思いた商品の実物が写真と全く違う。",
-    "vi": "Sản phẩm thật được gửi đến hoàn toàn khác với trong hình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "届いた商品の実物が写真と全く違う。",
+    "vi": "Sản phẩm thực tế nhận được hoàn toàn khác ảnh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 53
   },
   "t240": {
@@ -2131,9 +2131,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Đặt nó ở bất cứ đâu có chỗ trống."
   },
   "t242": {
-    "ja": "家家を出て、現在は一人暮らしです。",
-    "vi": "Tôi rời khỏi nhà bố mẹ ruột và hiện tại sống một mình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "実家を出て、現在は一人暮らしです。",
+    "vi": "Tôi đã rời nhà cha mẹ và hiện sống một mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 54
   },
   "t243": {
@@ -2145,8 +2145,8 @@ window.TANGO_EXAMPLES = {
   },
   "t244": {
     "ja": "長い年月をかけて、この木はこんなに成長した。",
-    "vi": "Trải qua những thang năm dai, cái cây này đã trưởng thành như thé này.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Qua nhiều năm, cây này đã lớn đến thế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 54
   },
   "t245": {
@@ -2158,8 +2158,8 @@ window.TANGO_EXAMPLES = {
   },
   "t246": {
     "ja": "忘年会の日時はメールでお知らせします。",
-    "vi": "Tôi sẽ thông báo ngày giờ tiệc tất niên bằng e-mail.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi sẽ thông báo ngày giờ tiệc tất niên qua email.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 54
   },
   "x246-1": {
@@ -2185,20 +2185,20 @@ window.TANGO_EXAMPLES = {
   },
   "t249": {
     "ja": "年間の訪日観光客が急に増えた。",
-    "vi": "Số khách du lịch thăm Nhật Bản trong năm đã tăng đột ngột.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Số du khách đến thăm Nhật Bản trong năm đã tăng đột ngột.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 55
   },
   "t250": {
     "ja": "この店は年中無休だ。",
-    "vi": "Cửa tiệm này suốt năm khônø nøhi Bồ tôi chơi son quanh năm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cửa hàng này mở cửa quanh năm không nghỉ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 55
   },
   "t251": {
     "ja": "本年もよろしくお願いします。",
-    "vi": "Năm nay cũng xin được giúp đỡ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Năm nay cũng mong được anh/chị giúp đỡ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 55
   },
   "t252": {
@@ -2209,16 +2209,16 @@ window.TANGO_EXAMPLES = {
     "vi": "Công ty đang hoạt động dưới sự quản lý của người Nhật."
   },
   "t253": {
-    "ja": "この辺りで夜間の一人歩きは危胸だ。",
-    "vi": "Di bộ một minh budi tối ở khu vực này thi nguy hiểm đấy.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この辺りで夜間の一人歩きは危険だ。",
+    "vi": "Đi bộ một mình ban đêm ở khu vực này rất nguy hiểm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 55
   },
   "t254": {
     "ja": "田中はただ今席を外しております。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 55,
-    "vi": "Hiện giờ, Taka không còn là bàn làm việc của anh ta nữa."
+    "vi": "Anh/chị Tanaka hiện đang rời khỏi chỗ ngồi."
   },
   "t255": {
     "ja": "父は先ほど帰宅したところです。",
@@ -2242,21 +2242,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Bí mật của hắn sẽ được tiết lộ sớm thôi."
   },
   "t257": {
-    "ja": "庄しいことは後日決めましょう。",
-    "vi": "Những việc chi tiết đề sau hãy quyết định.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "詳しいことは後日決めましょう。",
+    "vi": "Chúng ta hãy quyết định các chi tiết vào hôm khác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 56
   },
   "t258": {
-    "ja": "今は小雨だだが、やがて雨も風も強くなるだろう。",
-    "vi": "Bây giờ mua nhỏ nhưng chẳng mấy chốc cả mưa lẫn gió sẽ mạnh lên không chừng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今は小雨だが、やがて雨も風も強くなるだろう。",
+    "vi": "Bây giờ mưa nhỏ nhưng chẳng bao lâu mưa và gió sẽ mạnh hơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 56
   },
   "t259": {
     "ja": "いずれ子ども達も自立して、家を出ていく。",
-    "vi": "Rồi thì con cái cũng sẽ tự lập và rời khỏi nhà thôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Rồi các con cũng sẽ tự lập và rời khỏi nhà.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 56
   },
   "t260": {
@@ -2275,8 +2275,8 @@ window.TANGO_EXAMPLES = {
   },
   "t262": {
     "ja": "会議の予定をあらかじめ教えてください。",
-    "vi": "Vui lòng cho biết trước dự định của budi họp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vui lòng cho tôi biết trước lịch cuộc họp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 56
   },
   "x262-1": {
@@ -2288,8 +2288,8 @@ window.TANGO_EXAMPLES = {
   },
   "t263": {
     "ja": "従来のやり方を、そろそろ変えた方がいい。",
-    "vi": "Nên chuan bj thay đôi cách làm lâu nay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đã đến lúc nên thay đổi cách làm từ trước đến nay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 56
   },
   "t264": {
@@ -2316,8 +2316,8 @@ window.TANGO_EXAMPLES = {
   },
   "t266": {
     "ja": "一生のお願いです。",
-    "vi": "Đây là nguyện vọng ca đời tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đây là lời cầu xin cả đời của tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 57
   },
   "t267": {
@@ -2373,9 +2373,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t272": {
-    "ja": "間ご飯は乳製品とサラダだ。",
-    "vi": "Cơm sáng là sản phẩm làm từ sữa va rau trộn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "朝ご飯は乳製品とサラダだ。",
+    "vi": "Bữa sáng là các sản phẩm từ sữa và salad.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 60
   },
   "t273": {
@@ -2393,9 +2393,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Chúng ta không thể làm gì nếu không có muối dù chỉ một ngày."
   },
   "t275": {
-    "ja": "王新聞配達のバイトをしている。",
-    "vi": "Budi sáng, tôi làm thêm công việc phát báo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "朝、新聞配達のバイトをしている。",
+    "vi": "Tôi làm thêm công việc giao báo vào buổi sáng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 61
   },
   "x275-1": {
@@ -2407,20 +2407,20 @@ window.TANGO_EXAMPLES = {
   },
   "t276": {
     "ja": "ネットニュースの見出しをざっと見る。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 61,
-    "vi": "g tôi lướt qua các hàng tít tin tức trên Internet."
+    "vi": "Tôi lướt qua các tiêu đề tin tức trên mạng."
   },
   "t277": {
     "ja": "私は新聞を一切読まない。",
     "vi": "Tôi hoàn toàn không đọc báo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 61
   },
   "t278": {
     "ja": "洗濯の合間にネットでニュースを読む。",
-    "vi": "Trong lúc giặt đồ, tôi đọc tin tức trên mạng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trong lúc chờ giặt đồ, tôi đọc tin tức trên mạng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 61
   },
   "t279": {
@@ -2456,8 +2456,8 @@ window.TANGO_EXAMPLES = {
   },
   "t284": {
     "ja": "ごみを出しに行くと、いつも隣の人とすれ違う。",
-    "vi": "Khi di đổ rac, tôi luôn gặp người hàng xóm đi ngược chiều lại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi đi đổ rác, tôi luôn đi ngang qua người hàng xóm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 62
   },
   "t285": {
@@ -2504,9 +2504,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t289": {
-    "ja": "]昌康を決めて、仁酒にめりはりをつけている。",
-    "vi": "Quyết định công việc hàng ngày đê tạo nhịp độ trong cuộc sông.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "日課を決めて、生活にめりはりをつけている。",
+    "vi": "Tôi đặt ra lịch sinh hoạt hằng ngày để tạo nhịp độ cho cuộc sống.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 63
   },
   "t290": {
@@ -2539,8 +2539,8 @@ window.TANGO_EXAMPLES = {
   },
   "t294": {
     "ja": "家に帰ったら、まず窓を開けて換気する。",
-    "vi": "Sau khi về nhà, trước tiên tôi mở cửa sô đê thông gió.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Về đến nhà, trước tiên tôi mở cửa sổ để thông gió.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 63
   },
   "t295": {
@@ -2564,8 +2564,8 @@ window.TANGO_EXAMPLES = {
   },
   "t298": {
     "ja": "食事を後回しにして、宿題を片付ける。",
-    "vi": "Việc ăn uống dé sau, tôi làm cho xong bai tập.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi hoãn việc ăn uống để làm xong bài tập trước.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 64
   },
   "t299": {
@@ -2589,8 +2589,8 @@ window.TANGO_EXAMPLES = {
   },
   "t301": {
     "ja": "エアコンの温度を調節する。",
-    "vi": "Tôi điều chỉnh nhiệt độ của máy điều hòa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi điều chỉnh nhiệt độ máy điều hòa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 64
   },
   "x301-1": {
@@ -2599,9 +2599,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t302": {
-    "ja": ")①家に帰ったら、ゆったりした気分で過ごす。",
-    "vi": "Về đến nhà rồi thi cảm giác thong thả.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "家に帰ったら、ゆったりした気分で過ごす。",
+    "vi": "Về đến nhà, tôi thư thả nghỉ ngơi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 64
   },
   "t303": {
@@ -2627,14 +2627,14 @@ window.TANGO_EXAMPLES = {
   },
   "t305": {
     "ja": "テレビを見ながらつい独り言を言ってしまう。",
-    "vi": "TOi vừa xem tivi vừa nói chuyện một mình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi xem tivi, tôi vô thức nói chuyện một mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 65
   },
   "t306": {
-    "ja": "系、風呂場で歌を歌っている。",
+    "ja": "毎晩、風呂場で歌を歌っている。",
     "vi": "Mỗi tối tôi đều hát trong phòng tắm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 65
   },
   "t307": {
@@ -2657,9 +2657,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi luôn thức dậy trong tâm trạng tốt."
   },
   "t309": {
-    "ja": "人暮らしなので、いつも用心している。",
-    "vi": "Vì tôi song một mình nên luôn can thận.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "一人暮らしなので、いつも用心している。",
+    "vi": "Vì sống một mình nên tôi luôn cẩn thận.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 65
   },
   "x309-1": {
@@ -2678,9 +2678,9 @@ window.TANGO_EXAMPLES = {
   },
   "t311": {
     "ja": "家事の中で炊事が一番好きだ。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 66,
-    "vi": "Tôi thích nấu món ăn ngon nhất trong tất cả các công việc nhà."
+    "vi": "Trong các việc nhà, tôi thích nhất là nấu ăn."
   },
   "t312": {
     "ja": "今日の献立を考える。",
@@ -2689,14 +2689,14 @@ window.TANGO_EXAMPLES = {
   },
   "t313": {
     "ja": "家族のリクエストで、メニューを決める。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 66,
-    "vi": "Tôi quyết định dựa trên thực đơn dựa trên yêu cầu của gia đình."
+    "vi": "Tôi quyết định thực đơn theo yêu cầu của gia đình."
   },
   "t314": {
     "ja": "流しで野菜を洗う。",
-    "vi": "TOi rửa rau ở bồn rửa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi rửa rau trong bồn rửa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 66
   },
   "x314-1": {
@@ -2707,15 +2707,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Có rất nhiều đĩa bẩn trong bồn rửa."
   },
   "t315": {
-    "ja": "キャベッをちぎって、鋼に入れる。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "キャベツをちぎって、鍋に入れる。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 66,
-    "vi": "Tôi xé bắp cải bằng tay và bỏ vào nồi."
+    "vi": "Xé bắp cải rồi cho vào nồi."
   },
   "t316": {
     "ja": "材料を冷ましてから、野菜で包む。",
-    "vi": "Sau khi làm nguội nguyên liệu thì cuốn bằng rau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sau khi để nguyên liệu nguội, dùng rau gói lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 66
   },
   "t317": {
@@ -2734,20 +2734,20 @@ window.TANGO_EXAMPLES = {
   },
   "t319": {
     "ja": "味が少し濃いので、水で薄めた。",
-    "vi": "Vi hơi đậm nên tôi đã làm nhạt bằng nước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì vị hơi đậm nên tôi pha loãng bằng nước.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 67
   },
   "t320": {
     "ja": "ケーキをよく作るが、甘みは控えている。",
-    "vi": "Toi thường làm bánh kem nhưng giảm vị ngọt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi thường làm bánh kem nhưng hạn chế vị ngọt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 67
   },
   "t321": {
-    "ja": "安い材料でも工夫すれば、/おいしくなる。",
-    "vi": "DU nguyên liệu rẻ tiền nhưng néu bỏ công một chút sẽ trở nên ngon.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "安い材料でも工夫すれば、おいしくなる。",
+    "vi": "Ngay cả nguyên liệu rẻ, nếu biết chế biến thì cũng ngon.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 67
   },
   "t322": {
@@ -2758,15 +2758,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Tuổi tác, như khoảng cách, cho phép một sự duyên dáng đôi."
   },
   "t323": {
-    "ja": "パンド、いろいろな材料を挟む。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "パンに、いろいろな材料を挟む。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 67,
-    "vi": "Tôi làm sandwich thành phần khác nhau trong bánh mì."
+    "vi": "Kẹp nhiều loại nguyên liệu vào bánh mì."
   },
   "t324": {
     "ja": "この料理は調味料の加減が、ちょうどいい。",
-    "vi": "Món ăn này mức độ gia vi vừa ngon.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Món ăn này được nêm gia vị vừa vặn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 67
   },
   "x324-1": {
@@ -2781,8 +2781,8 @@ window.TANGO_EXAMPLES = {
   },
   "t325": {
     "ja": "冷蔵庫に入れておいたゼリーが固まった。",
-    "vi": "Món rau câu cat trong tủ lạnh đã đông lại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thạch để trong tủ lạnh đã đông lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 67
   },
   "x325-1": {
@@ -2801,20 +2801,20 @@ window.TANGO_EXAMPLES = {
   },
   "t327": {
     "ja": "魚が焦げて、台所が臭い。",
-    "vi": "Cá bị cháy nên nhà bếp bị hôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cá bị cháy nên nhà bếp có mùi khó chịu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 68
   },
   "t328": {
     "ja": "スープが冷めたので、食事の前に温めた。",
-    "vi": "Vì phan canh đã nguội nên trước bữa ăn tôi đã hâm nóng lại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Súp đã nguội nên tôi hâm nóng trước bữa ăn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 68
   },
   "t329": {
-    "ja": "少し余分にカレーを作って、冷六しておく。",
-    "vi": "Tôi làm cà ri hoi dư một chút và dé đông.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "少し余分にカレーを作って、冷凍しておく。",
+    "vi": "Nấu dư một ít cà ri rồi cấp đông để dùng sau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 68
   },
   "t330": {
@@ -2833,8 +2833,8 @@ window.TANGO_EXAMPLES = {
   },
   "t331": {
     "ja": "この缶詰は賞味期限が切れている。",
-    "vi": "Món đồ hộp nay đã hết han sử dụng tốt nhất.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đồ hộp này đã quá hạn dùng ngon nhất.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 68
   },
   "x331-1": {
@@ -2914,8 +2914,8 @@ window.TANGO_EXAMPLES = {
   },
   "t337": {
     "ja": "この掃除機は自動的に部屋をきれいにしてくれる。",
-    "vi": "Cái máy hút bụi này tự động làm sạch phòng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Máy hút bụi này tự động làm sạch phòng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 69
   },
   "t338": {
@@ -2927,8 +2927,8 @@ window.TANGO_EXAMPLES = {
   },
   "t339": {
     "ja": "年末の掃除は清掃会社に依頼する。",
-    "vi": "Việc dọn dep cuối năm sẽ nhờ công ty vệ sinh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nhờ công ty vệ sinh dọn dẹp cuối năm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 70
   },
   "x339-1": {
@@ -2942,21 +2942,21 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t340": {
-    "ja": "昌除機のごみを取り除く。",
-    "vi": "Tôi loại bỏ rác trong máy hút bụi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "掃除機のごみを取り除く。",
+    "vi": "Lấy rác ra khỏi máy hút bụi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 70
   },
   "t341": {
-    "ja": "池溢の前に服の素材をチェックする。",
-    "vi": "Trước khi giặt, tôi kiểm tra chất liệu quan áo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "洗濯の前に服の素材をチェックする。",
+    "vi": "Kiểm tra chất liệu quần áo trước khi giặt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 70
   },
   "t342": {
     "ja": "この服には素材の表示がない。",
-    "vi": "Cái áo này không có nhãn bieu thị chất liệu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Quần áo này không có nhãn ghi chất liệu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 70
   },
   "x342-1": {
@@ -2972,9 +2972,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Người thủ thư phân loại sách theo chủ đề."
   },
   "t344": {
-    "ja": "歯医者に行く前に、口をすすぐ。",
+    "ja": "洗濯機で洗濯物をすすぐ。",
     "vi": "Tôi xả đồ giặt bằng máy giặt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 70
   },
   "t345": {
@@ -3027,15 +3027,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Thị trấn chúng tôi nổi tiếng với những con đường bùn lầy."
   },
   "t348": {
-    "ja": "家事には普の人の知恵生きている。",
-    "vi": "Trí tuệ của người xưa tồn tai trong việc nhà.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "家事には昔の人の知恵が生きている。",
+    "vi": "Trí tuệ của người xưa vẫn được áp dụng trong việc nhà.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 71
   },
   "t349": {
     "ja": "ここでは火曜日と金曜日が可燃ごみの日だ。",
-    "vi": "Ở day, thứ ba và thứ sáu là ngày rác đốt được.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ở đây, thứ Ba và thứ Sáu là ngày thu gom rác cháy được.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 71
   },
   "x349-1": {
@@ -3062,8 +3062,8 @@ window.TANGO_EXAMPLES = {
   },
   "t351": {
     "ja": "粗大ごみを捨てるときは有料だ。",
-    "vi": "Khi vứt rác cỡ lớn thì tốn tiền.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi vứt rác cỡ lớn, phải trả phí.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 71
   },
   "t352": {
@@ -3082,13 +3082,13 @@ window.TANGO_EXAMPLES = {
   },
   "t353": {
     "ja": "日本は、ごみの分別がとても大変だ。",
-    "vi": "Nhật Ban rất khó khăn việc phân loại rác.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Việc phân loại rác ở Nhật rất vất vả.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 72
   },
   "t354": {
     "ja": "スーパーでごみ袋を買う。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 72,
     "vi": "Tôi mua túi rác ở siêu thị."
   },
@@ -3101,20 +3101,20 @@ window.TANGO_EXAMPLES = {
   },
   "t356": {
     "ja": "テレビは大小に関係なく、ごみに出せない。",
-    "vi": "Tivi dù lớn hay nhỏ cũng đều không thể bỏ rác.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Không thể vứt tivi như rác thông thường dù kích thước lớn hay nhỏ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 72
   },
   "t357": {
     "ja": "この子はまだ指をしゃぶっている。",
-    "vi": "Đứa bé này van còn bú tay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đứa trẻ này vẫn còn mút tay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 72
   },
   "t358": {
     "ja": "そろそろおむつを取り替える時間だ。",
-    "vi": "Sắp sửa đến giờ thay ta rồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sắp đến lúc thay tã rồi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 72
   },
   "x358-1": {
@@ -3130,9 +3130,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Hắn bắt tôi vì em song sinh của tôi."
   },
   "t360": {
-    "ja": "暮くなってきたので、夏の衣類を出そう。",
-    "vi": "Trời đã trở nên nóng, hãy lấy quần áo mùa hè ra thôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "暑くなってきたので、夏の衣類を出そう。",
+    "vi": "Trời đã nóng lên, hãy lấy quần áo mùa hè ra.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 72
   },
   "t361": {
@@ -3165,8 +3165,8 @@ window.TANGO_EXAMPLES = {
   },
   "t365": {
     "ja": "ポスターを壁からきれいにはがす。",
-    "vi": "Tôi đã gỡ tam áp phích ra khỏi tường sạch sẽ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi bóc áp phích khỏi tường sạch sẽ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 74
   },
   "t366": {
@@ -3191,9 +3191,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông ấy mang theo cả đống hoa."
   },
   "t367": {
-    "ja": "共物のひもを、きちんとしばって運ぶ。",
-    "vi": "Tôi buộc đây hành ly lai that chặt và khiêng đi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "荷物のひもを、きちんとしばって運ぶ。",
+    "vi": "Buộc dây hành lý thật chắc rồi vận chuyển.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 74
   },
   "x367-1": {
@@ -3212,8 +3212,8 @@ window.TANGO_EXAMPLES = {
   },
   "t368": {
     "ja": "本を段ボールに入れて、トラックに積む。",
-    "vi": "Tôi cho sách vào thùng các-tông và chất lên xe tải.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi cho sách vào thùng các-tông rồi chất lên xe tải.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 74
   },
   "t369": {
@@ -3223,14 +3223,14 @@ window.TANGO_EXAMPLES = {
   },
   "t370": {
     "ja": "段ボールに洋服を押し込んだ。",
-    "vi": "Tôi đã nhét áo quan vào thùng các-tông",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nhét quần áo vào thùng các-tông.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 76
   },
   "t371": {
     "ja": "引っ越しのときに、することをリストに書く。",
-    "vi": "Khi chuyền nhà, viết danh sách những việc cần làm",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi chuyển nhà, viết những việc cần làm vào danh sách.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 76
   },
   "x371-1": {
@@ -3260,9 +3260,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy mặc áo khoác và ra ngoài."
   },
   "t373": {
-    "ja": "ぐッドを持ち上げて、掃除機をかける。",
-    "vi": "Tôi nâng giường lên de hút bụi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "ベッドを持ち上げて、掃除機をかける。",
+    "vi": "Nhấc giường lên rồi dùng máy hút bụi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 76
   },
   "t374": {
@@ -3284,9 +3284,9 @@ window.TANGO_EXAMPLES = {
   },
   "t377": {
     "ja": "段ボールから中身を出して、引き出しに入れる。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 77,
-    "vi": "Lấy những thứ trong hộp các tông và bỏ vào ngăn kéo."
+    "vi": "Lấy đồ trong thùng các-tông ra rồi cho vào ngăn kéo."
   },
   "t378": {
     "ja": "さっさと宿題を済ませよう。",
@@ -3295,8 +3295,8 @@ window.TANGO_EXAMPLES = {
   },
   "t379": {
     "ja": "クローゼットに服をつるす。",
-    "vi": "Tôi treo quân áo vào tủ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi treo quần áo vào tủ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 77
   },
   "t380": {
@@ -3336,8 +3336,8 @@ window.TANGO_EXAMPLES = {
   },
   "t382": {
     "ja": "日本で暮らし始めた日から、生活が一変した。",
-    "vi": "Từ ngày bắt đầu song ở Nhật, cuộc sông đã hoàn toàn thay đồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Kể từ ngày bắt đầu sống ở Nhật, cuộc sống của tôi thay đổi hoàn toàn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 78
   },
   "t383": {
@@ -3363,8 +3363,8 @@ window.TANGO_EXAMPLES = {
   },
   "t386": {
     "ja": "この町は人口も増えて、立派な都市になった。",
-    "vi": "Thanh phố này dân số cũng tăng lên, trở thành một thành phố tuyệt vời.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thành phố này đã tăng dân số và trở thành một đô thị khang trang.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 82
   },
   "x386-1": {
@@ -3387,33 +3387,33 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh ta thích đất nước hơn là thị trấn."
   },
   "t387": {
-    "ja": "色は東京の下町生まれだ。",
-    "vi": "Tôi sinh ra ở khu phố cô Tokyo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私は東京の下町生まれだ。",
+    "vi": "Tôi sinh ra ở khu phố bình dân của Tokyo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 82
   },
   "t388": {
     "ja": "東京は土地の値段がとても高い。",
-    "vi": "Giá dat ở Tokyo rat đắt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giá đất ở Tokyo rất cao.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 82
   },
   "t389": {
     "ja": "若者が多い町は活気がある。",
     "vi": "Thành phố có nhiều người trẻ thì đầy sức sống.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 82
   },
   "t390": {
-    "ja": "商店等は人通りが多くて、にぎやかだ。",
-    "vi": "Phố mua bán thi đông người qua lại, nhộn nhịp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "商店街は人通りが多くて、にぎやかだ。",
+    "vi": "Khu phố mua sắm có đông người qua lại và rất náo nhiệt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 82
   },
   "t391": {
     "ja": "電車が出発すると、駅前の人通りが絶えた。",
-    "vi": "Khi tàu điện xuất phát, người đi qua lại trước ga cũng het han.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi tàu điện khởi hành, người qua lại trước ga cũng biến mất.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 82
   },
   "t392": {
@@ -3425,20 +3425,20 @@ window.TANGO_EXAMPLES = {
   },
   "t393": {
     "ja": "この辺りは公園が多く、散歩にぴったりだ。",
-    "vi": "Chung quanh đây có nhiều công viên, rat hợp với việc di dạo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Quanh đây có nhiều công viên, rất thích hợp để đi dạo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 83
   },
   "t394": {
     "ja": "公園の付近に桜が咲いている。",
-    "vi": "Khu vực gan công viên, hoa sakura đang nở.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hoa anh đào đang nở ở gần công viên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 83
   },
   "t395": {
     "ja": "この辺りは高級な住宅が多い。",
-    "vi": "Khu vực nay có nhiều nhà ở cao cấp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khu vực này có nhiều nhà ở cao cấp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 83
   },
   "x395-1": {
@@ -3455,14 +3455,14 @@ window.TANGO_EXAMPLES = {
   },
   "t396": {
     "ja": "ここは学校や幼稚園が多い地区だ。",
-    "vi": "Đây là khu vực nhiều trường học và mâu giáo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đây là khu vực có nhiều trường học và trường mẫu giáo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 83
   },
   "t397": {
-    "ja": "会半の中に入ってはいけないエリアがある。",
-    "vi": "Trong công viên có khu vực không được vào.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "公園の中に入ってはいけないエリアがある。",
+    "vi": "Trong công viên có khu vực cấm vào.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 83
   },
   "x397-1": {
@@ -3481,8 +3481,8 @@ window.TANGO_EXAMPLES = {
   },
   "t398": {
     "ja": "家と駅の中間に、おしゃれなカフェがある。",
-    "vi": "Giữa nha và nhà ga có quán cà phê sành điệu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giữa nhà và nhà ga có một quán cà phê sành điệu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 83
   },
   "t399": {
@@ -3501,8 +3501,8 @@ window.TANGO_EXAMPLES = {
   },
   "t401": {
     "ja": "商店街の抽選で温泉旅行が当たった。",
-    "vi": "Tôi trúng chuyến du lịch suối nước nóng nhờ bốc thăm ở phố mua bán.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi trúng chuyến du lịch suối nước nóng trong buổi bốc thăm ở phố mua sắm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 84
   },
   "x401-1": {
@@ -3514,8 +3514,8 @@ window.TANGO_EXAMPLES = {
   },
   "t402": {
     "ja": "地震のときは、近くの公園に避難する。",
-    "vi": "Khi có động đất, lánh nạn ở công viên gần đó.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi xảy ra động đất, hãy sơ tán đến công viên gần đó.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 84
   },
   "x402-1": {
@@ -3526,15 +3526,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông tìm nơi trú mưa."
   },
   "t403": {
-    "ja": "この町では一年に一回、作難訓練を行う。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "この町では一年に一回、避難訓練を行う。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 84,
-    "vi": "Thị trấn này tiến hành luyện tập sơ tán mỗi năm một lần."
+    "vi": "Ở thị trấn này, mỗi năm tổ chức diễn tập sơ tán một lần."
   },
   "t404": {
-    "ja": "毎帆パトカーが住宅地を見回っている。",
-    "vi": "Mỗi tối, xe cảnh sát theo doi quanh khu nhà ở.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "毎晩パトカーが住宅地を見回っている。",
+    "vi": "Mỗi tối xe cảnh sát tuần tra khu dân cư.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 84
   },
   "x404-1": {
@@ -3567,15 +3567,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t409": {
-    "ja": "日本には孝道府県市町村などの自治体がある。",
-    "vi": "Ở Nhật có các tô chức tự quản ở các đơn vị hành chính thủ đô, phủ, tỉnh, thành phó, thị xã, làng v.v.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "日本には都道府県、市町村などの自治体がある。",
+    "vi": "Nhật Bản có các đơn vị tự trị như tỉnh, thành phố, thị trấn và làng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 86
   },
   "t410": {
-    "ja": "新しい知事が福祉を充実きせた。",
-    "vi": "Tỉnh trưởng mới da cho củng có phúc lợi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "新しい知事が福祉を充実させた。",
+    "vi": "Vị thống đốc mới đã cải thiện hệ thống phúc lợi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 86
   },
   "x410-1": {
@@ -3592,14 +3592,14 @@ window.TANGO_EXAMPLES = {
   },
   "t411": {
     "ja": "今度の知事は住民の期待に応えるだろう。",
-    "vi": "Lieu tỉnh trưởng lần này có thê đáp lại kỳ vọng của người dân không nhỉ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vị thống đốc mới chắc sẽ đáp ứng kỳ vọng của người dân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 86
   },
   "t412": {
     "ja": "新しい施設ができて、住民の生活が変わった。",
-    "vi": "Có cơ sở mới, đời sống người dân đã thay đôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cơ sở mới được xây dựng khiến đời sống cư dân thay đổi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 86
   },
   "t413": {
@@ -3611,8 +3611,8 @@ window.TANGO_EXAMPLES = {
   },
   "t414": {
     "ja": "ここに生年月日を書いてください。",
-    "vi": "Vui lòng viết ngày tháng năm sinh ở đây.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vui lòng ghi ngày tháng năm sinh vào đây.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 86
   },
   "t415": {
@@ -3628,9 +3628,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t416": {
-    "ja": "佳所が問違っているので、修正してください。",
-    "vi": "Vui long sửa lại do dia chỉ bi sai.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "住所が間違っているので、修正してください。",
+    "vi": "Địa chỉ bị sai nên vui lòng sửa lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 87
   },
   "x416-1": {
@@ -3640,14 +3640,14 @@ window.TANGO_EXAMPLES = {
   },
   "t417": {
     "ja": "国民は国に年金保険料を納めている。",
-    "vi": "Người dân đóng tiên bảo hiem lương hưu cho Nhà nước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người dân đóng phí bảo hiểm hưu trí cho nhà nước.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 87
   },
   "t418": {
     "ja": "市の新しい施設が、もうすぐできる。",
-    "vi": "Cơ sở mới của thành phó sắp hoàn thành rồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cơ sở mới của thành phố sắp hoàn thành.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 87
   },
   "x418-1": {
@@ -3656,9 +3656,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t419": {
-    "ja": "市のブプールには無料で使えをるロッカーがある。",
-    "vi": "Hồ bơi của thành phố có tủ cat đồ có thê sử dụng miên phí.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "市のプールには無料で使えるロッカーがある。",
+    "vi": "Bể bơi của thành phố có tủ đồ dùng miễn phí.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 87
   },
   "x419-1": {
@@ -3681,9 +3681,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Horyuji là tòa nhà gỗ cổ nhất thế giới."
   },
   "t421": {
-    "ja": ")市民ホールがリニューアルされた。",
-    "vi": "Hội trường nhân dân thành phó đã được đôi mới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "市民ホールがリニューアルされた。",
+    "vi": "Hội trường công dân đã được cải tạo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 87
   },
   "t422": {
@@ -3702,8 +3702,8 @@ window.TANGO_EXAMPLES = {
   },
   "t423": {
     "ja": "この町は福祉が充実している。",
-    "vi": "Thành phố này phúc lợi rất day đủ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thành phố này có chế độ phúc lợi đầy đủ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 88
   },
   "t424": {
@@ -3729,8 +3729,8 @@ window.TANGO_EXAMPLES = {
   },
   "t426": {
     "ja": "ごみ収集のルールを町のホームページで調べる。",
-    "vi": "Tôi tim hiệu quy định thu gom rác qua trang chủ của thành phó.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi tra cứu quy định thu gom rác trên trang chủ của thị trấn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 88
   },
   "x426-1": {
@@ -3739,9 +3739,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t427": {
-    "ja": "区役所はこみ出しのルールのパンフレットを配布\r\nやくしょだはいふ\r\nしている。",
-    "vi": "Uy ban quận phân phát tập hướng dẫn quy định đồ rác.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "区役所はごみ出しのルールのパンフレットを配布している。",
+    "vi": "Văn phòng quận đang phát tờ rơi về quy định đổ rác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 88
   },
   "x427-1": {
@@ -3751,9 +3751,9 @@ window.TANGO_EXAMPLES = {
   },
   "t428": {
     "ja": "自治体がこの地域のごみを処理している。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 88,
-    "vi": "Thành phố này xử lý rác rưởi của vùng này."
+    "vi": "Chính quyền địa phương xử lý rác của khu vực này."
   },
   "t429": {
     "ja": "価格は需要と供給によって決まる。",
@@ -3764,8 +3764,8 @@ window.TANGO_EXAMPLES = {
   },
   "t430": {
     "ja": "役所は生活に必要な情報を提供している。",
-    "vi": "Ủy ban cung cấp thông tin cần thiết cho đời sóng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cơ quan hành chính cung cấp thông tin cần thiết cho cuộc sống.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 89
   },
   "t431": {
@@ -3811,9 +3811,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy sẽ về nhà vào cuối tháng này."
   },
   "t437": {
-    "ja": "この地域は東京からのアクセスが可い。",
-    "vi": "Œ® Đường di từ Tokyo đến khu vực này không tiện.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この地域は東京からのアクセスが悪い。",
+    "vi": "Khu vực này đi từ Tokyo đến khá bất tiện.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 91
   },
   "t438": {
@@ -3832,20 +3832,20 @@ window.TANGO_EXAMPLES = {
   },
   "t439": {
     "ja": "私の国には、いろいろな行事がある。",
-    "vi": "Ở đất nước tôi có nhiều sự kiện khác nhau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đất nước tôi có nhiều sự kiện khác nhau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 91
   },
   "t440": {
     "ja": "この地方の祭りははるか昔から続いている。",
-    "vi": "Lê hội địa phương này kế tục từ xa xưa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Lễ hội địa phương này đã được duy trì từ xa xưa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 91
   },
   "t441": {
     "ja": "自分のふるさとを誇りに思っている。",
     "vi": "Tôi tự hào về quê hương của mình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 91
   },
   "x441-1": {
@@ -3874,14 +3874,14 @@ window.TANGO_EXAMPLES = {
   },
   "t444": {
     "ja": "国の文化を紹介するポスターを作成した。",
-    "vi": "Tôi làm áp phích giới thiệu văn hóa dat nước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đã làm áp phích giới thiệu văn hóa đất nước.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 92
   },
   "t445": {
     "ja": "国に帰ると、見慣れた景色が変わっていた。",
-    "vi": "Khi về nước, những cảnh sắc quen thuộc đã thay đồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi về nước, cảnh vật quen thuộc đã thay đổi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 92
   },
   "x445-1": {
@@ -3890,9 +3890,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t446": {
-    "ja": "守家は東京の近郊にある。",
-    "vi": "Nhà bố mẹ ruột tôi ở ngoại ô Tokyo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "実家は東京の近郊にある。",
+    "vi": "Nhà cha mẹ tôi nằm ở vùng ngoại ô Tokyo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 92
   },
   "t447": {
@@ -3903,9 +3903,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Sở thích của hắn là vẽ tranh hoa."
   },
   "t448": {
-    "ja": "私の」*は若者が減少\r\n私の散郷では若者カ減少している。",
-    "vi": "Ở quê tôi số người trẻ đang giảm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私の故郷では若者が減少している。",
+    "vi": "Ở quê tôi, số người trẻ đang giảm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 92
   },
   "t449": {
@@ -3914,9 +3914,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t450": {
-    "ja": "有に数回、散卿と東京を行き来している。",
-    "vi": "Một tháng vai lần tôi đi lại giữa quê nhà và Tokyo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "月に数回、故郷と東京を行き来している。",
+    "vi": "Mỗi tháng vài lần tôi đi lại giữa quê nhà và Tokyo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 93
   },
   "t451": {
@@ -3942,8 +3942,8 @@ window.TANGO_EXAMPLES = {
   },
   "t453": {
     "ja": "東京方面の電車が止まっているそうだ。",
-    "vi": "Nghe nói tàu điện hướng Tokyo đang dừng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nghe nói các chuyến tàu hướng Tokyo đang dừng hoạt động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 94
   },
   "t454": {
@@ -3961,9 +3961,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi muốn một vé đi Chicago."
   },
   "t455": {
-    "ja": "還が行き来する道を横断するときは注意しよう。",
-    "vi": "Khi băng qua đường có xe hơi qua lại, hãy cân thận.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "車が行き来する道を横断するときは注意しよう。",
+    "vi": "Hãy cẩn thận khi băng qua đường có xe qua lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 94
   },
   "x455-1": {
@@ -3975,8 +3975,8 @@ window.TANGO_EXAMPLES = {
   },
   "t456": {
     "ja": "この道は車は通行できない。",
-    "vi": "Con dường này xe hơi không thê lưu thông.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Xe ô tô không thể lưu thông trên con đường này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 94
   },
   "x456-1": {
@@ -3995,8 +3995,8 @@ window.TANGO_EXAMPLES = {
   },
   "t457": {
     "ja": "歩行者がトラックにひかれた。",
-    "vi": "Người đi bộ đã bị xe tải cán.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người đi bộ bị xe tải tông trúng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 94
   },
   "x457-1": {
@@ -4029,32 +4029,32 @@ window.TANGO_EXAMPLES = {
   },
   "t460": {
     "ja": "バスも電車も公共の交通手段だ。",
-    "vi": "Cả xe buýt lần tàu điện đều là phương tiện giao thông công cộng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cả xe buýt và tàu điện đều là phương tiện giao thông công cộng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 95
   },
   "t461": {
     "ja": "日本は物だけでなく、運賃も高い。",
-    "vi": "Nhật Bản không chỉ đồ vật ma phí vận chuyên cũng đắt đỏ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ở Nhật, không chỉ đồ vật mà cả giá vé đi lại cũng đắt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 95
   },
   "t462": {
-    "ja": "電車がめれるので、つり革につかまった。",
-    "vi": "Vì tàu điện lac lu nên tôi năm tay vin.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "電車がゆれるので、つり革につかまった。",
+    "vi": "Tàu điện rung lắc nên tôi nắm tay vịn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 95
   },
   "t463": {
     "ja": "駅のアナウンスで事故を知った。",
-    "vi": "Toi biết tin vụ tai nạn nhờ thông báo của nhà ga.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi biết tin vụ tai nạn nhờ thông báo ở nhà ga.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 95
   },
   "t464": {
-    "ja": "念電車が運転を見合わせている。",
-    "vi": "Bây giờ tàu điện đang hoãn hoạt động.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今、電車が運転を見合わせている。",
+    "vi": "Hiện tại tàu điện đang tạm dừng hoạt động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 95
   },
   "x464-1": {
@@ -4079,9 +4079,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cha tôi đã chọn không quấy rầy sự lạc quan của tôi."
   },
   "t466": {
-    "ja": "しまらくして、運転が再開された。",
-    "vi": "Một lúc sau, (tàu điện) bắt đầu hoạt động trở lại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "しばらくして、運転が再開された。",
+    "vi": "Một lúc sau, hoạt động vận hành đã được nối lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 96
   },
   "t467": {
@@ -4091,9 +4091,9 @@ window.TANGO_EXAMPLES = {
   },
   "t468": {
     "ja": "二十歳で車の運転免許を取った。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 96,
-    "vi": "nhận được bằng lái xe lúc 20 tuổi."
+    "vi": "Tôi lấy bằng lái ô tô lúc 20 tuổi."
   },
   "x468-1": {
     "ja": "免許証を見せていただけますか。",
@@ -4103,9 +4103,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cho tôi xem bằng lái được không?"
   },
   "t469": {
-    "ja": "自転車に乗ったら、左右をしっかり見て、交差点\r\nじてんしゃ。",
-    "vi": "Khi đi xe đạp phải nhìn kỹ trái phải rồi queo qua giao lộ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "自転車に乗ったら、左右をしっかり見て、交差点を曲がる。",
+    "vi": "Khi đi xe đạp, hãy nhìn kỹ hai bên trước khi rẽ ở giao lộ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 96
   },
   "x469-1": {
@@ -4117,20 +4117,20 @@ window.TANGO_EXAMPLES = {
   },
   "t470": {
     "ja": "直線の道では車がスピードを出しがちだ。",
-    "vi": "Trên đường thăng, người ta có khuynh hướng cho xe chạy tốc độ nhanh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trên đường thẳng, ô tô thường có xu hướng chạy nhanh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 96
   },
   "t471": {
-    "ja": "事現場はなだらかなカープだった。",
-    "vi": "Hiện trường vy tai nan là góc cua nhẹ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "事故現場はなだらかなカーブだった。",
+    "vi": "Hiện trường vụ tai nạn là một khúc cua thoải.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 96
   },
   "t472": {
     "ja": "高速道路では前の車と間隔をあけて走る。",
-    "vi": "Trên đường cao tốc thì chạy giữ khoảng cách với xe phía trước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi đi trên đường cao tốc, giữ khoảng cách với xe phía trước.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 96
   },
   "t473": {
@@ -4151,9 +4151,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Dấu '&' viết là 'và'."
   },
   "t475": {
-    "ja": ")前の車がのろのろ走っている。",
-    "vi": "Xe phía trước chạy cham chậm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "前の車がのろのろ走っている。",
+    "vi": "Xe phía trước đang chạy chậm chạp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 97
   },
   "x475-1": {
@@ -4165,20 +4165,20 @@ window.TANGO_EXAMPLES = {
   },
   "t476": {
     "ja": "道に迷って、同じ道をぐるぐる回った。",
-    "vi": "Tôi lạc đường va loanh quanh long vòng cùng một con đường.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi bị lạc đường và đi vòng quanh cùng một con đường.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 97
   },
   "t477": {
     "ja": "高速道路でパンクしてしまった。",
-    "vi": "Xe bị no lốp trên đường cao tốc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Xe tôi bị thủng lốp trên đường cao tốc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 97
   },
   "t478": {
     "ja": "車は慎重に運転するべきだ。",
-    "vi": "Phải lái xe hơi that thận trong.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nên lái xe một cách thận trọng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 97
   },
   "t479": {
@@ -4187,39 +4187,39 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t480": {
-    "ja": "色の昌舎では米の生産が砲んだ。",
-    "vi": "Qué tôi phát triển sản xuất gạo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私の田舎では米の生産が盛んだ。",
+    "vi": "Ở quê tôi, việc sản xuất lúa gạo phát triển mạnh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98
   },
   "t481": {
-    "ja": "電要と供給のパランスは重要だ。",
-    "vi": "Sự cân bằng giữa nhu cầu và cung cấp rất quan trọng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "需要と供給のバランスは重要だ。",
+    "vi": "Cân bằng giữa cung và cầu là điều quan trọng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98
   },
   "t482": {
     "ja": "この地域では、いちごを栽培している。",
-    "vi": "Vùng này trồng dâu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ở vùng này người ta trồng dâu tây.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98
   },
   "t483": {
     "ja": "野菜は知り合いの農家から直接買っている。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98,
-    "vi": "Tôi mua rau trực tiếp từ một nông dân mà tôi biết."
+    "vi": "Tôi mua rau trực tiếp từ người nông dân quen biết."
   },
   "t484": {
     "ja": "農家の人達は愛情を込めて作物を育てている。",
-    "vi": "Những người nông dân trồng hoa màu với nhiều tình cảm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Những người nông dân chăm chút cây trồng bằng cả tình yêu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98
   },
   "t485": {
-    "ja": "父は漁業で一家を支えている\r\n欠は輝業で一家を支えている。",
-    "vi": "Cha tôi cáng đáng cả nhà bằng nghề chai lưới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "父は漁業で一家を支えている。",
+    "vi": "Bố tôi nuôi cả gia đình bằng nghề đánh cá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98
   },
   "x485-1": {
@@ -4252,8 +4252,8 @@ window.TANGO_EXAMPLES = {
   },
   "t486": {
     "ja": "この島は漁業で栄えている。",
-    "vi": "Hòn dao này hưng thịnh nhờ nghề chai lưới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hòn đảo này phát triển thịnh vượng nhờ nghề đánh cá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 98
   },
   "t487": {
@@ -4265,8 +4265,8 @@ window.TANGO_EXAMPLES = {
   },
   "t488": {
     "ja": "この辺りは最近観光客が急増している。",
-    "vi": "Gần đây, khu vực này khách du lịch tăng đột ngột.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Gần đây, số khách du lịch ở khu vực này tăng nhanh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 99
   },
   "x488-1": {
@@ -4295,8 +4295,8 @@ window.TANGO_EXAMPLES = {
   },
   "t490": {
     "ja": "新しい技術で、この工場の生産性が向上した。",
-    "vi": "Bằng kỹ thuật mới, việc sản xuất của nhà máy này được nâng cao.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nhờ công nghệ mới, năng suất của nhà máy này đã tăng lên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 99
   },
   "t491": {
@@ -4313,8 +4313,8 @@ window.TANGO_EXAMPLES = {
   },
   "t493": {
     "ja": "地元の産業を生かした商品を提案する。",
-    "vi": "Đưa ra dé án sản pham phát huy ngành công nghiệp của địa phương.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đề xuất sản phẩm tận dụng ngành công nghiệp địa phương.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 99
   },
   "t494": {
@@ -4326,20 +4326,20 @@ window.TANGO_EXAMPLES = {
   },
   "t495": {
     "ja": "この国には新しい産業が不可欠だ。",
-    "vi": "Ở nước này, ngành công nghiệp mới là không thể thiếu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đất nước này cần có những ngành công nghiệp mới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 100
   },
   "t496": {
-    "ja": "吉いルールが新しい産業の発展を妨げている。",
-    "vi": "Quy định cũ gây trở ngại cho sự phát triển của ngành công nghiệp mới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "古いルールが新しい産業の発展を妨げている。",
+    "vi": "Quy định cũ cản trở sự phát triển của ngành công nghiệp mới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 100
   },
   "t497": {
-    "ja": "者になって、畑に雑草が生えてきた。",
-    "vi": "Đến mùa xuân, cỏ dai mọc đây ruộng đồng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "春になって、畑に雑草が生えてきた。",
+    "vi": "Đến mùa xuân, cỏ dại mọc trên ruộng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 100
   },
   "t498": {
@@ -4351,8 +4351,8 @@ window.TANGO_EXAMPLES = {
   },
   "t499": {
     "ja": "このロボットは人間や動物の動きを参考にしている。",
-    "vi": "Người máy này, chúng tôi đã tham khảo cử động của người và động vật.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Robot này tham khảo cách chuyển động của con người và động vật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 100
   },
   "t500": {
@@ -4370,8 +4370,8 @@ window.TANGO_EXAMPLES = {
   },
   "t502": {
     "ja": "この学校で日本語だけでなく文化や習慣も教わった。",
-    "vi": "Ở trường này, không chỉ tiếng Nhật mà ca văn hóa và phong tục cũng được dạy.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ở trường này, tôi được học cả tiếng Nhật lẫn văn hóa và tập quán.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 102
   },
   "t503": {
@@ -4415,7 +4415,7 @@ window.TANGO_EXAMPLES = {
   "t506": {
     "ja": "弟は強い意志で留学を決めた。",
     "vi": "Em trai tôi quyết định du học với ý chí mạnh mẽ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 102
   },
   "t507": {
@@ -4432,14 +4432,14 @@ window.TANGO_EXAMPLES = {
   },
   "t509": {
     "ja": "私のクラスの担任は小林先生だ。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 103,
-    "vi": "Cô giáo dạy ở nhà là ông OO."
+    "vi": "Giáo viên chủ nhiệm lớp tôi là thầy/cô Kobayashi."
   },
   "t510": {
     "ja": "田中先生は上級クラスを受け持っている。",
-    "vi": "cô Tanaka đảm nhận lớp bậc cao.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thầy/cô Tanaka phụ trách lớp nâng cao.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 103
   },
   "x510-1": {
@@ -4452,7 +4452,7 @@ window.TANGO_EXAMPLES = {
   "t511": {
     "ja": "今年はクラス委員になった。",
     "vi": "Năm nay tôi trở thành cán sự lớp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 103
   },
   "x511-1": {
@@ -4464,8 +4464,8 @@ window.TANGO_EXAMPLES = {
   },
   "t512": {
     "ja": "学校生活に、やっとなじんできた。",
-    "vi": "Cuối cùng tôi đã quen với đời song học đường.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cuối cùng tôi đã hòa nhập được với đời sống học đường.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 103
   },
   "t513": {
@@ -4494,9 +4494,9 @@ window.TANGO_EXAMPLES = {
   },
   "t516": {
     "ja": "仕事の過程を上司に報告する。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 104,
-    "vi": "Báo cáo với sếp của anh về sự tiến triển của công việc."
+    "vi": "Báo cáo quá trình thực hiện công việc với cấp trên."
   },
   "x516-1": {
     "ja": "これらのプロセスのどれも意識されていないということを強調することがもっとも重要である。",
@@ -4506,9 +4506,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Điều quan trọng nhất là nhấn mạnh rằng những quá trình này không có ý thức."
   },
   "t517": {
-    "ja": "援業で日本の若者文化を取り上げた。",
-    "vi": "O Trong giờ học, văn hóa giới trẻ Nhật Bản đã được đưa vào.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "授業で日本の若者文化を取り上げた。",
+    "vi": "Trong giờ học, chúng tôi đề cập đến văn hóa giới trẻ Nhật Bản.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 104
   },
   "t518": {
@@ -4576,8 +4576,8 @@ window.TANGO_EXAMPLES = {
   },
   "t526": {
     "ja": "大学に進学できる学力をつけたい。",
-    "vi": "Tôi muốn có được học lực có thê vào đại học.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn nâng cao học lực để có thể vào đại học.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 106
   },
   "t527": {
@@ -4602,10 +4602,10 @@ window.TANGO_EXAMPLES = {
     "vi": "Trong bộ sưu tập câu hỏi chính thức, nó được giải thích là \"tiếng nói thông thường của tình trạng hiện tại liên tục\"."
   },
   "t529": {
-    "ja": "数科書に授業のメモを書き込む。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "教科書に授業のメモを書き込む。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 106,
-    "vi": "Tôi viết ra những ghi chú từ bài học trong sách giáo khoa."
+    "vi": "Ghi chú nội dung bài học vào sách giáo khoa."
   },
   "x529-1": {
     "ja": "蔵書に書き込みをしないで下さい。",
@@ -4659,7 +4659,7 @@ window.TANGO_EXAMPLES = {
   "t533": {
     "ja": "教科書のキーワードに下線を引く。",
     "vi": "Gạch dưới những từ khóa trong sách giáo khoa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 107
   },
   "x533-1": {
@@ -4669,9 +4669,9 @@ window.TANGO_EXAMPLES = {
   },
   "t534": {
     "ja": "インターネットで引力の法則について調べる。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 107,
-    "vi": "Tôi đã nghiên cứu một số quy luật của sự hân hoan trên Internet."
+    "vi": "Tôi tra cứu về định luật hấp dẫn trên Internet."
   },
   "t535": {
     "ja": "彼女は女優になることを志した。",
@@ -4705,15 +4705,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t539": {
-    "ja": "毎地道に日本語を勉強している。",
-    "vi": "Hàng ngày, tôi học tiếng Nhật đều đặn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "毎日、地道に日本語を勉強している。",
+    "vi": "Mỗi ngày tôi đều kiên trì học tiếng Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 108
   },
   "t540": {
-    "ja": "ビュパク>=\r\n単華は根気く覚えよう。",
-    "vi": "Hãy kiên nhẫn nhớ từ vựng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "単語は根気よく覚えよう。",
+    "vi": "Hãy kiên nhẫn học thuộc từ vựng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 108
   },
   "x540-1": {
@@ -4746,10 +4746,10 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t543": {
-    "ja": "日本症の基礎を、しっかり学びたい。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "日本語の基礎を、しっかり学びたい。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 108,
-    "vi": "Tôi muốn học cơ bản của tiếng Nhật một cách đúng đắn."
+    "vi": "Tôi muốn học vững nền tảng tiếng Nhật."
   },
   "t544": {
     "ja": "この基本単語は必ず暗記しなさい。",
@@ -4767,20 +4767,20 @@ window.TANGO_EXAMPLES = {
   },
   "t546": {
     "ja": "先生に、現状では希望の大学は難しいと言われた。",
-    "vi": "cô nói nếu với tình trạng hiện nay thì khó vào đại học đúng nguyện vọng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giáo viên nói rằng với tình hình hiện tại, rất khó đỗ trường đại học tôi mong muốn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 109
   },
   "t547": {
-    "ja": "\\生は勉強をおろそかにしてはいけない。",
-    "vi": "Sinh viên không được sao lăng việc học.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "学生は勉強をおろそかにしてはいけない。",
+    "vi": "Học sinh không được lơ là việc học.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 109
   },
   "t548": {
-    "ja": "却力すれば、不可能が可能になる。",
-    "vi": "Nếu nỗ lực, không thể sẽ trở thành có thé.Néu có gắng thì cái gi cũng có thể.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "努力すれば、不可能が可能になる。",
+    "vi": "Nếu nỗ lực, điều không thể sẽ trở thành có thể.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 109
   },
   "t549": {
@@ -4790,8 +4790,8 @@ window.TANGO_EXAMPLES = {
   },
   "t550": {
     "ja": "似ている副詞は混同しやすい。",
-    "vi": "Các phó từ giống nhau thi dé nhầm Jan.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Các phó từ giống nhau dễ bị nhầm lẫn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 109
   },
   "x550-1": {
@@ -4801,8 +4801,8 @@ window.TANGO_EXAMPLES = {
   },
   "t551": {
     "ja": "日本語の名詞には単数形も複数形もない。",
-    "vi": "Trong đanh từ tiếng Nhật không có cả số ít lẫn số nhiều.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Danh từ tiếng Nhật không có dạng số ít và số nhiều.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 109
   },
   "t552": {
@@ -4841,8 +4841,8 @@ window.TANGO_EXAMPLES = {
   },
   "t556": {
     "ja": "試験前にあらゆるパターンの問題をやってみた。",
-    "vi": "Trước kỳ thi, tôi đã làm thử tất cả các kiểu câu hỏi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trước kỳ thi, tôi đã thử làm mọi dạng câu hỏi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 110
   },
   "x556-1": {
@@ -4859,8 +4859,8 @@ window.TANGO_EXAMPLES = {
   },
   "t558": {
     "ja": "最後の段落に重要なことが書かれている。",
-    "vi": "Điều quan trọng được viết ở đoạn cuối cùng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Điều quan trọng được viết ở đoạn cuối.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 110
   },
   "t559": {
@@ -4913,8 +4913,8 @@ window.TANGO_EXAMPLES = {
   },
   "t563": {
     "ja": "次の言葉の中から当てはまるものを選びましょう。",
-    "vi": "Hãy chọn câu thích hợp từ những từ sau đây.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hãy chọn từ phù hợp trong các từ sau đây.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 111
   },
   "x563-1": {
@@ -4926,14 +4926,14 @@ window.TANGO_EXAMPLES = {
   },
   "t564": {
     "ja": "この段落で筆者が意見を述べている。",
-    "vi": "Y kiến của người viết được trình bay ở đoạn này.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tác giả trình bày ý kiến trong đoạn văn này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 111
   },
   "t565": {
     "ja": "次の言葉を別の言葉に言い換えましょう。",
-    "vi": "Hãy thay đôi cách nói của từ này bằng từ khác.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hãy diễn đạt những từ sau bằng từ khác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 111
   },
   "x565-1": {
@@ -4984,9 +4984,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Bằng trực giác hắn biết cô ta đang nói dối."
   },
   "t571": {
-    "ja": "武験の本番が近づいてきて/緊張している。",
-    "vi": "Ngày thi chính thức đến gần nên tôi căng thing.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "試験の本番が近づいてきて、緊張している。",
+    "vi": "Kỳ thi chính thức đang đến gần nên tôi thấy căng thẳng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 112
   },
   "x571-1": {
@@ -5015,26 +5015,26 @@ window.TANGO_EXAMPLES = {
   },
   "t574": {
     "ja": "受験生はいっせいに問題を読み始めた。",
-    "vi": "Thi sinh dự thi đồng loạt bắt dau đọc đề thi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Các thí sinh đồng loạt bắt đầu đọc đề thi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 113
   },
   "t575": {
-    "ja": "「散わりです」という声で、試験が終了した。",
-    "vi": "Ky thi kết thúc băng tiếng hô “Két thúc”.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "「終わりです」という声で、試験が終了した。",
+    "vi": "Kỳ thi kết thúc khi có tiếng thông báo “Hết giờ”.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 113
   },
   "t576": {
     "ja": "試験終了後、問題用紙と解答用紙が回収された。",
-    "vi": "Sau khi budi thi kết thúc, giấy đề thi và giấy trả lời được thu hồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sau khi buổi thi kết thúc, đề thi và phiếu trả lời được thu lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 113
   },
   "t577": {
     "ja": "採点はコンピューターで行われる。",
-    "vi": "Việc chấm điểm được tiến hành bằng máy tinh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Việc chấm điểm được thực hiện bằng máy tính.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 113
   },
   "t578": {
@@ -5052,9 +5052,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Học sinh sẽ tham gia một khóa học tiếng Anh."
   },
   "t580": {
-    "ja": "計義の内容を、しっかり書き留める。",
-    "vi": "Tôi ghi chép nội dung giờ học một cách đầy đủ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "講義の内容を、しっかり書き留める。",
+    "vi": "Ghi chép cẩn thận nội dung bài giảng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 114
   },
   "t581": {
@@ -5065,9 +5065,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Bạn không được quên mục tiêu trong đời sống."
   },
   "t582": {
-    "ja": "大学では積極的に学ほぽうとする心構えが必要だ。",
-    "vi": "Ở đại học cần có sự chuẩn bị tỉnh thần học hỏi một cách tích cự.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "大学では積極的に学ぼうとする心構えが必要だ。",
+    "vi": "Ở đại học cần có tinh thần chủ động học hỏi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 114
   },
   "x582-1": {
@@ -5084,8 +5084,8 @@ window.TANGO_EXAMPLES = {
   },
   "t584": {
     "ja": "この大学は科学の分野で知られている。",
-    "vi": "Trường dai học này nỗi tiếng về lĩnh vực khoa học.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trường đại học này nổi tiếng trong lĩnh vực khoa học.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 114
   },
   "x584-1": {
@@ -5144,20 +5144,20 @@ window.TANGO_EXAMPLES = {
   },
   "t589": {
     "ja": "データを分析して、結果をレポートにまとめる。",
-    "vi": "Tôi phân tích dữ liệu và tom tắt kết quả vào bài báo cáo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi phân tích dữ liệu rồi tổng hợp kết quả vào báo cáo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 115
   },
   "t590": {
     "ja": "この研究は継続する価値がある。",
-    "vi": "Nghién cứu này có giá trị ke thừa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nghiên cứu này đáng để tiếp tục.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 115
   },
   "t591": {
-    "ja": "前軸はほんの少し点が足らず、不合格だった。",
-    "vi": "Lần trước chi vì thiếu một chút diem mà tôi không đậu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "前回はほんの少し点が足らず、不合格だった。",
+    "vi": "Lần trước tôi chỉ thiếu một chút điểm nên không đỗ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 115
   },
   "t592": {
@@ -5188,14 +5188,14 @@ window.TANGO_EXAMPLES = {
   },
   "t596": {
     "ja": "先週、日本語の学会に出席した。",
-    "vi": "Tuần trước, tôi đã tham dự học hội tiếng Nhật.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tuần trước tôi tham dự hội nghị học thuật về tiếng Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 116
   },
   "t597": {
-    "ja": "このぜミに入れる学生は、ごくわずかだ。",
-    "vi": "Số sinh viên có thé vào khóa học chuyên đề này rất Ít ỏi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "このゼミに入れる学生は、ごくわずかだ。",
+    "vi": "Chỉ rất ít sinh viên được vào nhóm seminar này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 116
   },
   "t598": {
@@ -5214,8 +5214,8 @@ window.TANGO_EXAMPLES = {
   },
   "t600": {
     "ja": "他人の論文を引用するときにはルールがある。",
-    "vi": "Khi trích dân luận văn của người khác thì có quy định.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi trích dẫn luận văn của người khác cần tuân theo quy định.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 116
   },
   "t601": {
@@ -5296,7 +5296,7 @@ window.TANGO_EXAMPLES = {
   "t610": {
     "ja": "パソコンを起動する。",
     "vi": "Khởi động máy tính.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 118
   },
   "x610-1": {
@@ -5306,8 +5306,8 @@ window.TANGO_EXAMPLES = {
   },
   "t611": {
     "ja": "このパソコンの本体は日本製だ。",
-    "vi": "Đầu máy tinh này là hàng sản xuất tại Nhật.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thân máy của chiếc máy tính này được sản xuất tại Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 118
   },
   "t612": {
@@ -5329,8 +5329,8 @@ window.TANGO_EXAMPLES = {
   },
   "t614": {
     "ja": "インターネットに接続して、検索する。",
-    "vi": "Kết noi mạng internet dé tìm kiếm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Kết nối Internet để tìm kiếm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 118
   },
   "t615": {
@@ -5344,9 +5344,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t617": {
-    "ja": "パッョンで文書を作る。",
-    "vi": "Soạn thảo van bản băng máy tính.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "パソコンで文書を作る。",
+    "vi": "Soạn văn bản trên máy tính.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 118
   },
   "t618": {
@@ -5363,8 +5363,8 @@ window.TANGO_EXAMPLES = {
   },
   "t620": {
     "ja": "細いフォントを選んで、メールを書く。",
-    "vi": "Chọn kiểu chữ hẹp và viết e-mail.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chọn phông chữ nét mảnh rồi viết email.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 119
   },
   "t621": {
@@ -5373,9 +5373,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t622": {
-    "ja": "間が読みやすいように改行する。",
-    "vi": "Xuống hang dé dé đọc câu văn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "文章が読みやすいように改行する。",
+    "vi": "Xuống dòng để văn bản dễ đọc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 119
   },
   "t623": {
@@ -5392,20 +5392,20 @@ window.TANGO_EXAMPLES = {
   },
   "t624": {
     "ja": "画像をコピーして、新規ファイルに貼り付ける。",
-    "vi": "Sao chép hình ảnh và dán vào tập tin mdi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sao chép hình ảnh rồi dán vào tệp mới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 119
   },
   "t625": {
-    "ja": "貢の中で強調したい文字を太くする。",
-    "vi": "Lam đậm chữ muốn nhan mạnh trong đoạn văn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "文章の中で強調したい文字を太くする。",
+    "vi": "In đậm những chữ muốn nhấn mạnh trong văn bản.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 119
   },
   "t626": {
-    "ja": "和真を少し拡大して、保存する。",
-    "vi": "Phóng lớn hình một chút và lưu lại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "写真を少し拡大して、保存する。",
+    "vi": "Phóng to ảnh một chút rồi lưu lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 119
   },
   "x626-1": {
@@ -5445,9 +5445,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t631": {
-    "ja": "最和、プリンターの調子が悪い。",
-    "vi": "Gần đây, tình trạng máy in không tốt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "最近、プリンターの調子が悪い。",
+    "vi": "Gần đây máy in hoạt động không tốt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 120
   },
   "t632": {
@@ -5488,8 +5488,8 @@ window.TANGO_EXAMPLES = {
   },
   "t635": {
     "ja": "いくつかの企業にエントリーした。",
-    "vi": "Tôi đã dự tuyên vài doanh nghiệp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đã đăng ký ứng tuyển vào vài doanh nghiệp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 122
   },
   "x635-1": {
@@ -5501,14 +5501,14 @@ window.TANGO_EXAMPLES = {
   },
   "t636": {
     "ja": "福祉の仕事に携わりたい。",
-    "vi": "Tôi muốn làm việc có liên quan đến công việc phúc lợi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn tham gia công việc phúc lợi xã hội.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 122
   },
   "t637": {
-    "ja": "下が生かせる仕事をしたい。",
-    "vi": "Tôi muon làm công việc có thê phát huy chuyên môn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "専門が生かせる仕事をしたい。",
+    "vi": "Tôi muốn làm công việc có thể phát huy chuyên môn của mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 122
   },
   "t638": {
@@ -5533,15 +5533,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Bao gồm là hồ sơ công ty của chúng tôi."
   },
   "t639": {
-    "ja": "会社への手紙には会社名の後に[御中]」と書く。",
-    "vi": "Thu gửi cho công ty thi viết “ th ” sau tên công ty.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "会社への手紙には会社名の後に「御中」と書く。",
+    "vi": "Trong thư gửi công ty, viết “御中” sau tên công ty.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 123
   },
   "t640": {
-    "ja": "大で記記の動機をうまく伝える。",
-    "vi": "Trong buổi phỏng van, truyền đạt tốt động cơ nguyện vọng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "面接で志望の動機をうまく伝える。",
+    "vi": "Truyền đạt tốt lý do ứng tuyển trong buổi phỏng vấn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 123
   },
   "x640-1": {
@@ -5551,14 +5551,14 @@ window.TANGO_EXAMPLES = {
   },
   "t641": {
     "ja": "面接では入社したいという熱意を見せた。",
-    "vi": "Trong buôi phỏng van, tôi đã cho thay thành ý muốn vào công ty.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trong buổi phỏng vấn, tôi đã thể hiện nhiệt huyết muốn vào công ty.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 123
   },
   "t642": {
-    "ja": "履歴書に学歴や資格を章く。",
-    "vi": "Trong ly lịch viết lý lịch học tập và chứng chỉ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "履歴書に学歴や資格を書く。",
+    "vi": "Viết học vấn và bằng cấp, chứng chỉ vào sơ yếu lý lịch.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 123
   },
   "t643": {
@@ -5597,15 +5597,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t645": {
-    "ja": "色の趣味・特技は、テニスと料理です。",
-    "vi": "Sở thích, sở trường của tôi là quan vợt và £ nau ăn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私の趣味・特技は、テニスと料理です。",
+    "vi": "Sở thích và sở trường của tôi là quần vợt và nấu ăn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 124
   },
   "t646": {
     "ja": "面接では、同僚と協調できるかをチェックされる。",
-    "vi": "Ở budi phỏng van, sẽ được kiểm tra có thé hợp tác với đồng nghiệp không.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trong buổi phỏng vấn, họ đánh giá xem ứng viên có thể hợp tác với đồng nghiệp hay không.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 124
   },
   "x646-1": {
@@ -5614,9 +5614,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t647": {
-    "ja": "日本の会社では和協調性が肝心だ。",
-    "vi": "Ở công ty Nhật, tính hợp tác là cốt lõi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "日本の会社では協調性が肝心だ。",
+    "vi": "Ở công ty Nhật, tinh thần hợp tác rất quan trọng.",
+    "source": "Tango 2500 N2 (đã đối chiếu)",
     "page": 124
   },
   "t648": {
@@ -5637,9 +5637,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t650": {
-    "ja": "表の質問に、しっかり対応できたと思う。",
-    "vi": "Tôi nghĩ mình đã trả lời tốt các câu hỏi trong buôi phỏng vấn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "面接の質問に、しっかり対応できたと思う。",
+    "vi": "Tôi nghĩ mình đã trả lời tốt các câu hỏi phỏng vấn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 124
   },
   "t651": {
@@ -5649,14 +5649,14 @@ window.TANGO_EXAMPLES = {
   },
   "t652": {
     "ja": "この会社では語学のできる人が望ましいそうだ。",
-    "vi": "Nghe nói công ty này muốn tuyển người có khả năng về ngôn ngữ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nghe nói công ty này ưu tiên người có năng lực ngoại ngữ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 125
   },
   "t653": {
     "ja": "面接には黒か紺のスーツが好ましい。",
-    "vi": "Trong budi phỏng vấn, đồ vest đen hay xanh đậm thì được ưa chuộng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vest đen hoặc xanh navy phù hợp hơn khi đi phỏng vấn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 125
   },
   "x653-1": {
@@ -5678,21 +5678,21 @@ window.TANGO_EXAMPLES = {
   },
   "t655": {
     "ja": "せめて、一社だけでも内定が欲しい。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 125,
-    "vi": "Tôi muốn ít nhất nhận được lời mời làm việc từ một công ty."
+    "vi": "Tôi muốn nhận được lời mời làm việc từ ít nhất một công ty."
   },
   "t656": {
-    "ja": "第一志有だった企業から、通知を受け取った。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "第一志望だった企業から、通知を受け取った。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 125,
-    "vi": "Tôi nhận được một thông báo từ công ty mà tôi muốn gia nhập nhiều nhất."
+    "vi": "Tôi đã nhận được thông báo từ doanh nghiệp thuộc nguyện vọng hàng đầu."
   },
   "t657": {
-    "ja": "つの会社から内定をもらった。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "三つの会社から内定をもらった。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 125,
-    "vi": "Tôi nhận được một đề nghị công việc chính thức từ ba công ty."
+    "vi": "Tôi đã nhận được lời mời tuyển dụng từ ba công ty."
   },
   "t658": {
     "ja": "内定を辞退した。",
@@ -5731,21 +5731,21 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t661": {
-    "ja": "社会人と学生との店いを心得ておく。",
-    "vi": "Nhân thức sự khác biệt giữa người đã đi làm và sinh viên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "社会人と学生との違いを心得ておく。",
+    "vi": "Cần nắm rõ sự khác nhau giữa người đi làm và sinh viên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 126
   },
   "t662": {
-    "ja": "先慕から社会人としての心得を教わる。",
-    "vi": "Được người dan anh day về nhận thức với tư cách người đi làm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "先輩から社会人としての心得を教わる。",
+    "vi": "Học hỏi từ người đi trước về những điều cần biết khi đi làm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 126
   },
   "t663": {
-    "ja": "職後は社会人としての自覚を持とう。",
-    "vi": "Sau khi tìm việc, hãy tự giác với tư cách người đi làm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "就職後は社会人としての自覚を持とう。",
+    "vi": "Sau khi đi làm, hãy tự ý thức trách nhiệm của mình với tư cách người đi làm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 126
   },
   "x663-1": {
@@ -5790,14 +5790,14 @@ window.TANGO_EXAMPLES = {
   },
   "t667": {
     "ja": "私の会社は日本を代表するメーカーの一つだ。",
-    "vi": "Công ty tôi là một hãng sản xuất đại diện Nhật Bản.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Công ty tôi là một trong những nhà sản xuất tiêu biểu của Nhật Bản.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 127
   },
   "t668": {
-    "ja": "人務員ではなく、民間の企業で働きたい。",
-    "vi": "Tôi muốn làm việc ở doanh nghiệp tư nhân chứ không phải nhân viên nhà nước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "公務員ではなく、民間の企業で働きたい。",
+    "vi": "Tôi muốn làm việc tại doanh nghiệp tư nhân, thay vì làm công chức.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 127
   },
   "t669": {
@@ -5842,8 +5842,8 @@ window.TANGO_EXAMPLES = {
   },
   "t673": {
     "ja": "彼は社長でもあり、オーナーでもある。",
-    "vi": "Ong ấy vừa là giám đốc vừa là ông chủ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy vừa là giám đốc vừa là chủ sở hữu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 129
   },
   "t674": {
@@ -5862,14 +5862,14 @@ window.TANGO_EXAMPLES = {
   },
   "t675": {
     "ja": "オフィスが郊外に移転した。",
-    "vi": "Văn phòng đã chuyên ra ngoại ô.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Văn phòng đã chuyển ra vùng ngoại ô.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 129
   },
   "t676": {
-    "ja": "給料は月林に支給される。",
-    "vi": "Tiền lương được chỉ trả vào cuối tháng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "給料は月末に支給される。",
+    "vi": "Lương được trả vào cuối tháng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 129
   },
   "x676-1": {
@@ -5914,9 +5914,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t681": {
-    "ja": "この会社は和有給休暇が取りやすい。",
-    "vi": "Công ty này dé lay phép có lương.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この会社は有給休暇が取りやすい。",
+    "vi": "Ở công ty này dễ xin nghỉ phép có lương.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 130
   },
   "x681-1": {
@@ -5925,9 +5925,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t682": {
-    "ja": "ぁる中人事の担当者に呼ばれた。",
-    "vi": "Ngày nọ, tôi được người phụ trách nhân sự gọi lên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "ある日、人事の担当者に呼ばれた。",
+    "vi": "Một ngày nọ, tôi được người phụ trách nhân sự gọi đến.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 130
   },
   "t683": {
@@ -5939,8 +5939,8 @@ window.TANGO_EXAMPLES = {
   },
   "t684": {
     "ja": "会社が忙しくなり、人手が足りない。",
-    "vi": "Công ty trở nên bận rộn, không đủ người làm việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Công ty trở nên bận rộn và thiếu nhân lực.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 130
   },
   "x684-1": {
@@ -5950,9 +5950,9 @@ window.TANGO_EXAMPLES = {
   },
   "t685": {
     "ja": "お店や商品のモニターをして、ポイントをもらった。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 130,
-    "vi": "Tôi đóng vai trò giám sát khách hàng cho các cửa hàng và sản phẩm để thu thập điểm."
+    "vi": "Tôi trải nghiệm cửa hàng và sản phẩm với tư cách người khảo sát rồi nhận điểm thưởng."
   },
   "t686": {
     "ja": "彼女は会社の業績を丹念に調べた。",
@@ -5977,8 +5977,8 @@ window.TANGO_EXAMPLES = {
   },
   "t688": {
     "ja": "社長が今後の方針を述べた。",
-    "vi": "Giám đốc đã trình bày phương châm từ nay về sau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giám đốc đã trình bày phương hướng hoạt động sắp tới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 131
   },
   "t689": {
@@ -5990,8 +5990,8 @@ window.TANGO_EXAMPLES = {
   },
   "t690": {
     "ja": "あの企業は時代に合った製品を開発している。",
-    "vi": "Doanh nghiệp đó phát triển sản phẩm phù hợp với thời đại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Doanh nghiệp đó đang phát triển sản phẩm phù hợp với thời đại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 131
   },
   "t691": {
@@ -6003,8 +6003,8 @@ window.TANGO_EXAMPLES = {
   },
   "t692": {
     "ja": "商品がヒットして、売り上げが伸びた。",
-    "vi": "Sản phâm bán chạy nên doanh thu tăng lên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sản phẩm bán chạy khiến doanh thu tăng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 131
   },
   "x692-1": {
@@ -6022,10 +6022,10 @@ window.TANGO_EXAMPLES = {
     "vi": "Họ đang cố giảm chi phí."
   },
   "t694": {
-    "ja": "大きな仕事が終わり、資任を果たした。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "大きな仕事が終わり、責任を果たした。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 132,
-    "vi": "Tôi hoàn thành trách nhiệm của mình bằng cách hoàn thành công việc lớn lao này."
+    "vi": "Tôi hoàn thành công việc lớn và làm tròn trách nhiệm."
   },
   "t695": {
     "ja": "美の認識は倫理の検査となり得る。",
@@ -6043,8 +6043,8 @@ window.TANGO_EXAMPLES = {
   },
   "t697": {
     "ja": "日本でビジネスチャンスをつかみたい。",
-    "vi": "Tôi muốn nắm bắt cơ hội kinh doanh ở Nhật.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn nắm bắt cơ hội kinh doanh tại Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 133
   },
   "x697-1": {
@@ -6055,21 +6055,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh ta chẳng là gì ngoài một doanh nhân."
   },
   "t698": {
-    "ja": "希望していた仕事に有就くことができた。",
-    "vi": "Tôi đã đạt được công việc mình mong muốn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "希望していた仕事に就くことができた。",
+    "vi": "Tôi đã có được công việc mình mong muốn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 133
   },
   "t699": {
     "ja": "仕事に生きがいを感じている。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 133,
-    "vi": "Tôi cảm thấy rất có động lực về công việc của mình."
+    "vi": "Tôi tìm thấy ý nghĩa cuộc sống trong công việc."
   },
   "t700": {
     "ja": "給料よりやりがいが大切だ。",
-    "vi": "Giá trị việc làm quan trọng hơn tiền lương.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cảm giác công việc đáng làm quan trọng hơn lương.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 133
   },
   "t701": {
@@ -6112,8 +6112,8 @@ window.TANGO_EXAMPLES = {
   },
   "t704": {
     "ja": "今日は朝から電話の応対で忙しい。",
-    "vi": "Hôm nay ban biu từ sáng với việc tra lời điện thoại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hôm nay tôi bận trả lời điện thoại từ sáng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 134
   },
   "x704-1": {
@@ -6123,8 +6123,8 @@ window.TANGO_EXAMPLES = {
   },
   "t705": {
     "ja": "部長に伝言をお願いできますか。",
-    "vi": "Vui long dé lai tin nhắn cho trưởng phòng giùm tôi được không?",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh/chị có thể chuyển lời nhắn đến trưởng phòng giúp tôi được không?",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 134
   },
   "t706": {
@@ -6136,8 +6136,8 @@ window.TANGO_EXAMPLES = {
   },
   "t707": {
     "ja": "この件は上司にじかに報告した方がいい。",
-    "vi": "Nên báo cáo trực tiếp van dé này với cấp trên thì tốt hơn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nên trực tiếp báo cáo việc này với cấp trên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 134
   },
   "t708": {
@@ -6159,8 +6159,8 @@ window.TANGO_EXAMPLES = {
   },
   "t710": {
     "ja": "新たなプロジェクトが進んでいる。",
-    "vi": "Dự án mới dang tiến triển.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Dự án mới đang được triển khai.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 134
   },
   "t711": {
@@ -6193,9 +6193,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông ấy đã viết một lá thư điều tra để liên lạc làm ăn với ông ấy."
   },
   "t713": {
-    "ja": "アザイナーにパンフレットのデザインを依頼する。",
-    "vi": "Yêu cầu nhà thiết kế thiết kế tập san giới thiệu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "デザイナーにパンフレットのデザインを依頼する。",
+    "vi": "Nhờ nhà thiết kế lên mẫu thiết kế tờ rơi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 135
   },
   "t714": {
@@ -6207,20 +6207,20 @@ window.TANGO_EXAMPLES = {
   },
   "t715": {
     "ja": "仕事の依頼を引き受けた。",
-    "vi": "Tôi nhận lời đề nghị công việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nhận lời đảm nhận công việc được nhờ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 135
   },
   "t716": {
     "ja": "彼女はいつもスマートに仕事をこなす。",
-    "vi": "Cô ấy luôn tiếp thu công việc một cách thông minh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy luôn xử lý công việc một cách gọn gàng, hiệu quả.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 135
   },
   "t717": {
     "ja": "上司に仕事の成果をほめられた。",
-    "vi": "Tôi được cấp trên khen ngợi thành quả trong công việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi được cấp trên khen ngợi thành quả công việc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 135
   },
   "t718": {
@@ -6229,9 +6229,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t719": {
-    "ja": "後はいつる効率よく作業を進める。",
-    "vi": "Anh ấy luôn có thé tiền hành thao tác công việc hiệu quả.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼は、いつも効率よく作業を進める。",
+    "vi": "Anh ấy luôn tiến hành công việc một cách hiệu quả.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 135
   },
   "t720": {
@@ -6241,8 +6241,8 @@ window.TANGO_EXAMPLES = {
   },
   "t721": {
     "ja": "ミスが見つかったので、もう一度やり直した。",
-    "vi": "Vì phát hiện ra lỗi sai nên tôi đã làm lại lần nữa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì phát hiện lỗi nên tôi đã làm lại một lần nữa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 136
   },
   "t722": {
@@ -6261,14 +6261,14 @@ window.TANGO_EXAMPLES = {
   },
   "t723": {
     "ja": "急用ができ、午後の会議に出られなくなった。",
-    "vi": "Vì có việc gấp nên tôi không thé đến buổi họp buổi chiều.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì có việc gấp nên tôi không thể tham dự cuộc họp chiều nay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 136
   },
   "t724": {
     "ja": "至急、この資料をコピーしてください。",
     "vi": "Hãy sao chép tài liệu này gấp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 136
   },
   "x724-1": {
@@ -6280,14 +6280,14 @@ window.TANGO_EXAMPLES = {
   },
   "t725": {
     "ja": "仕事の手順を早く覚えたい。",
-    "vi": "Tôi muốn nhanh chóng nhớ trình tự công việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn nhanh chóng ghi nhớ trình tự công việc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 136
   },
   "t726": {
-    "ja": "の、二っこい\r\n移動中なので、後で連絡します。",
-    "vi": "Bay giờ tôi đang di chuyên, sẽ liên lạc sau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今移動中なので、後で連絡します。",
+    "vi": "Hiện tôi đang di chuyển nên sẽ liên lạc sau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 136
   },
   "t727": {
@@ -6307,7 +6307,7 @@ window.TANGO_EXAMPLES = {
   "t729": {
     "ja": "地位の高い人とは少し話しにくい。",
     "vi": "Hơi khó nói chuyện với người có địa vị cao.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 137
   },
   "x729-1": {
@@ -6347,8 +6347,8 @@ window.TANGO_EXAMPLES = {
   },
   "t732": {
     "ja": "目上の人を心から敬う。",
-    "vi": "Kính trong người trên thật lòng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thật lòng kính trọng người trên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 137
   },
   "t733": {
@@ -6375,8 +6375,8 @@ window.TANGO_EXAMPLES = {
   },
   "t736": {
     "ja": "部下に対していばる上司には、なりたくない。",
-    "vi": "Tôi không muôn trở thành cấp trên ngạo mạn với cấp dưới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi không muốn trở thành cấp trên hống hách với cấp dưới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 138
   },
   "t737": {
@@ -6388,20 +6388,20 @@ window.TANGO_EXAMPLES = {
   },
   "t738": {
     "ja": "先生、久しくご無沙汰しております。",
-    "vi": "cô, đã lâu không liên lac a.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thưa thầy/cô, đã lâu rồi em chưa liên lạc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 138
   },
   "t739": {
     "ja": "ご無沙汰している先生から連絡があり、恐縮した。",
-    "vi": "cô đã lâu không gặp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi cảm thấy rất áy náy khi nhận được liên lạc từ thầy/cô mà lâu nay tôi chưa thăm hỏi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 138
   },
   "t740": {
     "ja": "あの先輩は信頼できる人だと思う。",
-    "vi": "Tôi nghĩ đó là người dan anh có thê tin cậy được.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nghĩ người đi trước đó là người đáng tin cậy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 138
   },
   "t741": {
@@ -6412,15 +6412,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Bản năng thường là một hướng dẫn kém."
   },
   "t742": {
-    "ja": "上司は私の話を、いつもうなずきながら聞いてく\r\nれる。",
-    "vi": "Cấp trên luôn vừa gật gù vừa nghe chuyện của tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "上司は私の話を、いつもうなずきながら聞いてくれる。",
+    "vi": "Cấp trên luôn gật đầu khi lắng nghe câu chuyện của tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 138
   },
   "t743": {
     "ja": "会社のために上司の意見に反論した。",
-    "vi": "Vì công ty, tôi phản biện ý kiến của cấp trên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì lợi ích công ty, tôi đã phản biện ý kiến của cấp trên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 138
   },
   "t744": {
@@ -6436,10 +6436,10 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t745": {
-    "ja": "司にやる気ー><参\r\n上司やる気をアビルして、プロジェクト(参\r\n加した。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "上司にやる気をアピールして、プロジェクトに参加した。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 139,
-    "vi": "Tôi bày tỏ lòng sốt sắng với ông chủ và có thể tham gia vào dự án."
+    "vi": "Tôi thể hiện nhiệt huyết với cấp trên và tham gia dự án."
   },
   "t746": {
     "ja": "彼女はすぐにお世辞に乗りやすい。",
@@ -6450,8 +6450,8 @@ window.TANGO_EXAMPLES = {
   },
   "t747": {
     "ja": "上司にごまをするなんて嫌だ。",
-    "vi": "Tôi ghét kiểu xu nịnh cấp trên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi không thích việc xu nịnh cấp trên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 139
   },
   "x747-1": {
@@ -6462,9 +6462,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Bob đúng là một cái mũi nâu."
   },
   "t748": {
-    "ja": "自とをに、クライアントに上等なワインを贈る。",
-    "vi": "Gửi rượu vang cao cấp đến khách hàng vào mùa hè và mùa đông.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "夏と冬に、クライアントに上等なワインを贈る。",
+    "vi": "Vào mùa hè và mùa đông, tôi tặng khách hàng rượu vang hảo hạng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 139
   },
   "x748-1": {
@@ -6476,8 +6476,8 @@ window.TANGO_EXAMPLES = {
   },
   "t749": {
     "ja": "残業が毎日続くのは苦痛だ。",
-    "vi": "Lam tang ca ctr tiép dién hang ngay thi that dau kho.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tăng ca liên tục mỗi ngày thật khổ sở.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 139
   },
   "t750": {
@@ -6537,8 +6537,8 @@ window.TANGO_EXAMPLES = {
   },
   "t754": {
     "ja": "もっとかせげる会社に転職したい。",
-    "vi": "Tôi muôn chuyền việc sang công ty có thé kiếm nhiều tiền hơn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn chuyển sang công ty có thể kiếm được nhiều tiền hơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 141
   },
   "t755": {
@@ -6550,15 +6550,15 @@ window.TANGO_EXAMPLES = {
   },
   "t756": {
     "ja": "会社の売り上げが下がり、リストラされた。",
-    "vi": "Doanh thu công ty giảm, tôi bị sa thải do cơ cấu lại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Doanh thu công ty giảm nên tôi bị cắt giảm nhân sự.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 141
   },
   "t757": {
     "ja": "いつか独立して、自分の会社を持ちたい。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 141,
-    "vi": "Một ngày nào đó, tôi muốn mở công ty riêng của mình và điều hành công ty của mình."
+    "vi": "Một ngày nào đó, tôi muốn tự lập nghiệp và có công ty riêng."
   },
   "t758": {
     "ja": "準備は着々と進んでいる。",
@@ -6616,9 +6616,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy không kiên nhẫn như anh."
   },
   "t763": {
-    "ja": "媒なことがあっても、群めずにぐっと我盆する。",
-    "vi": "Dù có chuyện khó chịu đi nữa, tôi cô gắng đè nén, không nghỉ việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "嫌なことがあっても、辞めずにぐっと我慢する。",
+    "vi": "Dù có chuyện không vui, tôi vẫn kiên nhẫn chịu đựng và không nghỉ việc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 142
   },
   "t764": {
@@ -6629,9 +6629,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cha mẹ chịu trách nhiệm về giáo dục con cái."
   },
   "t765": {
-    "ja": "会社の囲気に溶け込めず、転職した。",
-    "vi": "Tôi không the hòa nhập vào bầu không khí của công ty nên đã chuyền việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "会社の雰囲気に溶け込めず、転職した。",
+    "vi": "Tôi chuyển việc vì không hòa nhập được với bầu không khí công ty.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 142
   },
   "t766": {
@@ -6643,20 +6643,20 @@ window.TANGO_EXAMPLES = {
   },
   "t767": {
     "ja": "退職して、自分の会社を立ち上げた。",
-    "vi": "D Tôi nghỉ việc và đã thành lập công ty của mình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nghỉ việc rồi thành lập công ty riêng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 143
   },
   "t768": {
-    "ja": "来、独立を試みるつもりだ。",
-    "vi": "Sang năm, tôi định thử lam riêng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "来年、独立を試みるつもりだ。",
+    "vi": "Năm sau tôi định thử tự lập nghiệp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 143
   },
   "t769": {
-    "ja": "しばらく会社を休んで、育児に専念しょうと思う。",
-    "vi": "Tôi muốn nghỉ công ty một thời gian đê tập trung nuôi dạy con.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "しばらく会社を休んで、育児に専念しようと思う。",
+    "vi": "Tôi định tạm nghỉ việc một thời gian để chuyên tâm chăm sóc con.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 143
   },
   "t770": {
@@ -6673,8 +6673,8 @@ window.TANGO_EXAMPLES = {
   },
   "t771": {
     "ja": "退職は、しばらく見送ることにした。",
-    "vi": "OD Tôi quyết định xem xét lại chuyện nghỉ việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi quyết định tạm hoãn chuyện nghỉ việc một thời gian.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 143
   },
   "t772": {
@@ -6700,8 +6700,8 @@ window.TANGO_EXAMPLES = {
   },
   "t775": {
     "ja": "この仕事には特殊な能力が必要だ。",
-    "vi": "Công việc này cần có năng lực đặc thù.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Công việc này cần năng lực đặc biệt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 144
   },
   "t776": {
@@ -6755,8 +6755,8 @@ window.TANGO_EXAMPLES = {
   },
   "t780": {
     "ja": "次の試合で人気チーム同士が戦う。",
-    "vi": "Hai dội cùng được ưa thích giao tranh trận đấu tiếp theo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hai đội nổi tiếng sẽ đối đấu trong trận tiếp theo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 148
   },
   "x780-1": {
@@ -6766,14 +6766,14 @@ window.TANGO_EXAMPLES = {
   },
   "t781": {
     "ja": "ライバルの選手と勝負して、負けた。",
-    "vi": "Tôi thi dau với đối thủ cạnh tranh và đã thua.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi thi đấu với đối thủ và đã thua.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 148
   },
   "t782": {
     "ja": "この試合は、なかなか勝敗が決まらない。",
-    "vi": "Trận đấu nay mãi không phân thang bai.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trận đấu này mãi vẫn chưa phân thắng bại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 148
   },
   "x782-1": {
@@ -6792,8 +6792,8 @@ window.TANGO_EXAMPLES = {
   },
   "t783": {
     "ja": "ついに我々のチームが大きな試合で勝利した。",
-    "vi": "Cuối cùng đội chúng tôi cũng giành thắng lợi ở trận dau lớn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cuối cùng đội chúng tôi đã giành chiến thắng trong một trận đấu lớn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 148
   },
   "t784": {
@@ -6804,9 +6804,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi sẽ không bao giờ phạm luật nữa."
   },
   "t785": {
-    "ja": "信昌こそ敵をやっつけよう。",
-    "vi": "Ngày hôm nay hãy đánh đuôi kẻ thù.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今日こそ敵をやっつけよう。",
+    "vi": "Hôm nay nhất định hãy đánh bại đối thủ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 149
   },
   "t786": {
@@ -6889,9 +6889,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t795": {
-    "ja": "競技場に多くの和観客が集まった。",
-    "vi": "Đông đảo khán gia đã tập hợp đến dau trường.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "競技場に多くの観客が集まった。",
+    "vi": "Rất nhiều khán giả đã tập trung tại sân vận động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 150
   },
   "t796": {
@@ -6910,8 +6910,8 @@ window.TANGO_EXAMPLES = {
   },
   "t797": {
     "ja": "グラウンドに観客の声が響いた。",
-    "vi": "Trên sân vang tiếng ủng hộ của khán giả.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tiếng khán giả vang lên khắp sân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 150
   },
   "t798": {
@@ -6935,8 +6935,8 @@ window.TANGO_EXAMPLES = {
   },
   "t800": {
     "ja": "有名な選手に指導を受ける。",
-    "vi": "Tôi duge van dong vién noi tiếng chỉ đạo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi được một vận động viên nổi tiếng hướng dẫn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 151
   },
   "x800-1": {
@@ -6948,14 +6948,14 @@ window.TANGO_EXAMPLES = {
   },
   "t801": {
     "ja": "今年から新しいトレーニング法を取り入れている。",
-    "vi": "Từ năm nay đưa vào phương pháp huấn luyện mới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Từ năm nay tôi áp dụng phương pháp tập luyện mới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 151
   },
   "t802": {
     "ja": "優勝するために毎日ハードな練習をこなす。",
-    "vi": "Đề vô địch phải hoàn thành bài luyện tập khắc nghiệt mỗi ngày.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Để vô địch, mỗi ngày đều phải hoàn thành các bài luyện tập cường độ cao.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 151
   },
   "x802-1": {
@@ -6965,8 +6965,8 @@ window.TANGO_EXAMPLES = {
   },
   "t803": {
     "ja": "彼は世界に通用する選手になるはずだ。",
-    "vi": "Anh ấy chắc chắn sẽ trở thành vận động viên được cả thế giới tiếp nhận.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy chắc chắn sẽ trở thành vận động viên có thực lực ở tầm quốc tế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 151
   },
   "t804": {
@@ -6992,8 +6992,8 @@ window.TANGO_EXAMPLES = {
   },
   "t806": {
     "ja": "そんな格好で外出するのは、やめなさい。",
-    "vi": "Hãy ngưng ngay cái việc đi ra ngoài với bộ dạng đó đi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hãy thôi đi ra ngoài với bộ dạng như thế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 152
   },
   "x806-1": {
@@ -7010,8 +7010,8 @@ window.TANGO_EXAMPLES = {
   },
   "t807": {
     "ja": "この女優の持ち物は全て有名ブランド品だ。",
-    "vi": "Tat cả những vật dụng nữ dien viên này có đều là đồ hiệu nỗi tiếng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tất cả đồ dùng của nữ diễn viên này đều là hàng hiệu nổi tiếng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 152
   },
   "t808": {
@@ -7023,14 +7023,14 @@ window.TANGO_EXAMPLES = {
   },
   "t809": {
     "ja": "彼女はセンスがよく、とても個性的だ。",
-    "vi": "Cô ấy có gu thầm mỹ tot, rat cá tính.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy có gu thẩm mỹ tốt và rất cá tính.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 152
   },
   "t810": {
     "ja": "弟はセンスが悪く、服装がダサい。",
-    "vi": "Em trai tôi gu thâm mỹ tdi, trang phục xấu xí.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Em trai tôi có gu kém, trang phục lỗi mốt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 152
   },
   "t811": {
@@ -7047,26 +7047,26 @@ window.TANGO_EXAMPLES = {
   },
   "t812": {
     "ja": "彼女はモデルみたいにスタイルがいい。",
-    "vi": "Œ Cô ấy thân hình đẹp như người mẫu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy có vóc dáng đẹp như người mẫu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 153
   },
   "t813": {
     "ja": "彼は足元のおしゃれにも、こだわっている。",
-    "vi": "Anh ấy chú trọng đến cả việc sành điệu ở dưới chân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy còn chú trọng cả thời trang giày dép.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 153
   },
   "t814": {
-    "ja": "にのスカートはウエストがきつい。",
-    "vi": "Cái váy nay vong co bi chat.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "このスカートはウエストがきつい。",
+    "vi": "Chiếc váy này chật ở phần eo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 153
   },
   "t815": {
     "ja": "妹は見た目は派手だが、性格は地味だ。",
-    "vi": "Em gái tôi nhìn bề ngoài sặc sỡ nhưng tính cách thì giản dị.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Em gái tôi bề ngoài nổi bật nhưng tính cách giản dị.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 153
   },
   "x815-1": {
@@ -7092,14 +7092,14 @@ window.TANGO_EXAMPLES = {
   },
   "t817": {
     "ja": "この服は色彩は豊かだが、派手ではない。",
-    "vi": "Cái áo này mau sắc đa dang nhưng không sặc sé.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bộ quần áo này có màu sắc phong phú nhưng không lòe loẹt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 153
   },
   "t818": {
     "ja": "妹は華やかな色が似合う。",
-    "vi": "Em gái tôi hợp với những mau tuoi tan.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Em gái tôi hợp với những màu rực rỡ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 153
   },
   "t819": {
@@ -7125,9 +7125,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t822": {
-    "ja": ")この服はデザインは好みだが、ぶかぶかだ。",
-    "vi": "Cái áo này mẫu mã hợp sở thích của tôi nhưng rộng thùng thình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この服はデザインは好みだが、ぶかぶかだ。",
+    "vi": "Tôi thích thiết kế bộ quần áo này nhưng nó quá rộng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 154
   },
   "x822-1": {
@@ -7139,8 +7139,8 @@ window.TANGO_EXAMPLES = {
   },
   "t823": {
     "ja": "社長のスーツの生地は上等だ。",
-    "vi": "Vai đồ vest của giám đốc là cao cấp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vải bộ vest của giám đốc thuộc loại cao cấp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 154
   },
   "x823-1": {
@@ -7190,14 +7190,14 @@ window.TANGO_EXAMPLES = {
   },
   "t829": {
     "ja": "週末のイベントが楽しみだ。",
-    "vi": "Tôi mong đến sự kiện cuối tuần ghê.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi mong chờ sự kiện cuối tuần.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 156
   },
   "t830": {
     "ja": "大好きなアイドルのコンサートには必ず行く。",
-    "vi": "Chắc chắn tôi sẽ di buổi hòa nhạc của thần tượng yêu thích.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nhất định sẽ đi xem hòa nhạc của thần tượng yêu thích.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 156
   },
   "x830-1": {
@@ -7217,7 +7217,7 @@ window.TANGO_EXAMPLES = {
   "t831": {
     "ja": "アイドルがステージに現れた。",
     "vi": "Thần tượng đã xuất hiện trên sân khấu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 156
   },
   "x831-1": {
@@ -7234,8 +7234,8 @@ window.TANGO_EXAMPLES = {
   },
   "t833": {
     "ja": "会場に続々と人が集まった。",
-    "vi": "Người người lần lượt tập hợp đến hội trường.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Mọi người lần lượt tập trung tới hội trường.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 156
   },
   "t834": {
@@ -7252,8 +7252,8 @@ window.TANGO_EXAMPLES = {
   },
   "t835": {
     "ja": "今度の日曜に、劇場に芝居を見に行く。",
-    "vi": "Chủ nhật này tôi sé di xem kịch ở nhà hat.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chủ nhật tới tôi sẽ đi xem kịch ở nhà hát.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 156
   },
   "t836": {
@@ -7265,8 +7265,8 @@ window.TANGO_EXAMPLES = {
   },
   "t837": {
     "ja": "主役は今一番人気がある女優だ。",
-    "vi": "Vai chính là nữ diễn viên được hâm mộ nhất hiện nay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vai chính do nữ diễn viên được yêu thích nhất hiện nay đảm nhận.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 157
   },
   "t838": {
@@ -7303,9 +7303,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Một nhạc trưởng điều khiển một dàn nhạc."
   },
   "t841": {
-    "ja": "リズムに合わせて、みんなで員る。",
-    "vi": "Mọi người cùng hòa với giai điệu mà nhảy múa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "リズムに合わせて、みんなで踊る。",
+    "vi": "Mọi người cùng nhảy theo nhịp điệu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 157
   },
   "t842": {
@@ -7326,9 +7326,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t845": {
-    "ja": "ネットであらすじを見てから、喘画を見に行く。",
-    "vi": "Sau khi xem tom tắt qua mạng, tôi đi xem phim.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "ネットであらすじを見てから、映画を見に行く。",
+    "vi": "Tôi xem tóm tắt cốt truyện trên mạng rồi đi xem phim.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 158
   },
   "t846": {
@@ -7339,9 +7339,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh ta chỉ là một người bình thường."
   },
   "t847": {
-    "ja": "あの喘画はばかばかしいストーリーだが、面白かった。",
-    "vi": "Phim đó nội dung thì ngu ngốc nhưng thú vị.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "あの映画はばかばかしいストーリーだが、面白かった。",
+    "vi": "Bộ phim đó có cốt truyện ngớ ngẩn nhưng khá thú vị.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 158
   },
   "x847-1": {
@@ -7372,8 +7372,8 @@ window.TANGO_EXAMPLES = {
   },
   "t851": {
     "ja": "このゲームは予想できない展開で、面白かった。",
-    "vi": "Game này không thê dự đoán được dien tiến nên thú vị.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trò chơi này có diễn biến không thể đoán trước nên rất thú vị.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 159
   },
   "t852": {
@@ -7384,9 +7384,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Trò chơi rất chậm chạp, và nó cũng rất chán."
   },
   "t853": {
-    "ja": "彼の喘画は評判がいいが、私は好きではない。",
-    "vi": "Phim của anh ấy được đánh giá cao nhưng tôi lại không thích.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼の映画は評判がいいが、私は好きではない。",
+    "vi": "Phim của anh ấy được đánh giá tốt nhưng tôi không thích.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 159
   },
   "t854": {
@@ -7444,7 +7444,7 @@ window.TANGO_EXAMPLES = {
   "t857": {
     "ja": "子どもの頃から書物に親しむことは大切だ。",
     "vi": "Việc làm quen với sách từ nhỏ rất quan trọng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 160
   },
   "x857-1": {
@@ -7456,8 +7456,8 @@ window.TANGO_EXAMPLES = {
   },
   "t858": {
     "ja": "絵本は子どもだけじゃなく、大人にも人気だ。",
-    "vi": "Truyện tranh minh họa không chỉ trẻ em mà cả người lớn cũng yêu thích.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sách tranh được cả trẻ em lẫn người lớn yêu thích.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 160
   },
   "t859": {
@@ -7469,8 +7469,8 @@ window.TANGO_EXAMPLES = {
   },
   "t860": {
     "ja": "本屋で著者のサイン会が開かれている。",
-    "vi": "Budi ký tên của tác giả được tổ chức ở tiệm sách.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Buổi ký tặng của tác giả đang được tổ chức ở hiệu sách.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 160
   },
   "x860-1": {
@@ -7525,8 +7525,8 @@ window.TANGO_EXAMPLES = {
   },
   "t863": {
     "ja": "この物語の主人公は不思議な人物だ。",
-    "vi": "Nhân vật chính của truyện này là nhân vật kỳ ảo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nhân vật chính của câu chuyện này là một người kỳ lạ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 161
   },
   "x863-1": {
@@ -7545,8 +7545,8 @@ window.TANGO_EXAMPLES = {
   },
   "t864": {
     "ja": "彼が書くストーリーにはロマンがある。",
-    "vi": "Câu chuyện anh ấy viết có sự lãng mạn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Những câu chuyện anh ấy viết có chất lãng mạn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 161
   },
   "x864-1": {
@@ -7565,20 +7565,20 @@ window.TANGO_EXAMPLES = {
   },
   "t866": {
     "ja": "ある野球選手の人生が本になった。",
-    "vi": "Cuộc đời của van động viên bóng chày nọ đã thành sách.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cuộc đời một vận động viên bóng chày đã được viết thành sách.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 161
   },
   "t867": {
     "ja": "この本を読んでから、神話の世界に夢中だ。",
-    "vi": "Sau khi đọc quyền sách này, tôi đã đắm chìm trong thế giới thần thoại.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Từ khi đọc cuốn sách này, tôi say mê thế giới thần thoại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 161
   },
   "t868": {
     "ja": "彼女の本を読んで、中世に興味を持つようになった。",
-    "vi": "Đọc sách của cô ấy, tôi trở nên quan tâm đến thời trung thế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sau khi đọc sách của cô ấy, tôi bắt đầu quan tâm đến thời Trung Cổ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 161
   },
   "x868-1": {
@@ -7604,20 +7604,20 @@ window.TANGO_EXAMPLES = {
   },
   "t871": {
     "ja": "このまんがのストーリーは奇妙だ。",
-    "vi": "Nội dung của truyện tranh này that lạ lùng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cốt truyện của bộ truyện tranh này thật kỳ lạ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 162
   },
   "t872": {
     "ja": "この記事から事件の背景がわかる。",
-    "vi": "Có thé hiểu được bối cảnh vụ án từ bai phóng sự nay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Có thể hiểu được bối cảnh vụ việc từ bài báo này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 162
   },
   "t873": {
     "ja": "この小説の話は実際に起こったことだ。",
-    "vi": "Câu chuyện của tiểu thuyết này là chuyện đã xảy ra trong thực tế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Câu chuyện trong cuốn tiểu thuyết này là chuyện đã thực sự xảy ra.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 162
   },
   "t874": {
@@ -7646,8 +7646,8 @@ window.TANGO_EXAMPLES = {
   },
   "t878": {
     "ja": "これは空想の世界の物語だ。",
-    "vi": "Đây là câu chuyện của thé giới không tưởng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đây là câu chuyện về một thế giới tưởng tượng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 163
   },
   "t879": {
@@ -7657,8 +7657,8 @@ window.TANGO_EXAMPLES = {
   },
   "t880": {
     "ja": "本の解釈は一つではない。",
-    "vi": "Diễn giải về sách không chỉ có một.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cách lý giải một cuốn sách không chỉ có một.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 163
   },
   "t881": {
@@ -7667,9 +7667,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t882": {
-    "ja": "彼はアビュー以来、多くの名作を生み出している。",
-    "vi": "Ke từ khi ra mắt, anh ay đã tạo ra nhiều tác phẩm nổi tiếng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼はデビュー以来、多くの名作を生み出している。",
+    "vi": "Từ khi ra mắt đến nay, anh ấy đã tạo ra nhiều kiệt tác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 163
   },
   "t883": {
@@ -7695,8 +7695,8 @@ window.TANGO_EXAMPLES = {
   },
   "t884": {
     "ja": "子どもの頃、ピアノなどの習い事をしていた。",
-    "vi": "Thuở nhỏ, tôi đã học ngoại khóa piano v.v.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thuở nhỏ, tôi từng học thêm piano và các bộ môn khác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 165
   },
   "x884-1": {
@@ -7715,8 +7715,8 @@ window.TANGO_EXAMPLES = {
   },
   "t886": {
     "ja": "彼はコーヒーの入れ方にこだわりがある。",
-    "vi": "Anh ấy có phong cách riêng trong việc pha cà phê.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy rất cầu kỳ về cách pha cà phê.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 165
   },
   "t887": {
@@ -7732,9 +7732,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t888": {
-    "ja": "北はオンラインゲームに熱中している。",
-    "vi": "Em trai tôi say mê game online.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "弟はオンラインゲームに熱中している。",
+    "vi": "Em trai tôi đang say mê trò chơi trực tuyến.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 165
   },
   "t889": {
@@ -7751,8 +7751,8 @@ window.TANGO_EXAMPLES = {
   },
   "t890": {
     "ja": "先生は多彩な趣味を持っている。",
-    "vi": "cô có nhiều sở thích đa dạng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thầy/cô có nhiều sở thích đa dạng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 166
   },
   "t891": {
@@ -7771,8 +7771,8 @@ window.TANGO_EXAMPLES = {
   },
   "t892": {
     "ja": "この教室は茶道の初心者でも、ていねいに教える。",
-    "vi": "Lớp học này day ky cho cả những người mới bắt đầu học trà đạo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Lớp học này hướng dẫn tận tình ngay cả cho người mới bắt đầu học trà đạo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 166
   },
   "x892-1": {
@@ -7782,14 +7782,14 @@ window.TANGO_EXAMPLES = {
   },
   "t893": {
     "ja": "本格的に絵を習うことにした。",
-    "vi": "Tôi quyết định học vẽ một cách thực thụ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi quyết định học vẽ một cách nghiêm túc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 166
   },
   "t894": {
     "ja": "父は自分のことを「釣りの名人」と呼んでいる。",
-    "vi": "Bồ tôi tự gọi mình là “chuyên gia câu cá”.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bố tôi tự gọi mình là bậc thầy câu cá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 166
   },
   "x894-1": {
@@ -7800,9 +7800,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy là chuyên gia đánh máy."
   },
   "t895": {
-    "ja": "彼との共通の趣味はラシック音楽だ。",
-    "vi": "Sở thích chung (của tôi) với anh ấy là nhạc cô dién.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼との共通の趣味はクラシック音楽だ。",
+    "vi": "Sở thích chung của tôi với anh ấy là nhạc cổ điển.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 166
   },
   "t896": {
@@ -7838,8 +7838,8 @@ window.TANGO_EXAMPLES = {
   },
   "t898": {
     "ja": "母から編み物を教わっている。",
-    "vi": "Tôi được mẹ dạy đan móc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đang được mẹ dạy đan len.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 167
   },
   "x898-1": {
@@ -7896,21 +7896,21 @@ window.TANGO_EXAMPLES = {
   },
   "t901": {
     "ja": "先月から手話の教室に通い始めた。",
-    "vi": "Từ tháng trước tôi bắt dau đi học lớp ngôn ngữ ký hiệu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Từ tháng trước tôi bắt đầu theo học lớp ngôn ngữ ký hiệu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 167
   },
   "t902": {
-    "ja": "販学をきっかけに、日本の伝統に興味を持った。",
-    "vi": "Nhờ du học là động cơ mà tôi quan tâm dến truyền thong Nhật Ban.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "留学をきっかけに、日本の伝統に興味を持った。",
+    "vi": "Nhân dịp đi du học, tôi bắt đầu quan tâm đến truyền thống Nhật Bản.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 167
   },
   "t903": {
     "ja": "日本で生け花や茶道の作法を学びたい。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 167,
-    "vi": "Tôi muốn học \"kebana\" và \"lễ trà\" ở Nhật."
+    "vi": "Tôi muốn học nghệ thuật cắm hoa và nghi thức trà đạo ở Nhật."
   },
   "t904": {
     "ja": "私は写真撮影に興味を持っている。",
@@ -7926,14 +7926,14 @@ window.TANGO_EXAMPLES = {
   },
   "t905": {
     "ja": "このレンズはカメラより高かった。",
-    "vi": "Ong kính này đắt tiền hơn máy chụp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ống kính này đắt hơn máy ảnh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 168
   },
   "t906": {
     "ja": "毎週月曜日に宝くじを買う。",
-    "vi": "Th hai hang tuần tôi mua vé số.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Mỗi thứ Hai hằng tuần, tôi mua vé số.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 168
   },
   "t907": {
@@ -7966,8 +7966,8 @@ window.TANGO_EXAMPLES = {
   },
   "t908": {
     "ja": "ギターがうまくなるコツを知りたい。",
-    "vi": "Tôi muốn biết bí quyết dé trở nên giỏi guitar.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn biết bí quyết chơi guitar giỏi hơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 168
   },
   "t909": {
@@ -7978,9 +7978,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi đến gặp cô ấy ngay khi gặp cô ấy."
   },
   "t910": {
-    "ja": "四角い箱を組み合わせて杉を作る。",
-    "vi": "Tôi lắp ghép các hộp vuông đê đóng kệ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "四角い箱を組み合わせて棚を作る。",
+    "vi": "Ghép các hộp vuông lại để làm kệ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 168
   },
   "x910-1": {
@@ -8010,9 +8010,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Thời tiết lạnh làm chậm sự phát triển của cây gạo."
   },
   "t913": {
-    "ja": "ご番いいシーズンを選んで、旅行に行く。",
-    "vi": "Tôi chon mùa tot nhat đê đi du lịch.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "一番いいシーズンを選んで、旅行に行く。",
+    "vi": "Chọn mùa thích hợp nhất rồi đi du lịch.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 170
   },
   "x913-1": {
@@ -8073,9 +8073,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ngày mai mưa mùa sẽ đến."
   },
   "t917": {
-    "ja": "真自ではなく、初夏が好きだ。",
-    "vi": "Tôi thích đầu hè, không phải giữa hè.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "真夏ではなく、初夏が好きだ。",
+    "vi": "Tôi thích đầu hè hơn giữa hè.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 171
   },
   "t918": {
@@ -8096,9 +8096,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Loại cây này chỉ mọc ở vùng nhiệt đới."
   },
   "t919": {
-    "ja": "日本は温帯に属するが、加熱帯化してきた。",
-    "vi": "Nhật Ban thuộc vùng ôn đới nhưng đã bị cận nhiệt đới hóa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "日本は温帯に属するが、亜熱帯化してきた。",
+    "vi": "Nhật Bản thuộc vùng ôn đới nhưng đang dần chuyển sang khí hậu cận nhiệt đới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 171
   },
   "t920": {
@@ -8116,9 +8116,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Chúng tôi đã đi bộ năm phút khi bị bắt gặp trong phòng tắm."
   },
   "t922": {
-    "ja": "空がにわかに賠くなってきた。",
-    "vi": "Bau trời đột ngột trở tdi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "空がにわかに暗くなってきた。",
+    "vi": "Bầu trời đột nhiên tối sầm lại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 171
   },
   "x922-1": {
@@ -8136,9 +8136,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Núi Phú Sĩ phủ đầy tuyết vào mùa đông."
   },
   "t924": {
-    "ja": "人状両に降られて、びしょびしょになった。",
-    "vi": "Con mưa thình lình ào xuống, tôi bị ướt sing.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "突然雨に降られて、びしょびしょになった。",
+    "vi": "Tôi bất ngờ gặp mưa và bị ướt sũng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 171
   },
   "x924-1": {
@@ -8170,9 +8170,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ngón chân tôi lạnh cóng rồi."
   },
   "t928": {
-    "ja": "信間は、とでも冷え込んでいた。",
-    "vi": "Sáng nay trời lanh cong.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今朝は、とても冷え込んでいた。",
+    "vi": "Sáng nay trời rất lạnh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 172
   },
   "x928-1": {
@@ -8808,14 +8808,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1000": {
     "ja": "湖で彼女とボートに乗る。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 183,
-    "vi": "Tôi đã đi thuyền với cô ấy trên hồ."
+    "vi": "Tôi đi thuyền cùng cô ấy trên hồ."
   },
   "t1001": {
     "ja": "私はボートをこぐのが得意だ。",
     "vi": "Tôi giỏi chèo thuyền.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 183
   },
   "t1002": {
@@ -8871,9 +8871,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Đừng tò mò vào chuyện của người khác."
   },
   "t1007": {
-    "ja": "山伏って、看くを見渡す。",
-    "vi": "Tôi leo lên núi và nhìn bao quát ra xa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "山に登って、遠くを見渡す。",
+    "vi": "Leo núi và nhìn bao quát phía xa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 184
   },
   "t1008": {
@@ -8885,14 +8885,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1009": {
     "ja": "ここからの眺めは最高だ。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 184,
-    "vi": "Quan điểm từ đây thật tuyệt vời."
+    "vi": "Cảnh nhìn từ đây thật tuyệt vời."
   },
   "t1010": {
-    "ja": "天気は貴いが、かすかに富士山が見える。",
-    "vi": "Thời tiết xấu nhưng vẫn có thé thay núi Phú Sỹ thấp thoáng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "天気は悪いが、かすかに富士山が見える。",
+    "vi": "Thời tiết xấu nhưng vẫn có thể nhìn thấy núi Phú Sĩ lờ mờ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 184
   },
   "t1011": {
@@ -8914,8 +8914,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1012": {
     "ja": "日曜日は外出に最適な天気だった。",
-    "vi": "Ngày chủ nhật thời tiết thích hợp nhất dé di ra ngoài.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chủ nhật có thời tiết lý tưởng để ra ngoài.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 185
   },
   "t1013": {
@@ -8940,9 +8940,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Mẹ tôi phản đối việc tôi đi một mình."
   },
   "t1015": {
-    "ja": "今年は自のレジャーを楽しむ予定だ。",
-    "vi": "Năm nay tôi dự định vui thú thu giãn mùa hè.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今年は夏のレジャーを楽しむ予定だ。",
+    "vi": "Năm nay tôi dự định tận hưởng các hoạt động giải trí mùa hè.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 186
   },
   "x1015-1": {
@@ -8961,14 +8961,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1017": {
     "ja": "異文化に接する体験は、きっと将来の役に立つ。",
-    "vi": "Trải nghiệm tiếp xúc với văn hóa khác biệt chắc chắn có ích cho tương lai.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trải nghiệm tiếp xúc với nền văn hóa khác chắc chắn có ích cho tương lai.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 186
   },
   "t1018": {
     "ja": "たまには少し冒険してみたい。",
-    "vi": "Thỉnh thoảng tôi muốn phiêu lưu một chút.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thỉnh thoảng tôi muốn thử phiêu lưu một chút.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 186
   },
   "t1019": {
@@ -8995,8 +8995,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1021": {
     "ja": "夏休みのプランを立てる。",
-    "vi": "Tôi lên kế hoạch cho kỳ nghỉ hè.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Lập kế hoạch cho kỳ nghỉ hè.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 187
   },
   "x1021-1": {
@@ -9059,9 +9059,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Họ sắp xếp chỗ trống theo lịch hẹn."
   },
   "t1028": {
-    "ja": "共物が多すぎて、空港で超過料金を払った。",
-    "vi": "Hành lý qua nhiều nên tôi đã trả tiền quá ký ở sân bay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "荷物が多すぎて、空港で超過料金を払った。",
+    "vi": "Vì hành lý quá nhiều, tôi đã phải trả phí vượt mức tại sân bay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 188
   },
   "x1028-1": {
@@ -9111,8 +9111,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1032": {
     "ja": "バスは間もなく目的地に着く。",
-    "vi": "Xe buýt sắp đến nơi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Xe buýt sắp đến đích.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 188
   },
   "t1033": {
@@ -9136,21 +9136,21 @@ window.TANGO_EXAMPLES = {
   },
   "t1035": {
     "ja": "旅先から友達に、はがきを送った。",
-    "vi": "Tirnoi di du lịch, tôi đã gửi bưu thiếp cho bạn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đã gửi bưu thiếp cho bạn từ nơi đi du lịch.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 189
   },
   "t1036": {
     "ja": "連休に友達と日本の各地を回るつもりだ。",
-    "vi": "Tôi định đi vòng quanh các nơi ở Nhật với bạn trong kỳ nghỉ dài ngày.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi dự định cùng bạn đi khắp các vùng của Nhật trong kỳ nghỉ dài ngày.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 189
   },
   "t1037": {
     "ja": "観光の名所をガイドブックで調べる。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 189,
-    "vi": "Tôi đã nghiên cứu những điểm du lịch nổi tiếng sử dụng sách hướng dẫn."
+    "vi": "Tra cứu các danh lam thắng cảnh trong sách hướng dẫn du lịch."
   },
   "x1037-1": {
     "ja": "この辺りの観光名所はどこですか？",
@@ -9161,15 +9161,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1038": {
     "ja": "外国の市場には見たこともない野菜がある。",
-    "vi": "Ở chợ nước ngoài, có loại rau tôi chưa từng thấy bao giờ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ở chợ nước ngoài có những loại rau chưa từng thấy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 189
   },
   "t1039": {
     "ja": "空港の免税店で化粧品を買った。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 189,
-    "vi": "Tôi mua mỹ phẩm ở cửa hàng miễn phí ở sân bay."
+    "vi": "Tôi mua mỹ phẩm ở cửa hàng miễn thuế tại sân bay."
   },
   "x1039-1": {
     "ja": "この店では免税品を扱っていますか。",
@@ -9201,8 +9201,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1042": {
     "ja": "こんな美しい海にもぐれるなんて、感動する。",
-    "vi": "Có thé lặn dưới biển dep thé này thật là cảm động.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Được lặn trong vùng biển đẹp như thế này thật cảm động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 190
   },
   "x1042-1": {
@@ -9233,20 +9233,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1044": {
     "ja": "スマホで現在の位置を調べる。",
-    "vi": "Tìm hiéu vi tri hiện tai bằng điện thoại thông minh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tra cứu vị trí hiện tại bằng điện thoại thông minh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 190
   },
   "t1045": {
-    "ja": "はめいめい好きなものを中にとって食べる。",
-    "vi": "Budi sáng từng người lay món ưa thích vào dia và ăn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "朝はめいめい好きなものを皿にとって食べる。",
+    "vi": "Buổi sáng, mỗi người lấy món mình thích vào đĩa rồi ăn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 190
   },
   "t1046": {
     "ja": "ハワイの観光地で、しばしば日本人を見かけた。",
-    "vi": "Tôi nhiều lần nhìn thấy người Nhật ở các thang cảnh ở Hawaii.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi thường thấy người Nhật ở các điểm tham quan tại Hawaii.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 190
   },
   "t1047": {
@@ -9267,15 +9267,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1049": {
-    "ja": "ーーコかっ\r\n定期的に健康診断を受けている。",
-    "vi": "Khám sức khỏe theo định ky.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "定期的に健康診断を受けている。",
+    "vi": "Tôi khám sức khỏe định kỳ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 193
   },
   "t1050": {
-    "ja": "最和血圧が高い。",
-    "vi": "Gin đây, huyết áp cao.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "最近、血圧が高い。",
+    "vi": "Gần đây huyết áp của tôi cao.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 193
   },
   "t1051": {
@@ -9294,14 +9294,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1052": {
     "ja": "健康のためには心身のバランスが大切だ。",
-    "vi": "Để có sức khỏe tốt, sự cân bằng tỉnh thần và thể chất là quan trọng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Để khỏe mạnh, sự cân bằng giữa thể chất và tinh thần rất quan trọng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 193
   },
   "t1053": {
     "ja": "子ども達はみんな、健やかに成長した。",
-    "vi": "Con cái tat ca deu trưởng thành mạnh khỏe.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Các con đều lớn lên khỏe mạnh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 193
   },
   "t1054": {
@@ -9325,8 +9325,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1056": {
     "ja": "日本人女性は世界一寿命が長い。",
-    "vi": "Phụ nữ Nhat có tuôi thọ cao nhất thế giới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Phụ nữ Nhật Bản có tuổi thọ cao nhất thế giới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 195
   },
   "x1056-1": {
@@ -9343,14 +9343,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1057": {
     "ja": "一般に、男性より女性の方が寿命が長い。",
-    "vi": "Thong thường nữ giới có tuôi thọ cao hơn nam giới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nói chung, phụ nữ có tuổi thọ cao hơn nam giới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 195
   },
   "t1058": {
-    "ja": "毎は手首で血圧を測っている。",
-    "vi": "Hàng ngày tôi do huyết áp ở cô tay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "毎日、手首で血圧を測っている。",
+    "vi": "Mỗi ngày tôi đo huyết áp ở cổ tay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 195
   },
   "x1058-1": {
@@ -9361,21 +9361,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy tắm mắt cá chân bằng nước nóng."
   },
   "t1059": {
-    "ja": "歩きますぎて、かかとが痛む。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "歩きすぎて、かかとが痛む。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 195,
-    "vi": "Mắt cá chân tôi đau vì đi bộ nhiều quá."
+    "vi": "Tôi đi bộ quá nhiều nên đau gót chân."
   },
   "t1060": {
     "ja": "靴を脱いで、つま先を伸ばす。",
-    "vi": "Thio giày va duỗi đầu ngón chân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cởi giày rồi duỗi các ngón chân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 195
   },
   "t1061": {
-    "ja": "年とともに血管がくなる。",
-    "vi": "Cùng với thời gian (tuôi tác), huyết quản trở nên yếu di.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "年とともに血管が弱くなる。",
+    "vi": "Mạch máu yếu dần theo tuổi tác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 195
   },
   "t1062": {
@@ -9385,8 +9385,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1063": {
     "ja": "毎日、筋肉をトレーニングしている。",
-    "vi": "Hàng ngày, tôi rèn luyện cơ bắp.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi rèn luyện cơ bắp mỗi ngày.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 196
   },
   "x1063-1": {
@@ -9398,8 +9398,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1064": {
     "ja": "耳に軽い障がいを持っている。",
-    "vi": "Tôi có khuyết tật nhẹ ở tai.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi có khiếm khuyết nhẹ về thính giác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 196
   },
   "x1064-1": {
@@ -9408,15 +9408,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1065": {
-    "ja": "人より却力して、障がいを乗り越えた。",
-    "vi": "Tôi đã nỗ lực hơn người để vượt qua khuyết tật.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "人より努力して、障がいを乗り越えた。",
+    "vi": "Tôi nỗ lực hơn người khác và vượt qua trở ngại do khuyết tật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 196
   },
   "t1066": {
     "ja": "かいたところに傷跡が残った。",
-    "vi": "Ở chỗ gãi còn lại vết thẹo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chỗ đã gãi để lại vết sẹo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 196
   },
   "x1066-1": {
@@ -9428,8 +9428,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1067": {
     "ja": "自分のいびきの音で目が覚めた。",
-    "vi": "Tôi choàng tinh vì tiếng ngáy của mình.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi tỉnh giấc vì tiếng ngáy của chính mình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 196
   },
   "x1067-1": {
@@ -9460,8 +9460,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1071": {
     "ja": "体の不調を感じたら、すぐに病院に行く。",
-    "vi": "Nếu cảm thấy cơ thê không khỏe thì đi bệnh viện ngay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nếu cảm thấy cơ thể không khỏe, hãy đi bệnh viện ngay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 197
   },
   "x1071-1": {
@@ -9470,9 +9470,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1072": {
-    "ja": "体調を購したので、会社を休んだ。",
-    "vi": "Vì cơ thê không khỏe nên tôi đã nghỉ làm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "体調を崩したので、会社を休んだ。",
+    "vi": "Vì sức khỏe không tốt nên tôi nghỉ làm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 197
   },
   "x1072-1": {
@@ -9483,9 +9483,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Làm việc chăm chỉ làm sức khỏe anh bị thương."
   },
   "t1073": {
-    "ja": "多し息たら、体がやや楽になった。",
-    "vi": "Ngủ một chút thi tôi thay cơ thê hơi khỏe hơn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "少し寝たら、体がやや楽になった。",
+    "vi": "Ngủ một chút xong, cơ thể tôi cảm thấy dễ chịu hơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 197
   },
   "t1074": {
@@ -9504,8 +9504,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1076": {
     "ja": "症状は軽いが、念のため病院で診てもらう。",
-    "vi": "Triệu chứng bệnh tuy nhẹ nhưng de chắc chăn tôi khám ở bệnh viện.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Triệu chứng nhẹ nhưng tôi đến bệnh viện khám cho chắc chắn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 198
   },
   "t1077": {
@@ -9514,9 +9514,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1078": {
-    "ja": "命のため、レントゲンを撮ってもらった。",
-    "vi": "Để cho chắc, tôi đã chụp X-quang.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "念のため、レントゲンを撮ってもらった。",
+    "vi": "Để chắc chắn, tôi đã nhờ bác sĩ chụp X-quang.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 198
   },
   "t1079": {
@@ -9528,20 +9528,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1080": {
     "ja": "筋肉がおとろえないように運動している。",
-    "vi": "Tôi vận động dé cơ bắp không bị yếu di.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi tập thể dục để cơ bắp không suy yếu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 198
   },
   "t1081": {
     "ja": "かぜをひかないように体をきたえる。",
-    "vi": "Tôi rèn luyện cơ thé dé không bị cảm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi rèn luyện cơ thể để tránh bị cảm lạnh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 198
   },
   "t1082": {
-    "ja": "伸康のために適度な運動が必要だ。",
-    "vi": "Vì sức khỏe, cần vận động vừa phải.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "健康のために適度な運動が必要だ。",
+    "vi": "Cần vận động vừa phải để giữ gìn sức khỏe.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 198
   },
   "t1083": {
@@ -9555,16 +9555,16 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1084": {
-    "ja": "欠中着を防ぐために水分を補給した。",
-    "vi": "Để phòng chứng sốc nhiệt, tôi đã bổ Sung nước.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "熱中症を防ぐために水分を補給した。",
+    "vi": "Tôi bổ sung nước để phòng ngừa sốc nhiệt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 199
   },
   "t1085": {
     "ja": "ビタミンが不足しているようだ。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 199,
-    "vi": "Hình như tôi thiếu vitamin."
+    "vi": "Có vẻ tôi đang thiếu vitamin."
   },
   "x1085-1": {
     "ja": "彼は運動不足であまり食欲がない。",
@@ -9588,15 +9588,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh ta thi rớt vì chưa học đủ."
   },
   "t1086": {
-    "ja": "毎サプリメントをとっている。",
-    "vi": "Hàng ngày tôi uống thuốc bô.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "毎日、サプリメントをとっている。",
+    "vi": "Mỗi ngày tôi đều dùng thực phẩm bổ sung.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 199
   },
   "t1087": {
-    "ja": "規則正しい生活をして、修康を取り戻した。",
-    "vi": "Nhờ sinh hoạt đúng giờ giấc mà tôi đã lấy lại sức khỏe.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "規則正しい生活をして、健康を取り戻した。",
+    "vi": "Tôi sinh hoạt điều độ và đã lấy lại sức khỏe.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 199
   },
   "t1088": {
@@ -9613,8 +9613,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1090": {
     "ja": "よい医師がいる病院を探している。",
-    "vi": "Toi dang tìm bệnh viện có bác sỹ giỏi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đang tìm bệnh viện có bác sĩ giỏi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 199
   },
   "t1091": {
@@ -9640,8 +9640,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1093": {
     "ja": "痛みの程度を人に説明するのは難しい。",
-    "vi": "Kho mà giải thích cho người khác biết mức độ cơn đau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thật khó giải thích mức độ đau cho người khác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 201
   },
   "t1094": {
@@ -9666,15 +9666,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi không thể làm gì ngoài việc nhìn chằm chằm vào tờ giấy."
   },
   "t1095": {
-    "ja": "今彰から頭がふらふらしている。",
-    "vi": "Từ sáng, đầu óc tôi choáng váng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今朝から頭がふらふらしている。",
+    "vi": "Từ sáng nay tôi cảm thấy chóng mặt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 201
   },
   "t1096": {
     "ja": "頭を打って、意識を失った。",
-    "vi": "Bị té giập dau, bat tinh (mat ý thức).",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi bị va đập đầu và mất ý thức.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 201
   },
   "t1097": {
@@ -9777,8 +9777,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1105": {
     "ja": "転んで、足をねじった。",
-    "vi": "Tôi bị té trac chân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi bị ngã và trẹo chân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 203
   },
   "x1105-1": {
@@ -9788,26 +9788,26 @@ window.TANGO_EXAMPLES = {
   },
   "t1106": {
     "ja": "腕のしっしんが、かゆくて寝られない。",
-    "vi": "Cánh tay noi man ngứa không thê nào ngủ được.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vết chàm trên tay ngứa đến mức không ngủ được.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 203
   },
   "t1107": {
     "ja": "ねじったところが赤くはれてきた。",
-    "vi": "Chỗ bị trac sưng đỏ lên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chỗ bị trẹo đã bắt đầu sưng đỏ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 203
   },
   "t1108": {
     "ja": "彼は腕のしっしんをしきりにかいている。",
-    "vi": "Anh ấy không ngừng gai chỗ noi man ở cánh tay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy liên tục gãi vết chàm ở tay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 203
   },
   "t1109": {
-    "ja": "検相で心臓異常が見つかった。",
-    "vi": "Phát hiện bất thường ở tim nhờ xét nghiệm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "検査で心臓に異常が見つかった。",
+    "vi": "Qua kiểm tra đã phát hiện bất thường ở tim.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 203
   },
   "x1109-1": {
@@ -9826,8 +9826,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1111": {
     "ja": "彼の症状は単なるかぜではないようだ。",
-    "vi": "Triệu chứng bệnh của anh ấy xem ra không đơn thuần là bị cảm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Có vẻ triệu chứng của anh ấy không chỉ là cảm lạnh thông thường.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 204
   },
   "x1111-1": {
@@ -9844,8 +9844,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1112": {
     "ja": "この病気は伝染する可能性はないそうだ。",
-    "vi": "Nghe nói bệnh này không có khả năng truyền nhiễm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nghe nói căn bệnh này không có khả năng lây nhiễm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 204
   },
   "x1112-1": {
@@ -9875,9 +9875,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô ấy bị ảnh hưởng bởi bệnh gout."
   },
   "t1115": {
-    "ja": "穫で負傷い救急車で運ばれた。",
-    "vi": "Bị thương do tai nạn va được chuyên di bang xe cap cứu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "事故で負傷し、救急車で運ばれた。",
+    "vi": "Tôi bị thương do tai nạn và được đưa đi bằng xe cấp cứu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 205
   },
   "x1115-1": {
@@ -9889,8 +9889,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1116": {
     "ja": "車にひかれた人が重体になっている。",
-    "vi": "Người bị xe hơi tông đang trong tinh trạng nguy kịch.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người bị ô tô tông đang trong tình trạng nguy kịch.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 205
   },
   "x1116-1": {
@@ -9935,8 +9935,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1120": {
     "ja": "日本の医療は、かなり進んでいる。",
-    "vi": "YtE Nhật Bản khá phát triển.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Y tế Nhật Bản khá phát triển.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 206
   },
   "x1120-1": {
@@ -9959,33 +9959,33 @@ window.TANGO_EXAMPLES = {
     "vi": "Chiếc máy bay bay ở độ cao 3000 mét."
   },
   "t1122": {
-    "ja": "ヨトイコふきーでコ\r\n手術の実績で病院を選ぶ。",
-    "vi": "Chọn bệnh viện bằng thành tích thực tế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "手術の実績で病院を選ぶ。",
+    "vi": "Chọn bệnh viện dựa trên thành tích phẫu thuật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 206
   },
   "t1123": {
-    "ja": "この靖気は治療綿の負担が大きい。",
-    "vi": "Bệnh viện này phí ton điều trị lớn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この病気は治療費の負担が大きい。",
+    "vi": "Chi phí điều trị căn bệnh này là một gánh nặng lớn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 206
   },
   "t1124": {
-    "ja": "この病気の治療には保誰が適用される。",
-    "vi": "Việc điều trị bệnh này được áp dung bảo hiém.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この病気の治療には保険が適用される。",
+    "vi": "Bảo hiểm được áp dụng khi điều trị căn bệnh này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 206
   },
   "t1125": {
     "ja": "けがをしたので、すぐに手当てをした。",
-    "vi": "Vi bị thương nên tôi da chăm sóc ngay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì bị thương nên tôi đã sơ cứu ngay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 206
   },
   "t1126": {
     "ja": "医者は母の治療に全力を尽くしてくれた。",
-    "vi": "Bác sỹ đã doc toàn lực chữa trị cho mẹ tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bác sĩ đã dốc toàn lực điều trị cho mẹ tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 206
   },
   "t1127": {
@@ -9999,9 +9999,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1128": {
-    "ja": "説明革を読んで、楽の作用を知る。",
-    "vi": "Đọc giấy hướng dẫn, tôi biết được tác dụng của thuốc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "説明書を読んで、薬の作用を知る。",
+    "vi": "Đọc hướng dẫn sử dụng để biết tác dụng của thuốc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 207
   },
   "t1129": {
@@ -10010,9 +10010,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1130": {
-    "ja": "柴の副作用で気分が硬くなることがある。",
-    "vi": "Do tác dụng phụ của thuốc, có khi cảm thấy khó chịu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "薬の副作用で気分が悪くなることがある。",
+    "vi": "Đôi khi tác dụng phụ của thuốc khiến người dùng cảm thấy khó chịu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 207
   },
   "t1131": {
@@ -10024,8 +10024,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1132": {
     "ja": "家族に余計な心配をかけたくない。",
-    "vi": "Tôi không muốn gia đình lo lắng không can thiết.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi không muốn làm gia đình lo lắng thêm một cách không cần thiết.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 207
   },
   "t1133": {
@@ -10064,14 +10064,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1137": {
     "ja": "あの医師は患者への配慮が不足している。",
-    "vi": "Bác sỹ đó thiếu lưu tâm đến bệnh nhân",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bác sĩ đó chưa đủ quan tâm đến bệnh nhân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 208
   },
   "t1138": {
     "ja": "この病気は遺伝するらしい。",
-    "vi": "Nghe nói bệnh nay di truyền.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Có vẻ căn bệnh này có tính di truyền.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 208
   },
   "x1138-1": {
@@ -10113,15 +10113,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1142": {
-    "ja": "毎は素肌の手入れに時間をかける。",
-    "vi": "Hàng ngày tôi bỏ thời gian dé chăm sóc làn da tự nhiên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "毎日、素肌の手入れに時間をかける。",
+    "vi": "Mỗi ngày tôi dành thời gian chăm sóc làn da tự nhiên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 209
   },
   "t1143": {
     "ja": "お風呂の後の素肌のケアは欠かせない。",
-    "vi": "Sau khi tắm, không thé thiếu việc chăm sóc làn da tự nhiên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Việc chăm sóc da sau khi tắm là không thể thiếu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 209
   },
   "x1143-1": {
@@ -10138,9 +10138,9 @@ window.TANGO_EXAMPLES = {
   },
   "t1144": {
     "ja": "きれいな肌を維持したい。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 209,
-    "vi": "Tôi muốn giữ làn da trong sáng."
+    "vi": "Tôi muốn duy trì làn da đẹp."
   },
   "x1144-1": {
     "ja": "体調を保つために何をしていますか。",
@@ -10156,8 +10156,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1145": {
     "ja": "ようやく肌の機能が回復した。",
-    "vi": "Cuối cùng chức năng của làn da đã hồi phục.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cuối cùng chức năng của da đã hồi phục.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 209
   },
   "t1146": {
@@ -10175,9 +10175,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Sự thăng tiến là động lực thúc đẩy chúng ta làm việc chăm chỉ hơn."
   },
   "t1148": {
-    "ja": ")かかとが乾燥して、かさかさだ。",
-    "vi": "Got chân bị khô nén nham.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "かかとが乾燥して、かさかさだ。",
+    "vi": "Gót chân khô và thô ráp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 210
   },
   "t1149": {
@@ -10189,20 +10189,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1150": {
     "ja": "日焼けの跡がくっきりついてしまった。",
-    "vi": "Vét ram nắng bị thay rõ ràng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vết rám nắng để lại rất rõ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 210
   },
   "t1151": {
-    "ja": "度膚のつやが、だんだんなくなってきた。",
-    "vi": "Độ bóng của da dan dần mắt di.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "皮膚のつやが、だんだんなくなってきた。",
+    "vi": "Độ bóng, mịn của làn da đang dần mất đi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 210
   },
   "t1152": {
-    "ja": "進動を止めたら、脂肪がついてしまった。",
-    "vi": "Nếu ngưng vận động là mỡ xuất hiện.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "運動を止めたら、脂肪がついてしまった。",
+    "vi": "Sau khi ngừng tập thể dục, tôi bị tích mỡ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 210
   },
   "x1152-1": {
@@ -10230,15 +10230,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Sự gia tăng nhanh chóng của hàng nhập khẩu làm chúng tôi ngạc nhiên."
   },
   "t1156": {
-    "ja": "ま年もダイエットしているのに、一向にやせない。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "半年もダイエットしているのに、一向にやせない。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 211,
-    "vi": "Tôi đã ăn kiêng sáu tháng rồi, nhưng vẫn không thể giảm cân được."
+    "vi": "Dù đã ăn kiêng nửa năm, tôi vẫn chẳng giảm cân chút nào."
   },
   "t1157": {
     "ja": "このダイエット食品の効果は疑わしい。",
-    "vi": "Hiệu quả của thực pham ăn kiêng này thật đáng nghỉ ngờ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hiệu quả của thực phẩm giảm cân này thật đáng nghi ngờ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 211
   },
   "t1158": {
@@ -10255,8 +10255,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1160": {
     "ja": "きれいになるために手術に依存する女性が多い。",
-    "vi": "Nhiều phụ nữ nghiện phâu thuật đề trở nên đẹp hơn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nhiều phụ nữ phụ thuộc vào phẫu thuật để trở nên xinh đẹp.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 211
   },
   "x1160-1": {
@@ -10294,8 +10294,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1163": {
     "ja": "最近、近所でのトラブルが続出している。",
-    "vi": "Gan đây, xích mich láng giéng liên tục xảy ra.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Gần đây, các rắc rối trong khu phố liên tiếp xảy ra.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 214
   },
   "t1164": {
@@ -10314,8 +10314,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1166": {
     "ja": "ごみ捨てが原因で近所同士が対立している。",
-    "vi": "Vì ly do vứt rác mà cùng là hàng xóm với nhau trở nên đối lập.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Hàng xóm xung đột với nhau do việc vứt rác.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 214
   },
   "t1167": {
@@ -10355,14 +10355,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1170": {
     "ja": "あの人には関わらない方がいい。",
-    "vi": "Với người đó thì không nên liên quan.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tốt nhất nên tránh dính líu đến người đó.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 215
   },
   "t1171": {
-    "ja": "車が通ったとき、況がはねてスカートが汚れた。",
-    "vi": "Khi xe chạy ngang qua, bùn băn lên làm cái váy bị dơ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "車が通ったとき、泥がはねてスカートが汚れた。",
+    "vi": "Khi ô tô đi qua, bùn bắn lên làm bẩn váy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 215
   },
   "x1171-1": {
@@ -10403,8 +10403,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1175": {
     "ja": "どんな理由があっても、暴力はいけない。",
-    "vi": "Dù có lý do gì đi nữa, bao lực là không được.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Dù vì lý do gì, cũng không được dùng bạo lực.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 216
   },
   "t1176": {
@@ -10414,14 +10414,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1177": {
     "ja": "犯人は、この窓から侵入したようだ。",
-    "vi": "Hình như thủ phạm đột nhập từ cửa so.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Có vẻ thủ phạm đã đột nhập qua cửa sổ này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 216
   },
   "t1178": {
-    "ja": "任しい男が家の中をのぞいている。",
-    "vi": "Người đàn ông kha nghỉ nhìn trộm trong nha.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "怪しい男が家の中をのぞいている。",
+    "vi": "Một người đàn ông khả nghi đang nhìn trộm vào trong nhà.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 216
   },
   "t1179": {
@@ -10458,9 +10458,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cuộc sống trong làn đường nhanh giống như đốt nến ở cả hai đầu."
   },
   "t1182": {
-    "ja": "出い道で無理やりパバッグを取られた。",
-    "vi": "Tôi bị ép lay mat cái túi ở con đường tối.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "暗い道で無理やりバッグを取られた。",
+    "vi": "Tôi bị giật túi xách trên con đường tối.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 217
   },
   "t1183": {
@@ -10477,8 +10477,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1185": {
     "ja": "あの男が犯人であることは明らかだ。",
-    "vi": "Việc người dan ông đó là thủ phạm đã ro ràng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Rõ ràng người đàn ông kia là thủ phạm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 217
   },
   "t1186": {
@@ -10489,15 +10489,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Người đàn ông trả lời cho lời miêu tả trên báo."
   },
   "t1187": {
-    "ja": "犯人が自ら称察に現れた。",
-    "vi": "Thủ phạm đã tự mình xuất hiện ở chỗ cảnh sát.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "犯人が自ら警察に現れた。",
+    "vi": "Thủ phạm đã tự mình xuất hiện tại đồn cảnh sát.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 217
   },
   "t1188": {
     "ja": "犯人の居場所が、わかった。",
-    "vi": "Đã biết được nơi ở của thủ phạm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đã xác định được nơi ẩn náu của thủ phạm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 217
   },
   "t1189": {
@@ -10516,20 +10516,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1191": {
     "ja": "これは実に不思議な事件だ。",
-    "vi": "Day quả thực là vụ án bí ân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đây quả thật là một vụ việc bí ẩn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 218
   },
   "t1192": {
-    "ja": "彼は多くの困難を乗り越えて、頑居っている。",
-    "vi": "Anh ấy có gắng vượt qua nhiều khó khăn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼は多くの困難を乗り越えて、頑張っている。",
+    "vi": "Anh ấy vượt qua nhiều khó khăn và đang cố gắng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 218
   },
   "t1193": {
     "ja": "彼は今は生活を改め、まじめに暮らしている。",
-    "vi": "Bây giờ anh ấy thay đôi sinh hoạt, sông nghiêm túc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giờ đây anh ấy đã chấn chỉnh lối sống và sống nghiêm túc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 218
   },
   "t1194": {
@@ -10548,14 +10548,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1196": {
     "ja": "未だに飲酒運転が相次いでいる。",
-    "vi": "Đến nay lái xe trong tinh trạng uống rượu van liên tục diễn ra.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đến nay, các vụ lái xe sau khi uống rượu vẫn liên tiếp xảy ra.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 219
   },
   "t1197": {
-    "ja": "いきなり、自転車が造に飛び出してきた。",
-    "vi": "Thinh linh, chiếc xe dap phóng ra đường.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "いきなり、自転車が道に飛び出してきた。",
+    "vi": "Bất ngờ có chiếc xe đạp lao ra đường.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 219
   },
   "t1198": {
@@ -10615,9 +10615,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Người đàn ông trung niên bị buộc tội hành hung."
   },
   "t1202": {
-    "ja": "この道路は辻欠の取り締まりが厳しくいなっている。",
-    "vi": "Cảnh sát quản chế con đường này nghiêm ngặt hơn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この道路は警察の取り締まりが厳しくなっている。",
+    "vi": "Việc kiểm soát của cảnh sát trên con đường này đang trở nên nghiêm ngặt hơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 220
   },
   "x1202-1": {
@@ -10649,9 +10649,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Chị xem xét mọi hoàn cảnh."
   },
   "t1205": {
-    "ja": "邊察が事故の目撃者の有無を調べている。",
-    "vi": "Cảnh sát dang điều tra xem có người chứng kiến vụ tai nạn hay không.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "警察が事故の目撃者の有無を調べている。",
+    "vi": "Cảnh sát đang điều tra xem vụ tai nạn có người chứng kiến hay không.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 220
   },
   "t1206": {
@@ -10704,9 +10704,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tranh cãi về công nghiệp vẫn là một vấn đề."
   },
   "t1211": {
-    "ja": "各の原因は未だに不明だ。",
-    "vi": "Nguyên nhân của vụ tai nan đến nay vân chưa rõ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "事故の原因は未だに不明だ。",
+    "vi": "Nguyên nhân của vụ tai nạn vẫn chưa rõ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 221
   },
   "x1211-1": {
@@ -10779,8 +10779,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1217": {
     "ja": "大きな化学工場が爆発した。",
-    "vi": "Nhà máy hóa học lớn đã phát nô.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Một nhà máy hóa chất lớn đã phát nổ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 222
   },
   "t1218": {
@@ -10834,14 +10834,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1223": {
     "ja": "選挙の前に、それぞれの政党の政策を調べる。",
-    "vi": "Trước bau cử, tôi tim hiểu chính sách của từng đảng phái chính.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trước bầu cử, tôi tìm hiểu chính sách của từng đảng chính trị.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 224
   },
   "t1224": {
     "ja": "政府は国を正しく治めなければいけない。",
-    "vi": "Chính phủ phải cai trị dat nước đúng dan.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chính phủ phải điều hành đất nước một cách đúng đắn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 224
   },
   "x1224-1": {
@@ -10912,8 +10912,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1230": {
     "ja": "国会の生放送を見る。",
-    "vi": "Xem truyền hình trực tiếp quốc hội.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Xem chương trình phát sóng trực tiếp của quốc hội.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 225
   },
   "t1231": {
@@ -10925,8 +10925,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1232": {
     "ja": "国会の日程が延びた。",
-    "vi": "Lịch làm việc của quốc hội kéo dài thêm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Lịch họp quốc hội được kéo dài.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 225
   },
   "x1232-1": {
@@ -10976,8 +10976,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1235": {
     "ja": "来月全国的な選挙が行われる。",
-    "vi": "Tháng tới, bầu cử toàn quốc sẽ được tiền hành.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tháng tới sẽ tổ chức bầu cử toàn quốc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 226
   },
   "x1235-1": {
@@ -10995,15 +10995,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Nó chưa đủ lớn để bỏ phiếu."
   },
   "t1236": {
-    "ja": "避挙の候補者が駅前で演説する。",
-    "vi": "Unsg viên tuyển cử sẽ diễn thuyết trước nhà ga.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "選挙の候補者が駅前で演説する。",
+    "vi": "Ứng cử viên trong cuộc bầu cử phát biểu trước nhà ga.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 226
   },
   "t1237": {
     "ja": "どの政党を支持するかは国民の自由だ。",
-    "vi": "Ung hộ dang phái nào là tự do của người dân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người dân có quyền tự do lựa chọn đảng chính trị mình ủng hộ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 226
   },
   "x1237-1": {
@@ -11019,15 +11019,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1238": {
-    "ja": "会場で各々、修補填の名前を書いて箱に入れる。",
-    "vi": "Ở hội trường, từng người viết tên ứng viên và bỏ vào thùng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "会場で各々、候補者の名前を書いて箱に入れる。",
+    "vi": "Tại địa điểm bỏ phiếu, mỗi người viết tên ứng cử viên rồi cho vào hòm phiếu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 226
   },
   "t1239": {
     "ja": "選挙にはばく大な費用がかかる。",
-    "vi": "Bau cử tốn chi phí khong lồ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bầu cử tốn chi phí khổng lồ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 226
   },
   "t1240": {
@@ -11039,8 +11039,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1241": {
     "ja": "日本には思想の自由がある。",
-    "vi": "O Nhật có sự tự do tư tưởng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ở Nhật có quyền tự do tư tưởng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 226
   },
   "t1242": {
@@ -11051,21 +11051,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Họ ủng hộ việc cải cách luật thuế."
   },
   "t1243": {
-    "ja": "明日から新しい法律が実施きれる。",
-    "vi": "Từ ngày mai, luật mới được thực thi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "明日から新しい法律が実施される。",
+    "vi": "Luật mới được thực thi từ ngày mai.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 227
   },
   "t1244": {
-    "ja": "正治家にとって、スピーチカも不可欠な要素だ。",
-    "vi": "Với chính trị gia, năng lực hùng biện là yếu tố không thể thiếu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "政治家にとって、スピーチ力も不可欠な要素だ。",
+    "vi": "Với chính trị gia, năng lực diễn thuyết cũng là yếu tố không thể thiếu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 227
   },
   "t1245": {
     "ja": "今年度の予算が成立した。",
-    "vi": "Dự toán ngân sách năm tài khóa lần này đã được thành lập.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Ngân sách của năm tài khóa này đã được thông qua.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 227
   },
   "t1246": {
@@ -11091,8 +11091,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1248": {
     "ja": "この国は大きな問題を抱えている。",
-    "vi": "D Đất nước này đang đối mặt với vấn dé lớn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đất nước này đang phải đối mặt với một vấn đề lớn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 227
   },
   "t1249": {
@@ -11118,8 +11118,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1252": {
     "ja": "先週の日曜日にデモが行われた。",
-    "vi": "Chủ nhật tuần trước, cuộc biểu tình đã được tô chức.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chủ nhật tuần trước đã diễn ra một cuộc biểu tình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 228
   },
   "t1253": {
@@ -11145,8 +11145,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1255": {
     "ja": "国民の意見を反映した社会であってほしい。",
-    "vi": "Tôi mong đây là xã hội phản ánh ý kiến người dân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi mong có một xã hội phản ánh ý nguyện của người dân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 229
   },
   "t1256": {
@@ -11157,9 +11157,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Nỗ lực của ông ấy góp phần vào sự phát triển của công ty tôi."
   },
   "t1257": {
-    "ja": "加まれない子ども達のために、毎年寄付している。",
-    "vi": "Hàng năm tôi quyên góp cho những đứa trẻ không may mắn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "恵まれない子ども達のために、毎年寄付している。",
+    "vi": "Hằng năm tôi quyên góp vì những trẻ em có hoàn cảnh khó khăn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 229
   },
   "x1257-1": {
@@ -11169,8 +11169,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1258": {
     "ja": "世界の人が平等な社会を望んでいる。",
-    "vi": "Con người trên thế giới đều mong muốn xã hội bình đăng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người dân trên thế giới mong muốn một xã hội bình đẳng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 229
   },
   "x1258-1": {
@@ -11184,15 +11184,15 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1259": {
-    "ja": "会がゝイポボー\r\n社会災害からの復興をサポートする。",
-    "vi": "Xã hội ho trợ cho phục hung từ thảm họa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "社会が災害からの復興をサポートする。",
+    "vi": "Xã hội hỗ trợ công cuộc tái thiết sau thiên tai.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 229
   },
   "t1260": {
     "ja": "税金を払うのは国民の義務の一つだ。",
-    "vi": "Đóng thuế là một nghĩa vụ của người dân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đóng thuế là một trong những nghĩa vụ của công dân.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 229
   },
   "t1261": {
@@ -11204,8 +11204,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1262": {
     "ja": "景気が徐々に回復している。",
-    "vi": "Tình hình kinh tế đang dan hồi phục.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Nền kinh tế đang dần hồi phục.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 230
   },
   "x1262-1": {
@@ -11216,9 +11216,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Mấy năm qua thời buổi này thật tồi tệ."
   },
   "t1263": {
-    "ja": "勾の国ではインフレが続いている。",
-    "vi": "Lam phát đang tiếp diễn ở dat nước tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "私の国ではインフレが続いている。",
+    "vi": "Lạm phát vẫn tiếp diễn ở đất nước tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 230
   },
   "x1263-1": {
@@ -11233,14 +11233,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1264": {
     "ja": "新しい政策が景気回復を加速させることを願う。",
-    "vi": "Tôi mong chính sách mới sẽ làm tăng nhanh việc hồi phục kinh tế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi hy vọng chính sách mới sẽ đẩy nhanh quá trình phục hồi kinh tế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 230
   },
   "t1265": {
     "ja": "国民の収入が昨年を上回った。",
-    "vi": "Thu nhập của người dân vượt hon năm ngoái.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thu nhập của người dân đã vượt mức năm ngoái.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 230
   },
   "x1265-1": {
@@ -11252,14 +11252,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1266": {
     "ja": "経済の専門家が将来の日本経済を予測する。",
-    "vi": "Chuyên gia kinh tế dự đoán kinh tế Nhật Bản trong tương lai.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Các chuyên gia kinh tế dự báo nền kinh tế Nhật Bản trong tương lai.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 230
   },
   "t1267": {
     "ja": "首相が日本経済の現状について見解を述べた。",
-    "vi": "Thủ tướng trình bày quan điểm ve hiện trạng kinh tế Nhật Bản.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thủ tướng nêu quan điểm về tình hình kinh tế Nhật hiện nay.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 230
   },
   "t1268": {
@@ -11277,21 +11277,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh ta không đạt tiêu chuẩn."
   },
   "t1270": {
-    "ja": "光子化は深刻な問題だ。",
-    "vi": "Giảm sinh là vấn dé nghiêm trọng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "少子化は深刻な問題だ。",
+    "vi": "Tình trạng tỷ lệ sinh giảm là vấn đề nghiêm trọng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 231
   },
   "t1271": {
-    "ja": "下府は国民に節電を呼びかけた。",
+    "ja": "政府は国民に節電を呼びかけた。",
     "vi": "Chính phủ kêu gọi người dân tiết kiệm điện.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 231
   },
   "t1272": {
     "ja": "ある事件が世間の注目を集めている。",
-    "vi": "Vu án nọ tập trung sự chú ý của xã hội.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Một vụ việc đang thu hút sự chú ý của dư luận.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 231
   },
   "t1273": {
@@ -11303,14 +11303,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1274": {
     "ja": "企業は若者のニーズに応えて、商品を作る。",
-    "vi": "Doanh nghiệp tạo ra sản phâm đáp ứng nhu cầu của người trẻ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Doanh nghiệp làm ra sản phẩm đáp ứng nhu cầu của giới trẻ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 231
   },
   "t1275": {
-    "ja": "還は住民の了承を得ないまま、開発を進めた。",
-    "vi": "Nhà nước đã tiến hành khai thác ma không có được sự chấp nhận của người dân.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "国は住民の了承を得ないまま、開発を進めた。",
+    "vi": "Nhà nước tiến hành phát triển mà chưa được người dân địa phương đồng ý.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 231
   },
   "x1275-1": {
@@ -11322,8 +11322,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1276": {
     "ja": "個人情報は確実に守られるべきだ。",
-    "vi": "Thong tin cá nhân phải được bảo vệ chắc chắn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thông tin cá nhân phải được bảo vệ một cách chắc chắn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 231
   },
   "x1276-1": {
@@ -11353,9 +11353,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Thật khó để thành công trong cả việc học lẫn các hoạt động của câu lạc bộ."
   },
   "t1280": {
-    "ja": "日本の宅配価のシステムは世界から注目されている。",
-    "vi": "Hệ thong chuyên phát của Nhật được thế giới quan tâm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "日本の宅配便のシステムは世界から注目されている。",
+    "vi": "Hệ thống giao hàng tận nơi của Nhật Bản được thế giới chú ý.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 232
   },
   "t1281": {
@@ -11374,8 +11374,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1283": {
     "ja": "マスコミが首相の会見に集まり、取材している。",
-    "vi": "Giới truyền thông đại chúng tập trung đến buôi họp báo của thủ tướng để lấy tin.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giới truyền thông tập trung tại cuộc họp báo của thủ tướng để đưa tin.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 232
   },
   "x1283-1": {
@@ -11387,9 +11387,9 @@ window.TANGO_EXAMPLES = {
   },
   "t1284": {
     "ja": "メディアを通して世界の状況を知る。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 232,
-    "vi": "Tôi học về tình hình thế giới thông qua các phương tiện truyền thông."
+    "vi": "Tìm hiểu tình hình thế giới thông qua các phương tiện truyền thông."
   },
   "t1285": {
     "ja": "彼女は金融市場の取材を担当している。",
@@ -11400,8 +11400,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1286": {
     "ja": "マスコミがこの事件を、いっせいに報道した。",
-    "vi": "Truyền thông dai chúng nhất loạt đưa tin về vụ án này.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giới truyền thông đồng loạt đưa tin về vụ việc này.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 233
   },
   "x1286-1": {
@@ -11428,14 +11428,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1288": {
     "ja": "ニュース番組でアナウンサーが間違いを訂正した。",
-    "vi": "Phát thanh viên đính chính sai lầm trong chương trình tin tức.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người dẫn chương trình đã đính chính sai sót trong bản tin.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 233
   },
   "t1289": {
     "ja": "そのニュースはただちに世界中に広まった。",
-    "vi": "Tin đó ngay lập tức đã lan rộng khắp thế giới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tin tức đó lập tức lan rộng khắp thế giới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 233
   },
   "t1290": {
@@ -11444,21 +11444,21 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1291": {
-    "ja": "刈は世界の国旗に、とても詳しい。",
-    "vi": "Em trai tôi rat rành về quốc kỳ trên thé giới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "弟は世界の国旗に、とても詳しい。",
+    "vi": "Em trai tôi rất am hiểu quốc kỳ các nước trên thế giới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 234
   },
   "t1292": {
     "ja": "世界には様々な文化がある。",
-    "vi": "Thế giới có nhiều nền văn hóa khác nhau.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trên thế giới có nhiều nền văn hóa khác nhau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 234
   },
   "t1293": {
     "ja": "様々な国籍の人が日本に留学している。",
-    "vi": "Nhiều người của nhiều quốc tịch khác nhau đến Nhật du học.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người thuộc nhiều quốc tịch khác nhau đang du học tại Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 234
   },
   "t1294": {
@@ -11482,8 +11482,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1295": {
     "ja": "グルジアの呼称はジョージアに変わった。",
-    "vi": "Cách gọi Gruzia đã thay đôi thành Georgia.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tên gọi Gurujia đã được đổi thành Georgia.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 234
   },
   "t1296": {
@@ -11525,21 +11525,21 @@ window.TANGO_EXAMPLES = {
     "vi": "Dân nhập cư tràn vào đất liền."
   },
   "t1300": {
-    "ja": "久党してから、ものの見方が変わった。",
-    "vi": "Sau khi du học, cách nhìn sự vật của tôi đã thay đôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "留学してから、ものの見方が変わった。",
+    "vi": "Sau khi du học, cách nhìn nhận sự việc của tôi đã thay đổi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 235
   },
   "t1301": {
     "ja": "どんな人にも生きる権利がある。",
-    "vi": "Bat kỳ người nào cũng đều có quyên sống.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Mọi người đều có quyền được sống.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 235
   },
   "t1302": {
     "ja": "世界には支援が必要な国が多くある。",
-    "vi": "Thế giới có nhiều nước cần viện trợ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Trên thế giới có nhiều quốc gia cần hỗ trợ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 235
   },
   "t1303": {
@@ -11577,8 +11577,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1307": {
     "ja": "アメリカと中国が経済問題に関して交渉する。",
-    "vi": "Mỹ va Trung Quốc đàm phán liên quan đến vấn de kinh tế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Mỹ và Trung Quốc đàm phán về các vấn đề kinh tế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 236
   },
   "t1308": {
@@ -11597,8 +11597,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1309": {
     "ja": "首相は世界経済に危機が迫っていると述べた。",
-    "vi": "Thủ tướng trình bày khủng hoảng đang đến gần kinh tế thế giới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thủ tướng nói rằng nền kinh tế thế giới đang đứng trước nguy cơ khủng hoảng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 236
   },
   "x1309-1": {
@@ -11610,14 +11610,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1310": {
     "ja": "世界中でテロが起きている。",
-    "vi": "Khủng bố xảy ra khắp thé giới.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Các vụ khủng bố xảy ra trên khắp thế giới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 236
   },
   "t1311": {
     "ja": "戦争は悲劇だ。",
-    "vi": "Œ Chiến tranh là thảm kịch.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Chiến tranh là một thảm kịch.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 236
   },
   "t1312": {
@@ -11629,8 +11629,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1313": {
     "ja": "世界で少子化と高齢化が進んでいる。",
-    "vi": "Tình trạng giảm sinh va già hóa trên thế giới dang tiến triển.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tỷ lệ sinh giảm và dân số già hóa đang diễn ra trên thế giới.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 237
   },
   "x1313-1": {
@@ -11640,8 +11640,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1314": {
     "ja": "世界の人口は主にアフリカで増えている。",
-    "vi": "Dân số thé giới chủ yếu tăng ở châu Phi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Dân số thế giới tăng chủ yếu tại châu Phi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 237
   },
   "t1315": {
@@ -11714,8 +11714,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1320": {
     "ja": "天然資源は無限ではない。",
-    "vi": "Nguồn tài nguyên thiên nhiên không phải vô hạn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tài nguyên thiên nhiên không phải là vô hạn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 238
   },
   "x1320-1": {
@@ -11724,9 +11724,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1321": {
-    "ja": "克源を大切にするために節電する。",
-    "vi": "Dé quý trong nguôn tài nguyên, tiết kiệm điệm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "資源を大切にするために節電する。",
+    "vi": "Tiết kiệm điện để bảo vệ tài nguyên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 238
   },
   "x1321-1": {
@@ -11748,8 +11748,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1323": {
     "ja": "省エネが地球の温暖化を防ぐ。",
-    "vi": "Giảm thiêu năng lượng phòng chống hiện tượng trái đất ấm lên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tiết kiệm năng lượng giúp ngăn chặn hiện tượng nóng lên toàn cầu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 238
   },
   "t1324": {
@@ -11768,8 +11768,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1325": {
     "ja": "世界で森林の面積が減少している。",
-    "vi": "Diện tích rừng trên thé giới đang giảm.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Diện tích rừng trên thế giới đang giảm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 238
   },
   "t1326": {
@@ -11844,9 +11844,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi luôn thích sự tự do đến từ việc hướng nội."
   },
   "t1332": {
-    "ja": "あの貫妹の姉はおとなしく、妹は活発だ。",
-    "vi": "Người chị trong hai chị em đó thì tram tĩnh, còn cô em thì hoạt bát.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "あの姉妹の姉はおとなしく、妹は活発だ。",
+    "vi": "Trong hai chị em đó, người chị trầm tính còn người em năng động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 243
   },
   "t1333": {
@@ -11870,8 +11870,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1336": {
     "ja": "私の上司は誰に対しても謙虚だ。",
-    "vi": "Cấp trên của tôi khiêm nhường với bat kỳ ai.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cấp trên của tôi luôn khiêm nhường với mọi người.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 243
   },
   "t1337": {
@@ -11883,8 +11883,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1338": {
     "ja": "人見知りする性格なので、友達が少ない。",
-    "vi": "Vì tính cách nhút nhát nên tôi ít bạn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì ngại tiếp xúc với người lạ nên tôi có ít bạn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 243
   },
   "t1339": {
@@ -11899,8 +11899,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1340": {
     "ja": "おく病な性格なので、大胆な人がうらやましい。",
-    "vi": "Vì tinh cách nhút nhát nên tôi rất ghen ty với người bao dan.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Vì tính cách nhút nhát nên tôi ngưỡng mộ những người táo bạo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 244
   },
   "x1340-1": {
@@ -11910,8 +11910,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1341": {
     "ja": "彼は初めて会ったのに、なれなれしい人だ。",
-    "vi": "Lan đầu tiên gặp mà anh ấy thật suồng sa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Dù mới gặp lần đầu, anh ấy đã tỏ ra quá suồng sã.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 244
   },
   "x1341-1": {
@@ -11928,8 +11928,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1342": {
     "ja": "彼女が、あんなに厚かましい人とは知らなかった。",
-    "vi": "Tai không biết cô ay là người đanh đá đến the.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi không biết cô ấy lại là người trơ trẽn đến vậy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 244
   },
   "x1342-1": {
@@ -11955,8 +11955,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1344": {
     "ja": "あきらめず、ねばり強く頑張ろう。",
-    "vi": "rì | Không bỏ cuộc, hãy cố gắng kiên trì.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đừng bỏ cuộc, hãy kiên trì cố gắng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 244
   },
   "t1345": {
@@ -11973,8 +11973,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1347": {
     "ja": "彼は時間にルーズで、いつも人を待たせる。",
-    "vi": "Anh ấy giờ giấc lề mê, lúc nào cũng bat người khác đợi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Anh ấy không đúng giờ, lúc nào cũng bắt người khác chờ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 245
   },
   "t1348": {
@@ -11993,8 +11993,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1349": {
     "ja": "彼のやり方はひきょうだ。",
-    "vi": "Cách làm của anh ta thật hèn hạ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cách làm của anh ấy thật hèn hạ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 245
   },
   "x1349-1": {
@@ -12003,9 +12003,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1350": {
-    "ja": "祭はかなりプライドが高い。",
-    "vi": "Em gái tôi lòng kiêu hãnh rất cao.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "妹は、かなりプライドが高い。",
+    "vi": "Em gái tôi có lòng tự trọng khá cao.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 245
   },
   "t1351": {
@@ -12016,15 +12016,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Anh ta mô tả người đàn ông đó như một quý ông mẫu mực."
   },
   "t1352": {
-    "ja": "会年の:ミ\r\n今年の新人社員は要領がいい。",
-    "vi": "Nhân viên mới năm nay nắm bắt công việc tốt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今年の新入社員は要領がいい。",
+    "vi": "Nhân viên mới năm nay rất khéo léo, biết cách làm việc hiệu quả.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 245
   },
   "t1353": {
     "ja": "彼女は乗りがいいので、すぐ友達ができる。",
-    "vi": "Cô ấy hòa nhập tốt nên có thé kết bạn ngay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy dễ hòa nhập nên nhanh chóng kết bạn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 245
   },
   "t1354": {
@@ -12044,49 +12044,49 @@ window.TANGO_EXAMPLES = {
   "t1356": {
     "ja": "このホテルは、とても快適だ。",
     "vi": "Khách sạn này rất thoải mái.",
-    "source": "Tango 2500 N2 (OCR)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1357": {
-    "ja": "この音楽は快い気分にきせてくれる。",
-    "vi": "Am nhạc này khiến tôi có cảm giác dé chịu.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この音楽は快い気分にさせてくれる。",
+    "vi": "Bản nhạc này khiến tôi cảm thấy dễ chịu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1358": {
     "ja": "窓から心地よい風が入ってきた。",
-    "vi": "Từ cửa số, làn gió dé chịu thôi vào.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Một làn gió dễ chịu thổi vào từ cửa sổ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1359": {
-    "ja": "吉験が終わって、すがすがしい気分だ。",
-    "vi": "Kết thúc kỳ thi, tâm trạng thật sảng khoái.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "試験が終わって、すがすがしい気分だ。",
+    "vi": "Kỳ thi kết thúc, tôi thấy nhẹ nhõm và sảng khoái.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1360": {
-    "ja": ")週末はテニスをして、リフレッシュする。",
-    "vi": "Cuối tuần tôi choi quần vợt cho tỉnh người.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "週末はテニスをして、リフレッシュする。",
+    "vi": "Cuối tuần tôi chơi quần vợt để thư giãn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1361": {
     "ja": "いつも穏やかな気持ちでいたい。",
-    "vi": "Toi muốn lúc nào cũng trong tâm trạng thanh thản.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn luôn giữ tâm trạng bình thản.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1362": {
-    "ja": "後がいてくれると、とても心強い。",
-    "vi": "Khi có anh Ấy, tôi cảm thấy được động viên tỉnh thần mạnh mẽ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼がいてくれると、とても心強い。",
+    "vi": "Có anh ấy ở bên, tôi cảm thấy rất yên tâm.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1363": {
-    "ja": "きっきまで会っていたのに、彼女が恋しい。",
-    "vi": "Mới gặp lúc nay mà đã nhung nhớ cô ấy rồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "さっきまで会っていたのに、彼女が恋しい。",
+    "vi": "Dù vừa gặp nhau lúc nãy, tôi đã nhớ cô ấy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 247
   },
   "t1364": {
@@ -12110,8 +12110,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1365": {
     "ja": "最近、家族にめでたいことが続いている。",
-    "vi": "Gan đây, liên tục có nhiều việc đáng mừng trong gia đình",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Gần đây gia đình tôi liên tiếp có chuyện vui.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 248
   },
   "x1365-1": {
@@ -12123,8 +12123,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1366": {
     "ja": "今日は何だかラッキーな日だ。",
-    "vi": "Hôm nay là ngày may mắn sao đó.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Không hiểu sao hôm nay là một ngày may mắn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 248
   },
   "x1366-1": {
@@ -12141,8 +12141,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1367": {
     "ja": "彼女と出会ってから、穏やかで幸福な毎日だ。",
-    "vi": "Sau khi gặp gỡ cô ấy, mỗi ngày của tôi đều êm a và hạnh phúc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Kể từ khi gặp cô ấy, mỗi ngày đều bình yên và hạnh phúc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 248
   },
   "x1367-1": {
@@ -12151,9 +12151,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1368": {
-    "ja": "後は入社後、張り切って仕事に取り組んでいる。",
-    "vi": "Sau khi vào công ty, anh ấy hăng hái nỗ lực làm việc.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼は入社後、張り切って仕事に取り組んでいる。",
+    "vi": "Sau khi vào công ty, anh ấy hăng hái làm việc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 248
   },
   "t1369": {
@@ -12164,9 +12164,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi rất hào hứng khi thấy cô ấy."
   },
   "t1370": {
-    "ja": ")デートの日の朝はそわそわと落ち着かない。",
-    "vi": "Sáng hôm hẹn hò, tôi sốt ruột đứng ngôi không yên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "デートの日の朝はそわそわと落ち着かない。",
+    "vi": "Sáng ngày hẹn hò, tôi bồn chồn không yên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 248
   },
   "t1371": {
@@ -12192,27 +12192,27 @@ window.TANGO_EXAMPLES = {
     "vi": "Sáng nay mình ra ngoài ăn để đổi gió nhé?"
   },
   "t1374": {
-    "ja": "こ日中画だと、ゆううつになる。",
-    "vi": "Mưa cả ngày thật am dam.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "一日中雨だと、ゆううつになる。",
+    "vi": "Trời mưa cả ngày khiến tôi trở nên u sầu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 250
   },
   "t1375": {
     "ja": "今のみじめな生活を早く終わらせたい。",
-    "vi": "Tôi muốn mau kết thúc cuộc sống khốn khô hiện nay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi muốn sớm kết thúc cuộc sống khốn khổ hiện tại.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 250
   },
   "t1376": {
     "ja": "親友が病気になってしまい、とてもつらい。",
-    "vi": "Bạn thân tôi bị bệnh, thật buôn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Bạn thân tôi bị bệnh khiến tôi rất đau lòng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 250
   },
   "t1377": {
     "ja": "日本へ来たばかりの頃は、とても心細かった。",
-    "vi": "Khi mới đến Nhật, tôi rất cô don.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi mới đến Nhật, tôi cảm thấy rất bất an và cô đơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 250
   },
   "t1378": {
@@ -12266,9 +12266,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Sư đoàn của anh được ca ngợi rất nhiều vì đã chiến đấu rất tốt trong một cuộc xung đột vô vọng."
   },
   "t1382": {
-    "ja": "北はすぐに傷つくタイプだ。",
-    "vi": "Em trai tôi thuộc tip người dé tôn thương.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "弟はすぐに傷つくタイプだ。",
+    "vi": "Em trai tôi thuộc kiểu người dễ bị tổn thương.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 251
   },
   "x1382-1": {
@@ -12280,8 +12280,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1383": {
     "ja": "ときどき、人間関係がわずらわしくなる。",
-    "vi": "Thinh thoảng, quan hệ con người trở nên phiền phức.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Thỉnh thoảng tôi cảm thấy các mối quan hệ trở nên phiền phức.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 251
   },
   "t1384": {
@@ -12300,8 +12300,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1385": {
     "ja": "初めての仕事で戸惑ってしまった。",
-    "vi": "Là công việc đầu tiên nên tôi cứ băn khoăn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi lúng túng khi làm công việc lần đầu tiên.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 251
   },
   "x1385-1": {
@@ -12313,8 +12313,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1386": {
     "ja": "街で部長に会ったが、声をかけるのをためらった。",
-    "vi": "Tôi gặp trưởng phòng ở phố mà cứ do dự chuyện gọi hay không.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi gặp trưởng phòng trên phố nhưng do dự không biết có nên lên tiếng chào.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 251
   },
   "t1387": {
@@ -12325,9 +12325,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi xin lỗi vì đã gây rắc rối cho anh."
   },
   "t1388": {
-    "ja": "長い間革労をかけて、すまなかったね。",
-    "vi": "Bắt anh phải lao động cực nhọc thời gian dai, xin lôi nhé.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "長い間苦労をかけて、すまなかったね。",
+    "vi": "Xin lỗi vì đã khiến bạn vất vả trong thời gian dài.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 252
   },
   "t1389": {
@@ -12373,9 +12373,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Không có gì là mất mát khi hỏi."
   },
   "t1394": {
-    "ja": "信別に悩みはない。",
-    "vi": "Bay giờ tôi không có tran trở gì đặc biệt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今、別に悩みはない。",
+    "vi": "Hiện tại tôi không có nỗi lo nào đặc biệt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 252
   },
   "t1395": {
@@ -12387,8 +12387,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1396": {
     "ja": "生徒は先生の質問にはきはき答えた。",
-    "vi": "cô thật rd ràng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Học sinh trả lời câu hỏi của giáo viên một cách rõ ràng, rành mạch.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 253
   },
   "t1397": {
@@ -12424,8 +12424,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1400": {
     "ja": "彼女が怒るのはもっともだと思う。",
-    "vi": "ý | Tôi nghĩ cô ấy tức giận là đúng rồi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi nghĩ cô ấy tức giận là có lý.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 253
   },
   "t1401": {
@@ -12441,9 +12441,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Ông ấy già rồi, nhưng ông ấy mặc rất đẹp."
   },
   "t1403": {
-    "ja": "ユニークな書築物を見るのが好きだ。",
-    "vi": "Tôi ””PPĐ thích ngắm những công trình kiến trúc độc đáo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "ユニークな建築物を見るのが好きだ。",
+    "vi": "Tôi thích ngắm những công trình kiến trúc độc đáo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 253
   },
   "t1404": {
@@ -12454,9 +12454,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Thư từ là tiếng nói duy nhất của khán giả."
   },
   "t1405": {
-    "ja": "彼の小説は文章が洗練きれている。",
-    "vi": "Câu văn trong tiểu thuyết của anh ấy được làm cho tinh tế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼の小説は文章が洗練されている。",
+    "vi": "Tiểu thuyết của anh ấy có văn phong trau chuốt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 254
   },
   "t1406": {
@@ -12484,33 +12484,33 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1408": {
-    "ja": ")このパンはふわふわしていて、おいしそうだ。",
-    "vi": "Cái bánh mì này xốp mềm, trông thật ngon.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "このパンはふわふわしていて、おいしそうだ。",
+    "vi": "Chiếc bánh mì này xốp mềm, trông rất ngon.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 254
   },
   "t1409": {
     "ja": "私は断然こっちの絵が好きだ。",
-    "vi": "Tôi hoàn toàn thích bức tranh này.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi thích hẳn bức tranh bên này hơn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 254
   },
   "t1410": {
     "ja": "結構な物を、ありがとうございました。",
-    "vi": "Cám ơn món đồ rất tốt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Xin cảm ơn món quà rất quý giá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 254
   },
   "t1411": {
     "ja": "彼の作品は、いつも見事だ。",
-    "vi": "Tác phẩm của anh ấy luôn tuyệt vời.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tác phẩm của anh ấy lúc nào cũng xuất sắc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 254
   },
   "t1412": {
-    "ja": "胃学はとても貴重な経験だ。",
-    "vi": "Du học là kinh nghiệm rất quý giá.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "留学は、とても貴重な経験だ。",
+    "vi": "Du học là một trải nghiệm rất quý giá.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 254
   },
   "x1412-1": {
@@ -12540,27 +12540,27 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1415": {
-    "ja": "思はいつも憎らしいことを言う。",
-    "vi": "Anh tôi luôn nói những chuyện đáng ghét.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "兄はいつも憎らしいことを言う。",
+    "vi": "Anh trai tôi luôn nói những điều đáng ghét.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 256
   },
   "t1416": {
-    "ja": "兄の友人に強引に食事に謗われた。",
-    "vi": "Tôi bị bạn của anh trai ép di dùng bữa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "兄の友人に強引に食事に誘われた。",
+    "vi": "Tôi bị bạn của anh trai rủ đi ăn một cách ép buộc.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 256
   },
   "t1417": {
-    "ja": "概雨に入って、うっとうしい天気が続く。",
-    "vi": "OD Vào mùa mua, thời tiết cứ u ám kéo dii.@Anh ấy nói nhiều, thật nhặng xi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "梅雨に入って、うっとうしい天気が続く。",
+    "vi": "Bước vào mùa mưa, thời tiết khó chịu kéo dài.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 256
   },
   "t1418": {
     "ja": "やっかいな仕事を引き受けてしまった。",
-    "vi": "Tôi lỡ | nhận công việc phiền phức.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi lỡ nhận một công việc rắc rối.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 256
   },
   "t1419": {
@@ -12586,8 +12586,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1421": {
     "ja": "彼の答えは、いつも無難だ。",
-    "vi": "Câu tra lời của anh ta luôn chấp nhận được.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Câu trả lời của anh ấy luôn an toàn, không gây vấn đề.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 258
   },
   "t1422": {
@@ -12629,9 +12629,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1427": {
-    "ja": "あわれな子どもの語を聞き、涙が出た。",
-    "vi": "Nghe câu chuyện về đứa bé đáng thương, tôi chảy nước mắt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "あわれな子どもの話を聞き、涙が出た。",
+    "vi": "Nghe câu chuyện của đứa trẻ đáng thương, tôi đã rơi nước mắt.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 258
   },
   "t1428": {
@@ -12668,9 +12668,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Hành vi của anh ta trái ngược với những gì anh ta nói."
   },
   "t1432": {
-    "ja": "人を見で、にやにやするのはやめなさい。",
-    "vi": "Hãy ngưng ngay cái trò nhìn người ta rồi cười giả tao di.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "人を見て、にやにやするのはやめなさい。",
+    "vi": "Đừng nhìn người khác rồi cười tủm tỉm như thế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 259
   },
   "t1433": {
@@ -12701,15 +12701,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1436": {
     "ja": "仕事でミスした翌朝は、とても気が重い。",
-    "vi": "Buôi sáng sau khi mắc sai lầm trong công việc thì lòng thật nặng nè.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Sáng hôm sau khi mắc lỗi trong công việc, tôi cảm thấy rất nặng lòng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 262
   },
   "t1437": {
-    "ja": "算木きんとは、とても気が合う。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "鈴木さんとは、とても気が合う。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 262,
-    "vi": "Được cùng rất tốt với ông."
+    "vi": "Tôi rất hợp tính với anh/chị Suzuki."
   },
   "x1437-1": {
     "ja": "あの２人はとてもうまが合います。",
@@ -12719,14 +12719,14 @@ window.TANGO_EXAMPLES = {
     "vi": "Hai người đó thực sự rất hợp với nhau."
   },
   "t1438": {
-    "ja": "木村きんは、よく気が利く人だ。",
-    "vi": "chị Kimura là người rat ân can.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "木村さんは、よく気が利く人だ。",
+    "vi": "Anh/chị Kimura là người rất tinh tế và chu đáo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 262
   },
   "t1439": {
     "ja": "駅に着いてから、忘れ物に気がついた。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 262,
     "vi": "Sau khi đến ga, tôi nhận ra mình đã để quên đồ."
   },
@@ -12743,9 +12743,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1441": {
-    "ja": "後は気が小さいのに、大きなことを言う。",
-    "vi": "Anh ấy tinh tinh nhỏ nhen ma toàn nói chuyện to tat.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼は気が小さいのに、大きなことを言う。",
+    "vi": "Anh ấy nhút nhát nhưng lại nói những điều to tát.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 263
   },
   "t1442": {
@@ -12754,16 +12754,16 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1443": {
-    "ja": "飲み会に謗われたが、あまり気が進まない。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "飲み会に誘われたが、あまり気が進まない。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 263,
-    "vi": "Tôi được mời đến một buổi tiệc rượu nhưng cảm thấy không thích."
+    "vi": "Tôi được mời đi uống rượu nhưng không mấy muốn đi."
   },
   "t1444": {
-    "ja": "テ下ミ※気にかか\r\n星晶のテストの結果が気にかかる。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "昨日のテストの結果が気にかかる。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 263,
-    "vi": "x  thể hiện lòng lo lắng về kết quả thử thách ngày hôm qua."
+    "vi": "Tôi lo lắng về kết quả bài kiểm tra hôm qua."
   },
   "x1444-1": {
     "ja": "他人のいうことを気にかけるな。",
@@ -12774,21 +12774,21 @@ window.TANGO_EXAMPLES = {
   },
   "t1445": {
     "ja": "あの人の態度は気にくわない。",
-    "vi": "Thii độ của người đó thật không ưa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi không ưa thái độ của người đó.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 263
   },
   "t1446": {
-    "ja": "人は言葉はわからなくても、心が通っている。",
-    "vi": "Hai nsười tuy ngôn ngữ không hiểu nhưng tâm hồn thì thấu hiểu",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "二人は言葉はわからなくても、心が通っている。",
+    "vi": "Dù không hiểu ngôn ngữ của nhau, hai người vẫn thấu hiểu lòng nhau.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 263
   },
   "t1447": {
     "ja": "人のミスが許せないなんて、心が狭い人だ。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 263,
-    "vi": "Anh ta quá ích kỷ đến nỗi không thể tha thứ cho lỗi lầm của người khác."
+    "vi": "Không thể tha thứ cho lỗi của người khác, thật là người hẹp hòi."
   },
   "x1447-1": {
     "ja": "彼は心が広いために尊敬されている。",
@@ -12806,8 +12806,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1449": {
     "ja": "彼女は常に周囲に心を配っている。",
-    "vi": "Cô ấy thường quan tâm đến chung quanh.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Cô ấy luôn quan tâm chu đáo đến những người xung quanh.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 264
   },
   "x1449-1": {
@@ -12817,8 +12817,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1450": {
     "ja": "日本に来て、茶道に心を引かれた。",
-    "vi": "Dekn Nhật, tôi bi thu hút bởi trà đạo.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Khi đến Nhật, tôi bị cuốn hút bởi trà đạo.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 264
   },
   "t1451": {
@@ -12830,14 +12830,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1452": {
     "ja": "ニュースで事件を知って、胸が痛んだ。",
-    "vi": "Qua tin tức tôi biết về vụ án và thấy thật đau lòng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Biết vụ việc qua tin tức, tôi thấy đau lòng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 264
   },
   "t1453": {
     "ja": "両親のやさしい言葉に胸が一杯になった。",
-    "vi": "Tôi trở nên xúc động trước những lời nói yêu thương của bố mẹ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Những lời dịu dàng của cha mẹ khiến tôi vô cùng xúc động.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 264
   },
   "t1454": {
@@ -12846,10 +12846,10 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1455": {
-    "ja": "日本は生泊費が高いので、頭が痛い。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "ja": "日本は生活費が高いので、頭が痛い。",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 265,
-    "vi": "Tôi băn khoăn về chi phí sinh hoạt đắt tiền của Nhật Bản."
+    "vi": "Chi phí sinh hoạt ở Nhật cao khiến tôi đau đầu."
   },
   "t1456": {
     "ja": "僕たちの先生って本当に頭が固いよね。",
@@ -12859,9 +12859,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cô giáo của chúng ta rất cứng đầu, phải không?"
   },
   "t1457": {
-    "ja": "態度には本当に頭にくる。",
-    "vi": "Thật sự phát cáu với thái độ của người đó.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "あの人の態度には本当に頭にくる。",
+    "vi": "Thái độ của người đó thực sự khiến tôi tức giận.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 265
   },
   "t1458": {
@@ -12873,21 +12873,21 @@ window.TANGO_EXAMPLES = {
   },
   "t1459": {
     "ja": "社長は顔が広くて、有名人の知り合いも多い。",
-    "vi": "Giám đốc quen biết rộng, người quen nồi tiếng cũng nhiều.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Giám đốc có quan hệ rộng và quen biết nhiều người nổi tiếng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 265
   },
   "t1460": {
-    "ja": "信しいが、飲み会に少しだけ顔を出した。",
-    "vi": "Ban bịu nên tôi chi có mặt một chút ở buổi ăn uống.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "忙しいが、飲み会に少しだけ顔を出した。",
+    "vi": "Dù bận, tôi vẫn ghé qua buổi nhậu một lát.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 265
   },
   "t1461": {
     "ja": "私は甘い物に目がない。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 265,
-    "vi": "Tôi thích kẹo ngọt."
+    "vi": "Tôi không thể cưỡng lại đồ ngọt."
   },
   "t1462": {
     "ja": "幼い子供から目が離せない。",
@@ -12902,9 +12902,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi quá bận nên đầu óc tôi quay cuồng."
   },
   "t1464": {
-    "ja": "角しくなると、国の両親の顔が目に浮かぶ。",
-    "vi": "Khi buôn bã, sương mặt bố mẹ ở trong nước hiện lên trước mắt.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "寂しくなると、国の両親の顔が目に浮かぶ。",
+    "vi": "Khi thấy cô đơn, hình ảnh cha mẹ ở quê hiện lên trong tâm trí tôi.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 266
   },
   "t1465": {
@@ -12955,9 +12955,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Cha tôi quá già đến nỗi khó nghe."
   },
   "t1472": {
-    "ja": "後について悪いうわきを耳にした。",
-    "vi": "Tiếng đồn không hay về anh ấy đã đến tai tôi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "彼について悪いうわさを耳にした。",
+    "vi": "Tôi nghe được tin đồn xấu về anh ấy.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 267
   },
   "t1473": {
@@ -13014,8 +13014,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1480": {
     "ja": "あの人は口が悪いし、不親切だ。",
-    "vi": "Người đó độc mồm độc miệng va không tử tế.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Người đó ăn nói khó nghe và cũng chẳng tử tế.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 268
   },
   "t1481": {
@@ -13060,8 +13060,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1486": {
     "ja": "これは、ずいぶん手がかかる仕事だ。",
-    "vi": "Đây là công việc khá tốn công.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đây là một công việc khá tốn công.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 269
   },
   "t1487": {
@@ -13073,8 +13073,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1488": {
     "ja": "ずっと欲しかったバッグを手に入れた。",
-    "vi": "Tôi đã có được cái túi mong mỏi lâu nay.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi đã có được chiếc túi mình mong muốn bấy lâu.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 269
   },
   "x1488-1": {
@@ -13099,9 +13099,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Đủ rồi, tôi không học được gì hết!"
   },
   "t1491": {
-    "ja": "おとといからゲームに夢中で、宿題に手をつけて\r\nいない。",
-    "vi": "Từ hôm kia tôi say sưa chơi game mà không đụng tay đến bài tập.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "おとといからゲームに夢中で、宿題に手をつけていない。",
+    "vi": "Từ hôm kia, tôi mê chơi game nên chưa đụng đến bài tập.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 270
   },
   "t1492": {
@@ -13113,14 +13113,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1493": {
     "ja": "仕事の手を休めて、コーヒーを飲んだ。",
-    "vi": "Nghỉ tay làm việc, uống cà phê.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi tạm ngừng công việc để uống cà phê.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 270
   },
   "t1494": {
     "ja": "手を抜かないで、最後まで努力しなさい。",
-    "vi": "Đừng có qua loa, hãy nỗ lực đến cùng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đừng làm qua loa, hãy cố gắng đến cùng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 270
   },
   "t1495": {
@@ -13132,14 +13132,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1496": {
     "ja": "料理の腕を磨こうと、教室に通っている。",
-    "vi": "Tôi đến lớp học để rèn luyện tay nghề nau ăn.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi theo học một lớp để nâng cao tay nghề nấu ăn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 270
   },
   "t1497": {
     "ja": "いつの間にか料理の腕が上がった。",
-    "vi": "Chẳng mấy chốc, tay nghề da tăng lên.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Không biết từ khi nào, tay nghề nấu ăn của tôi đã tiến bộ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 270
   },
   "t1498": {
@@ -13151,20 +13151,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1499": {
     "ja": "兄の言葉に、いちいち腹が立つ。",
-    "source": "Tango 2500 N2 (OCR · dịch máy)",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 271,
-    "vi": "Những lời của anh trai tôi thật sự gây khó chịu."
+    "vi": "Mỗi lời anh trai nói đều khiến tôi bực mình."
   },
   "t1500": {
     "ja": "テレビ番組を見て、腹を抱えて笑った。",
-    "vi": "Tôi đã ôm bụng cười khi xem chương trình tivi.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Tôi ôm bụng cười khi xem chương trình truyền hình.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 271
   },
   "t1501": {
-    "ja": "買い物をしすぎで、足が出てしまった。",
-    "vi": "Tôi đã di quá giới han khi mua sắm quá nhiều.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "買い物をしすぎて、足が出てしまった。",
+    "vi": "Vì mua sắm quá nhiều nên tôi đã chi quá ngân sách.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 271
   },
   "t1502": {
@@ -13175,9 +13175,9 @@ window.TANGO_EXAMPLES = {
     "vi": "Hãy tiếp tục đi và xem thị trấn kế tiếp."
   },
   "t1503": {
-    "ja": "い中足を運んでいただき、申し訳ありません。",
-    "vi": "chị quá bộ đến đây trong trời nóng bức.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "暑い中、足を運んでいただき、申し訳ありません。",
+    "vi": "Xin lỗi vì đã khiến anh/chị phải cất công đến đây giữa trời nóng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 271
   },
   "t1504": {
@@ -13196,14 +13196,14 @@ window.TANGO_EXAMPLES = {
   },
   "t1506": {
     "ja": "母は何だかんだとうるさい。",
-    "vi": "Mẹ tôi chuyện gi cũng ôn ào.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Mẹ tôi hay cằn nhằn chuyện này chuyện kia.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 272
   },
   "t1507": {
     "ja": "今日はなぜか食欲がない。",
-    "vi": "Hôm nay ching hiểu sao không muốn ăn",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Không hiểu sao hôm nay tôi không muốn ăn.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 272
   },
   "t1508": {
@@ -13226,9 +13226,9 @@ window.TANGO_EXAMPLES = {
     "source": "Ví dụ luyện tập"
   },
   "t1511": {
-    "ja": "にの体どうかよろしくお願いいたします。",
-    "vi": "Vụ việc này, xin vui lòng giúp đỡ.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "この件、どうかよろしくお願いいたします。",
+    "vi": "Về việc này, rất mong anh/chị giúp đỡ.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 272
   },
   "t1512": {
@@ -13247,20 +13247,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1514": {
     "ja": "うちのチームなんか、どうせ勝てない。",
-    "vi": "Đội minh đằng nào cũng không thé thắng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Đội mình đằng nào cũng chẳng thể thắng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 273
   },
   "t1515": {
-    "ja": "どうやら胃日は距くなりそうだ。",
-    "vi": "Xem ra ngày mai trời có vẻ nóng.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "どうやら明日は暑くなりそうだ。",
+    "vi": "Có vẻ ngày mai trời sẽ nóng.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 273
   },
   "t1516": {
     "ja": "店は満席かもしれないが、とにかく行ってみよう。",
-    "vi": "Co thể tiệm hết chỗ nhưng dù thé nào thì cũng đi thử đã.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Có thể quán đã hết chỗ nhưng cứ thử đến xem.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 273
   },
   "x1516-1": {
@@ -13278,15 +13278,15 @@ window.TANGO_EXAMPLES = {
     "vi": "Hãy làm việc này đầu tiên."
   },
   "t1517": {
-    "ja": "今の日本語カでは、とても日本で就職できない。",
-    "vi": "Với năng lực tiếng Nhật bây giờ thì hoàn toàn không thé kiếm việc làm ở Nhật.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今の日本語力では、とても日本で就職できない。",
+    "vi": "Với năng lực tiếng Nhật hiện tại, tôi khó có thể xin được việc ở Nhật.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 273
   },
   "t1518": {
-    "ja": "今後はよりいっそう却力するつもりだ。",
-    "vi": "Từ nay về sau, tôi định sẽ nỗ lực hon nữa.",
-    "source": "Tango 2500 N2 (OCR)",
+    "ja": "今後はよりいっそう努力するつもりだ。",
+    "vi": "Từ nay tôi định cố gắng hơn nữa.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 273
   },
   "x1518-1": {
@@ -13401,8 +13401,8 @@ window.TANGO_EXAMPLES = {
   },
   "t1527": {
     "ja": "弟はゲームが大好きで、いわゆるオタクだ。",
-    "vi": "Em trai tôi rất thích chơi game, nói cách khác là otaku.",
-    "source": "Tango 2500 N2 (OCR)",
+    "vi": "Em trai tôi rất mê trò chơi điện tử, đúng kiểu otaku.",
+    "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 276
   },
   "t1528": {

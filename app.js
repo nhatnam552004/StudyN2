@@ -521,9 +521,11 @@
     $('back-han').textContent = card.han;
     $('back-reading').textContent = card.reading;
     $('back-meaning').textContent = card.meaning;
-    $('back-context').textContent = card.context || '';
-    $('back-context').hidden = !card.context;
-    const example = window.TANGO_EXAMPLES?.[card.id];
+    const isKanji = keys.get(card)?.startsWith('kanji:');
+    const examples = isKanji ? window.KANJI_EXAMPLES : window.TANGO_EXAMPLES;
+    const example = examples?.[card.id];
+    $('back-context').textContent = example ? '' : card.context || '';
+    $('back-context').hidden = Boolean(example) || !card.context;
     $('back-example').hidden = !example;
     $('example-ja').textContent = example?.ja || '';
     $('example-vi').textContent = example?.vi || '';
