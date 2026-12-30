@@ -8,14 +8,14 @@ window.TANGO_EXAMPLES = {
   "x1-1": {
     "ja": "週末は一家団らんの時間を大切にしている。",
     "vi": "Cuối tuần, tôi coi trọng thời gian sum họp gia đình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1-2": {
     "ja": "最近王室ファミリーについて出された本で二冊が傑出している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170643",
     "author": "",
-    "vi": "Hai cuốn sách nổi bật trong hàng chục cuốn gần đây được xuất bản về Hoàng Gia."
+    "vi": "Trong những cuốn sách mới xuất bản về hoàng gia, có hai cuốn nổi bật."
   },
   "t2": {
     "ja": "家族は本当にありがたい存在だ。",
@@ -25,10 +25,10 @@ window.TANGO_EXAMPLES = {
   },
   "x2-1": {
     "ja": "私に会いに来てくれてありがとう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "164448",
     "author": "",
-    "vi": "Anh thật tốt bụng khi tới gặp tôi."
+    "vi": "Cảm ơn bạn đã đến gặp tôi."
   },
   "t3": {
     "ja": "家族みんなで問題に向き合っている。",
@@ -44,17 +44,17 @@ window.TANGO_EXAMPLES = {
   },
   "x4-1": {
     "ja": "彼女の愛情がしみじみ胸にこたえた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94643",
     "author": "bunbuku",
-    "vi": "Tình yêu thương của mẹ đã động đến lòng tôi sâu đậm."
+    "vi": "Tình yêu thương của cô ấy thấm sâu vào lòng tôi."
   },
   "t5": {
     "ja": "彼は養うべき大家族を持っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99172",
     "author": "",
-    "vi": "Ông có một gia đình đông con phải chu cấp."
+    "vi": "Anh ấy có một gia đình đông người phải nuôi dưỡng."
   },
   "t6": {
     "ja": "子どもを育てることが親の役目だ。",
@@ -64,24 +64,24 @@ window.TANGO_EXAMPLES = {
   },
   "t7": {
     "ja": "人の好意に甘えてはいけない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144610",
     "author": "mookeee",
-    "vi": "Đừng phụ thuộc vào lòng tốt của người khác."
+    "vi": "Đừng ỷ lại vào lòng tốt của người khác."
   },
   "x7-1": {
     "ja": "甘えは禁物だよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "183879",
     "author": "bunbuku",
-    "vi": "Anh không nên mong đợi mọi chuyện dễ dàng."
+    "vi": "Không được có tâm lý ỷ lại đấy nhé."
   },
   "x7-2": {
     "ja": "若い親はしばしば子どもを甘やかす。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148804",
     "author": "",
-    "vi": "Các bậc cha mẹ trẻ thường chiều theo ý con."
+    "vi": "Những cha mẹ trẻ thường nuông chiều con cái."
   },
   "t8": {
     "ja": "父に「おまえは世間知らずだ」と言われた。",
@@ -103,10 +103,10 @@ window.TANGO_EXAMPLES = {
   },
   "t11": {
     "ja": "彼女は親から経済的に自立している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88530",
     "author": "",
-    "vi": "Cô ấy độc lập về mặt kinh tế với cha mẹ."
+    "vi": "Cô ấy đã độc lập về tài chính với cha mẹ."
   },
   "t12": {
     "ja": "妹はアメリカに語学留学したいと言い出した。",
@@ -122,36 +122,36 @@ window.TANGO_EXAMPLES = {
   },
   "t14": {
     "ja": "法の尊重が我々の社会の基本だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82696",
     "author": "",
-    "vi": "Tôn trọng luật pháp là điều căn bản cho xã hội chúng ta."
+    "vi": "Tôn trọng pháp luật là nền tảng của xã hội chúng ta."
   },
   "t15": {
     "ja": "彼女を説得しようとしても無駄だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86100",
     "author": "bunbuku",
-    "vi": "Cố thuyết phục cô ấy cũng vô ích thôi."
+    "vi": "Cố thuyết phục cô ấy cũng vô ích."
   },
   "t16": {
     "ja": "彼女は彼が正直であると納得した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87486",
     "author": "",
-    "vi": "Bà hài lòng vì ông ấy là người trung thực."
+    "vi": "Cô ấy tin rằng anh ấy là người trung thực."
   },
   "t17": {
     "ja": "上司に逆らうのは賢明ではありません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "146252",
     "author": "bunbuku",
-    "vi": "Anh nên biết là không nên trả lời sếp của mình."
+    "vi": "Chống lại cấp trên là điều không khôn ngoan."
   },
   "x17-1": {
     "ja": "彼は不当な命令に抵抗した。",
     "vi": "Anh ấy chống lại mệnh lệnh bất công.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t18": {
     "ja": "昔、親に逆らったことを、今は反省している。",
@@ -162,14 +162,14 @@ window.TANGO_EXAMPLES = {
   "x18-1": {
     "ja": "試合後に反省会を開いた。",
     "vi": "Sau trận đấu, chúng tôi tổ chức buổi họp rút kinh nghiệm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t19": {
     "ja": "子供は放っておいても育つものだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168502",
     "author": "tommy__san",
-    "vi": "Con cái sẽ lớn ngay cả khi bạn để chúng yên."
+    "vi": "Dù không chăm chút quá mức, trẻ em vẫn lớn lên."
   },
   "t20": {
     "ja": "家族みんなで祖母を介護している。",
@@ -180,24 +180,24 @@ window.TANGO_EXAMPLES = {
   "t21": {
     "ja": "祖母の家にホームヘルパーが来る。",
     "vi": "Nhân viên chăm sóc tại nhà đến nhà bà tôi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t22": {
     "ja": "彼は次の世代を指導すべき人物だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "105256",
     "author": "",
-    "vi": "Ngài là đấng lãnh đạo thế hệ kế tiếp."
+    "vi": "Anh ấy là người nên dẫn dắt thế hệ tiếp theo."
   },
   "x22-1": {
     "ja": "若いジェネレーションの考え方を知りたい。",
     "vi": "Tôi muốn hiểu cách suy nghĩ của thế hệ trẻ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x22-2": {
     "ja": "業界では世代交代が進んでいる。",
     "vi": "Quá trình chuyển giao thế hệ đang diễn ra trong ngành.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t23": {
     "ja": "来年、父の会社を継ぐことになった。",
@@ -207,24 +207,24 @@ window.TANGO_EXAMPLES = {
   },
   "x23-1": {
     "ja": "彼はその財産を受け継ぐ資格はない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112873",
     "author": "",
-    "vi": "Hắn không có quyền đòi hỏi tài sản."
+    "vi": "Anh ấy không đủ tư cách thừa kế tài sản đó."
   },
   "t24": {
     "ja": "彼女は彼の子を妊娠して幸せです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87310",
     "author": "",
-    "vi": "Cô ấy hạnh phúc vì được thụ thai bởi anh ta."
+    "vi": "Cô ấy hạnh phúc khi mang thai con của anh ấy."
   },
   "x24-1": {
     "ja": "最近、産婦人科の不足が問題になっているね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "13714065",
     "author": "GreySquirrel",
-    "vi": "Gần đây, thiếu sản phụ và các chuyên gia phụ khoa đã trở thành một vấn đề."
+    "vi": "Gần đây, tình trạng thiếu cơ sở sản phụ khoa đang trở thành vấn đề nhỉ."
   },
   "t25": {
     "ja": "実家の近くの病院で出産することにした。",
@@ -235,21 +235,21 @@ window.TANGO_EXAMPLES = {
   "x25-1": {
     "ja": "友人に出産祝いを贈った。",
     "vi": "Tôi gửi quà mừng sinh con cho bạn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t26": {
     "ja": "そのめんどりはほとんど毎日卵を産む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "212561",
     "author": "bunbuku",
-    "vi": "Con gà mái đẻ trứng hầu như mỗi ngày."
+    "vi": "Con gà mái đó đẻ trứng gần như mỗi ngày."
   },
   "x26-1": {
     "ja": "発明はいわば必要から生まれるのだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121306",
     "author": "",
-    "vi": "Những phát minh được sinh ra, có thể nói là cần thiết."
+    "vi": "Có thể nói, phát minh nảy sinh từ nhu cầu."
   },
   "t27": {
     "ja": "国から友人が遊びに来た。",
@@ -259,24 +259,22 @@ window.TANGO_EXAMPLES = {
   },
   "t28": {
     "ja": "彼らはお互いに仲のよい間柄です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98136",
     "author": "",
-    "vi": "Họ có quan hệ tốt với nhau."
+    "vi": "Họ có mối quan hệ thân thiết với nhau."
   },
   "x28-1": {
-    "ja": "彼との子供のころから仲良しだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "119249",
-    "author": "",
-    "vi": "Anh ấy và tôi đã là bạn tốt từ khi chúng tôi còn nhỏ."
+    "ja": "彼とは子供の頃から仲良しだ。",
+    "vi": "Tôi thân với anh ấy từ khi còn nhỏ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t29": {
     "ja": "彼女は随分前に家族と縁を切った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88429",
     "author": "",
-    "vi": "Cô ấy chia tay với gia đình lâu rồi."
+    "vi": "Cô ấy đã cắt đứt quan hệ với gia đình từ rất lâu rồi."
   },
   "t30": {
     "ja": "彼と私はニックネームで呼び合っている。",
@@ -286,10 +284,10 @@ window.TANGO_EXAMPLES = {
   },
   "x30-1": {
     "ja": "私をそのあだ名で呼ばないでくれ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "152164",
     "author": "",
-    "vi": "Đừng áp dụng biệt danh đó cho tôi."
+    "vi": "Đừng gọi tôi bằng biệt danh đó."
   },
   "t31": {
     "ja": "一日の大半の時間を友達と過ごしている。",
@@ -305,24 +303,24 @@ window.TANGO_EXAMPLES = {
   },
   "t33": {
     "ja": "彼は大学の学費を親に頼っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102448",
     "author": "",
-    "vi": "Cậu ta phụ thuộc vào cha mẹ mình vào phí học đại học."
+    "vi": "Anh ấy phụ thuộc vào cha mẹ để chi trả học phí đại học."
   },
   "x33-1": {
     "ja": "彼の助けを頼りにすることはできないよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116960",
     "author": "bunbuku",
-    "vi": "Anh không thể trông cậy vào sự giúp đỡ của anh ta."
+    "vi": "Không thể trông cậy vào sự giúp đỡ của anh ấy đâu."
   },
   "x33-2": {
     "ja": "彼女は魅力的で頼りになる人です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86600",
     "author": "small_snow",
-    "vi": "Cô ấy là một người quyến rũ và đáng tin cậy."
+    "vi": "Cô ấy là người cuốn hút và đáng tin cậy."
   },
   "t34": {
     "ja": "彼女は何でも相談できる頼もしい存在だ。",
@@ -332,17 +330,15 @@ window.TANGO_EXAMPLES = {
   },
   "t35": {
     "ja": "彼女はお姉さんのお行儀を見習うとよい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "93082",
     "author": "",
-    "vi": "Cô ấy nên bắt chước cách cư xử của cô ấy với em gái."
+    "vi": "Cô ấy nên học theo cách cư xử của chị mình."
   },
   "x35-1": {
-    "ja": "彼の態度を見習いなさい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "116560",
-    "author": "",
-    "vi": "Bạn nên bắt chước cách cư xử của người đó."
+    "ja": "彼は見習いとして工場で働いている。",
+    "vi": "Anh ấy làm việc tại nhà máy với tư cách học việc.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t36": {
     "ja": "親友だけに秘密を打ち明けた。",
@@ -370,24 +366,24 @@ window.TANGO_EXAMPLES = {
   },
   "t40": {
     "ja": "彼女の表情から怒っているのを察した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94028",
     "author": "",
-    "vi": "Tôi suy ra rằng cô ấy rất giận dữ."
+    "vi": "Qua nét mặt, tôi nhận ra cô ấy đang giận."
   },
   "t41": {
     "ja": "彼は弱者に深い思いやりがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104525",
     "author": "",
-    "vi": "Anh ta có cảm xúc sâu sắc với những kẻ yếu đuối."
+    "vi": "Anh ấy có lòng cảm thông sâu sắc đối với người yếu thế."
   },
   "t42": {
     "ja": "彼は新聞を取り上げて何気なく１面を眺めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103748",
     "author": "tommy__san",
-    "vi": "Ông đã chọn các tờ báo và liếc nhìn tình cờ trên trang đầu."
+    "vi": "Anh ấy cầm tờ báo lên và thản nhiên nhìn qua trang nhất."
   },
   "t43": {
     "ja": "彼女ができて、友達にからかわれた。",
@@ -403,24 +399,24 @@ window.TANGO_EXAMPLES = {
   },
   "t45": {
     "ja": "彼女は、母親を電話に呼びだした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "93678",
     "author": "",
-    "vi": "Nó gọi điện cho mẹ nó."
+    "vi": "Cô ấy gọi mẹ ra nghe điện thoại."
   },
   "t46": {
     "ja": "火山活動で地面が盛り上がった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "186706",
     "author": "",
-    "vi": "Bề mặt trái đất tăng lên do hoạt động núi lửa."
+    "vi": "Mặt đất nhô lên do hoạt động núi lửa."
   },
   "t47": {
     "ja": "君がそんなにお金を使うとはあきれるばかりだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "179131",
     "author": "",
-    "vi": "Thật quá đáng khi anh nên tiêu quá nhiều tiền."
+    "vi": "Tôi chỉ biết kinh ngạc vì bạn tiêu nhiều tiền đến thế."
   },
   "t48": {
     "ja": "友達とふざけていたら、転んで足の骨を折った。",
@@ -430,29 +426,29 @@ window.TANGO_EXAMPLES = {
   },
   "t49": {
     "ja": "彼が学校を出てからずいぶん久しい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "120509",
     "author": "",
-    "vi": "Đã lâu lắm rồi kể từ khi nó bỏ học."
+    "vi": "Đã khá lâu kể từ khi anh ấy rời trường."
   },
   "t50": {
     "ja": "初対面の人と話すのは少し緊張する。",
     "vi": "Nói chuyện với người mới gặp lần đầu khiến tôi hơi căng thẳng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t51": {
     "ja": "彼女に自己紹介する機会がなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94820",
     "author": "bunbuku",
-    "vi": "Tôi không có cơ hội để tự giới thiệu với cô ấy."
+    "vi": "Tôi không có cơ hội tự giới thiệu với cô ấy."
   },
   "x51-1": {
     "ja": "彼女はどうしてもそれを自己流に料理したがった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92032",
     "author": "",
-    "vi": "Cô ấy tự nấu theo cách của mình."
+    "vi": "Cô ấy nhất quyết muốn nấu món đó theo cách riêng của mình."
   },
   "t52": {
     "ja": "朝、大家さんに会ったので、おじぎした。",
@@ -462,17 +458,17 @@ window.TANGO_EXAMPLES = {
   },
   "t53": {
     "ja": "彼は近所付き合いがよい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "108251",
     "author": "",
-    "vi": "Anh ta thân thiện với những người hàng xóm."
+    "vi": "Anh ấy giao thiệp tốt với hàng xóm."
   },
   "x53-1": {
     "ja": "彼女は友達付き合いを犠牲にしてそのテストに合格した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86439",
     "author": "",
-    "vi": "Cô ấy đã vượt qua bài kiểm tra với chi phí cho cuộc sống xã hội."
+    "vi": "Cô ấy hy sinh việc giao lưu với bạn bè để vượt qua kỳ thi đó."
   },
   "t54": {
     "ja": "私のアパートの大家さんは、とても親切な人だ。",
@@ -488,17 +484,17 @@ window.TANGO_EXAMPLES = {
   },
   "t56": {
     "ja": "彼らは固い握手を交わして別れた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97227",
     "author": "",
-    "vi": "Họ chia tay với một cái bắt tay chặt chẽ."
+    "vi": "Họ bắt tay thật chặt rồi chia tay."
   },
   "t57": {
     "ja": "その旅人は兵士に呼び止められて立ち止まった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "206225",
     "author": "",
-    "vi": "Người lữ khách dừng lại tại thử thách của người lính."
+    "vi": "Người lữ khách dừng lại khi bị binh sĩ gọi."
   },
   "t58": {
     "ja": "後ろから名前を呼ばれて、振り返った。",
@@ -514,17 +510,15 @@ window.TANGO_EXAMPLES = {
   },
   "t60": {
     "ja": "彼女には何処かで会った覚えがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94975",
     "author": "",
     "vi": "Tôi nhớ đã gặp cô ấy ở đâu đó."
   },
   "x60-1": {
-    "ja": "その問題では記憶がぜんぜんない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "206516",
-    "author": "",
-    "vi": "Trí nhớ của tôi trống rỗng về chủ đề này."
+    "ja": "その日の出来事は記憶に残っている。",
+    "vi": "Sự việc ngày hôm đó vẫn còn trong ký ức tôi.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t61": {
     "ja": "心当たりのない番号から電話がかかってきた。",
@@ -540,34 +534,34 @@ window.TANGO_EXAMPLES = {
   },
   "x62-1": {
     "ja": "趣味と実益とを結びつけることはやさしくない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148470",
     "author": "",
-    "vi": "Không dễ để kết hợp sở thích với lợi nhuận."
+    "vi": "Kết hợp sở thích với lợi ích thực tế không hề dễ dàng."
   },
   "t63": {
     "ja": "とっさに子供の手をつかんだ。",
     "vi": "Tôi lập tức nắm lấy tay đứa trẻ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t64": {
     "ja": "てっきりずっと日本にいるかと思ったよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1992057",
     "author": "small_snow",
-    "vi": "Tôi nghĩ chắc chắn anh sẽ ở Nhật mãi mãi."
+    "vi": "Tôi cứ tưởng bạn đã luôn ở Nhật."
   },
   "t65": {
     "ja": "彼が僕にそう思い込ませたのです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "119479",
     "author": "",
-    "vi": "Anh ta đã đưa ý tưởng đó vào đầu tôi."
+    "vi": "Chính anh ấy khiến tôi tin như vậy."
   },
   "x65-1": {
     "ja": "思い込みで人を判断してはいけない。",
     "vi": "Không nên đánh giá người khác dựa trên định kiến.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t66": {
     "ja": "いろいろな国の人とコミュニケーションを持ちたい。",
@@ -576,9 +570,9 @@ window.TANGO_EXAMPLES = {
     "page": 21
   },
   "t67": {
-    "ja": "仕事を通じて人のネットワークを広げた。",
+    "ja": "仕事を通じて人とのネットワークを広げた。",
     "vi": "Tôi mở rộng mạng lưới quan hệ qua công việc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t68": {
     "ja": "彼とは直接の友達ではない。",
@@ -589,35 +583,35 @@ window.TANGO_EXAMPLES = {
   "x68-1": {
     "ja": "間接的にその知らせを聞いた。",
     "vi": "Tôi nghe tin đó một cách gián tiếp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t69": {
     "ja": "僕の郷里の町は海に接している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82233",
     "author": "",
-    "vi": "Quê hương tôi gần biển cả."
+    "vi": "Thị trấn quê tôi giáp biển."
   },
   "t70": {
     "ja": "彼らの決定は重大な結果を招くだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98522",
     "author": "",
-    "vi": "Quyết định của họ sẽ mang lại hậu quả nghiêm trọng."
+    "vi": "Quyết định của họ có thể dẫn đến hậu quả nghiêm trọng."
   },
   "t71": {
     "ja": "健康を害さないように、常日頃から、体に対して様々な気配りをしています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "75076",
     "author": "fcbond",
-    "vi": "Trong đời sống hàng ngày, tôi chăm sóc nhiều cách khác nhau của cơ thể để không làm hại sức khỏe."
+    "vi": "Để không làm tổn hại sức khỏe, tôi thường ngày chú ý chăm sóc cơ thể nhiều mặt."
   },
   "t72": {
     "ja": "彼女は彼に真心こめて感謝しました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87392",
     "author": "",
-    "vi": "Cô ấy cảm ơn anh ta bằng cả trái tim."
+    "vi": "Cô ấy đã chân thành cảm ơn anh ấy."
   },
   "t73": {
     "ja": "彼は会社の同期と、とても仲がいい。",
@@ -627,64 +621,62 @@ window.TANGO_EXAMPLES = {
   },
   "t74": {
     "ja": "君のいつものぐちにはうんざりだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "178566",
     "author": "",
-    "vi": "Tôi mệt mỏi với những lời cằn nhằn bất tận của anh rồi."
+    "vi": "Tôi ngán tận cổ những lời than phiền thường xuyên của bạn."
   },
   "t75": {
     "ja": "日本人の平均寿命は大いに伸びた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "122279",
     "author": "",
-    "vi": "Tuổi thọ trung bình của người Nhật đã kéo dài rất nhiều."
+    "vi": "Tuổi thọ trung bình của người Nhật đã tăng đáng kể."
   },
   "t76": {
     "ja": "彼らはお似合いのカップルです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98125",
     "author": "arnab",
-    "vi": "Họ là một cặp đôi tốt."
+    "vi": "Họ là một cặp rất xứng đôi."
   },
   "x76-1": {
-    "ja": "二人一組のペアで練習してください。",
-    "vi": "Hãy luyện tập theo cặp hai người.",
-    "source": "Ví dụ luyện tập"
+    "ja": "ペアになって練習してください。",
+    "vi": "Hãy luyện tập theo cặp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t77": {
-    "ja": "我が家を愛しない人は誰もいない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "186430",
-    "author": "",
-    "vi": "Không có người đàn ông nào ngoài yêu nhà mình."
+    "ja": "家族への愛を大切にしている。",
+    "vi": "Tôi trân trọng tình yêu thương dành cho gia đình.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x77-1": {
     "ja": "彼は姉に多大な愛情を持っていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "106576",
     "author": "",
-    "vi": "Ông cảm thấy rất yêu thương em gái mình."
+    "vi": "Anh ấy rất yêu thương chị gái mình."
   },
   "x77-2": {
     "ja": "隣人を愛するのは我々のつとめだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77745",
     "author": "mookeee",
-    "vi": "Yêu thương người lân cận là bổn phận của chúng ta."
+    "vi": "Yêu thương người láng giềng là bổn phận của chúng ta."
   },
   "t78": {
     "ja": "あの２人の少年はいとこ同士です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "231380",
     "author": "",
     "vi": "Hai cậu bé đó là anh em họ."
   },
   "t79": {
     "ja": "二人の兄弟は互いに微笑み合った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123111",
     "author": "",
-    "vi": "Hai anh mỉm cười với nhau."
+    "vi": "Hai anh em mỉm cười với nhau."
   },
   "t80": {
     "ja": "僕が彼女とつり合っているかどうか心配だ。",
@@ -694,17 +686,17 @@ window.TANGO_EXAMPLES = {
   },
   "t81": {
     "ja": "質より量の方がむしろ重要である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "149540",
     "author": "",
-    "vi": "Số lượng thay vì chất lượng là quan trọng."
+    "vi": "Số lượng thậm chí còn quan trọng hơn chất lượng."
   },
   "t82": {
     "ja": "彼はいわば大きくなった赤ん坊だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "114384",
     "author": "",
-    "vi": "Có thể nói là nó đã trưởng thành rồi."
+    "vi": "Có thể nói anh ấy là một đứa trẻ đã lớn xác."
   },
   "t83": {
     "ja": "二人はしばらく視線を合わせなかった。",
@@ -721,7 +713,7 @@ window.TANGO_EXAMPLES = {
   "x84-1": {
     "ja": "二人は黙って見つめ合った。",
     "vi": "Hai người im lặng nhìn vào mắt nhau.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t85": {
     "ja": "彼女に気づかれて、目をそらした。",
@@ -731,17 +723,17 @@ window.TANGO_EXAMPLES = {
   },
   "t86": {
     "ja": "私は彼女の顔をちらっと見かけた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "153295",
     "author": "bunbuku",
-    "vi": "Tôi thoáng thấy khuôn mặt cô ấy."
+    "vi": "Tôi thoáng nhìn thấy khuôn mặt cô ấy."
   },
   "x86-1": {
     "ja": "彼女は彼を怒りの目でちらりと見た。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87189",
     "author": "tommy__san",
-    "vi": "Cô ấy nháy mắt với anh ta."
+    "vi": "Cô ấy liếc nhìn anh ấy với ánh mắt giận dữ."
   },
   "t87": {
     "ja": "もしかすると、彼は私のことが好きかもしれない。",
@@ -751,45 +743,41 @@ window.TANGO_EXAMPLES = {
   },
   "x87-1": {
     "ja": "もしかしたら彼は気が変わるかもしれない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "193883",
     "author": "",
-    "vi": "Anh ta có thể đổi ý."
+    "vi": "Có lẽ anh ấy sẽ thay đổi ý định."
   },
   "x87-2": {
     "ja": "ひょっとすると彼は来るだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197421",
     "author": "",
-    "vi": "Có lẽ hắn sẽ tới."
+    "vi": "Biết đâu anh ấy sẽ đến."
   },
   "x87-3": {
-    "ja": "もしかしてあなたのタイプ貸してもらえるかしら。",
-    "source": "Tatoeba · dịch máy",
-    "id": "193879",
-    "author": "",
-    "vi": "Có khi nào tôi mượn cái máy đánh chữ của anh không?"
+    "ja": "もしかして、道に迷ったのですか。",
+    "vi": "Có phải bạn bị lạc đường không?",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t88": {
-    "ja": "真相は井戸の底にあり探りにくい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "144970",
-    "author": "",
-    "vi": "Sự thật khó tìm thấy ở đáy giếng."
+    "ja": "警察は事故の原因を探っている。",
+    "vi": "Cảnh sát đang tìm hiểu nguyên nhân tai nạn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t89": {
     "ja": "そうでないことを示す証拠がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213834",
     "author": "",
-    "vi": "Có những bằng chứng ngược lại."
+    "vi": "Có bằng chứng cho thấy sự việc không phải như vậy."
   },
   "t90": {
     "ja": "病気を口実にして彼は来なかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85248",
     "author": "",
-    "vi": "Ngài không đến đây vì cớ bệnh tật."
+    "vi": "Anh ấy lấy cớ bị bệnh để không đến."
   },
   "t91": {
     "ja": "彼女は恥ずかしそうにうつむいた。",
@@ -805,81 +793,79 @@ window.TANGO_EXAMPLES = {
   },
   "x92-1": {
     "ja": "私は彼にこっそり手紙をわたした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "154262",
     "author": "bunbuku",
-    "vi": "Tôi đã đưa lá thư cho anh ta."
+    "vi": "Tôi lén đưa bức thư cho anh ấy."
   },
   "t93": {
     "ja": "彼女は私の耳元でささやいた。",
     "vi": "Cô ấy thì thầm bên tai tôi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x93-1": {
     "ja": "「愛してる」と彼女はそっとつぶやくと目を閉じた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "236407",
     "author": "mookeee",
-    "vi": "\"Em yêu anh\", bà thì thầm và nhắm mắt lại."
+    "vi": "Cô ấy khẽ thì thầm “Em yêu anh” rồi nhắm mắt."
   },
   "t94": {
     "ja": "気持ちは分かるけど焦りは禁物だよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "2992093",
     "author": "tommy_san",
-    "vi": "Tôi hiểu anh cảm thấy thế nào nhưng hãy nhớ rằng sự vội vàng đó làm cho lãng phí."
+    "vi": "Tôi hiểu cảm giác của bạn, nhưng tuyệt đối đừng nóng vội."
   },
   "x94-1": {
     "ja": "その言葉は職場では禁句だ。",
     "vi": "Từ đó là điều cấm kỵ ở nơi làm việc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t95": {
     "ja": "寛大に人を許すように努めなさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "183952",
     "author": "",
-    "vi": "Hãy cố gắng rộng lượng và tha thứ."
+    "vi": "Hãy cố gắng bao dung tha thứ cho người khác."
   },
   "t96": {
     "ja": "テニス部と合コンしましょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76538",
     "author": "mookeee",
-    "vi": "Tiệc tùng với các thành viên của câu lạc bộ tennis nào."
+    "vi": "Chúng ta hãy tổ chức buổi gặp mặt giao lưu với câu lạc bộ quần vợt."
   },
   "x96-1": {
-    "ja": "私は博覧会のコンパニオンに応募した。",
-    "source": "Tatoeba · dịch máy",
-    "id": "154625",
-    "author": "",
-    "vi": "Tôi nộp đơn xin làm tiếp viên ở phòng triển lãm."
+    "ja": "大学のコンパで新しい友達ができた。",
+    "vi": "Tôi kết bạn mới tại buổi gặp mặt ở đại học.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t97": {
     "ja": "この分析には以下のアプローチがとられた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "219923",
     "author": "",
-    "vi": "Phương pháp phân tích này được áp dụng như sau."
+    "vi": "Cách tiếp cận dưới đây đã được sử dụng trong phân tích này."
   },
   "t98": {
     "ja": "彼らは決してあえない運命だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97275",
     "author": "",
-    "vi": "Số phận của họ là không bao giờ gặp nhau."
+    "vi": "Họ có số phận không bao giờ gặp lại nhau."
   },
   "t99": {
     "ja": "彼はタバコをやめることを決意した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112013",
     "author": "",
-    "vi": "Anh quyết định bỏ thuốc lá."
+    "vi": "Anh ấy quyết tâm bỏ thuốc lá."
   },
   "x99-1": {
     "ja": "留学する決心をした。",
     "vi": "Tôi đã quyết tâm đi du học.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t100": {
     "ja": "指輪を贈って、彼女にプロポーズした。",
@@ -889,36 +875,36 @@ window.TANGO_EXAMPLES = {
   },
   "t101": {
     "ja": "君は聖書に手をのせて誓うべきだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "177103",
     "author": "",
-    "vi": "Anh nên thề trên Kinh thánh."
+    "vi": "Bạn nên đặt tay lên Kinh Thánh rồi tuyên thệ."
   },
   "t102": {
     "ja": "花嫁姿の彼女は一段と美しかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "186593",
     "author": "",
-    "vi": "Cô ấy mặc đồ cưới đẹp hơn nhiều."
+    "vi": "Cô ấy trong trang phục cô dâu càng trở nên xinh đẹp."
   },
   "x102-1": {
     "ja": "花むこは白いスーツを着ていた。",
     "vi": "Chú rể mặc bộ vest trắng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t103": {
     "ja": "彼女はささいな事に腹を立てる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92835",
     "author": "mookeee",
-    "vi": "Cô ấy nổi giận với những chuyện vặt."
+    "vi": "Cô ấy nổi giận vì những chuyện nhỏ nhặt."
   },
   "t104": {
     "ja": "彼は雨を避ける避難場所を捜した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109816",
     "author": "",
-    "vi": "Ông tìm nơi trú mưa."
+    "vi": "Anh ấy tìm một chỗ trú mưa."
   },
   "t105": {
     "ja": "小さなことが彼女の誤解を招いてしまった。",
@@ -928,10 +914,10 @@ window.TANGO_EXAMPLES = {
   },
   "t106": {
     "ja": "彼はクラスで一番頭がいいと勘違いしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113946",
     "author": "small_snow",
-    "vi": "Anh ta có ảo tưởng rằng mình là người thông minh nhất trong lớp."
+    "vi": "Anh ấy lầm tưởng mình thông minh nhất lớp."
   },
   "t107": {
     "ja": "彼女は言い訳が多い人だ。",
@@ -941,10 +927,10 @@ window.TANGO_EXAMPLES = {
   },
   "t108": {
     "ja": "彼は私の申し出をきっぱり断った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "105775",
     "author": "bunbuku",
-    "vi": "Anh ta từ chối lời đề nghị của tôi một cách thẳng thắn."
+    "vi": "Anh ấy dứt khoát từ chối lời đề nghị của tôi."
   },
   "t109": {
     "ja": "あの人は、いつも私をばかにしている。",
@@ -955,14 +941,14 @@ window.TANGO_EXAMPLES = {
   "t110": {
     "ja": "いやみを言われて傷ついた。",
     "vi": "Tôi bị tổn thương vì nghe lời mỉa mai.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t111": {
     "ja": "私は彼を責めることができない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "153593",
     "author": "mookeee",
-    "vi": "Tôi không thể tìm thấy lỗi với anh ta."
+    "vi": "Tôi không thể trách anh ấy."
   },
   "t112": {
     "ja": "彼は人をほめず、いつもけなしている。",
@@ -984,10 +970,10 @@ window.TANGO_EXAMPLES = {
   },
   "t115": {
     "ja": "彼は友達を裏切るような人ではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99277",
     "author": "",
-    "vi": "Hắn là kẻ cuối cùng phản bội bạn bè."
+    "vi": "Anh ấy không phải người sẽ phản bội bạn bè."
   },
   "t116": {
     "ja": "知り合いにだまされて、お金を貸してしまった。",
@@ -1003,10 +989,10 @@ window.TANGO_EXAMPLES = {
   },
   "x117-1": {
     "ja": "私の成功は彼女の助力のおかげだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "163225",
     "author": "",
-    "vi": "Tôi nợ cô ấy sự giúp đỡ thành công của tôi."
+    "vi": "Thành công của tôi là nhờ sự giúp đỡ của cô ấy."
   },
   "t118": {
     "ja": "彼女の行為が、どうしても許せない。",
@@ -1016,38 +1002,38 @@ window.TANGO_EXAMPLES = {
   },
   "x118-1": {
     "ja": "カモメはうるさい鳴き声やフン害、ゴミ袋を裂いたり、 食べ物を狙って攻撃するなどの迷惑行為を引き起こします。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "390734",
     "author": "Scott",
-    "vi": "Những con mòng biển gây ra tất cả các loại rối loạn bằng cách làm ồn ào, lan truyền tiếng guano, xé túi rác và tấn công để lấy thức ăn."
+    "vi": "Chim mòng biển gây phiền toái như kêu ồn ào, làm bẩn bằng phân, xé túi rác và tấn công để tranh thức ăn."
   },
   "t119": {
     "ja": "彼女は口論して怒りで我を忘れた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90156",
     "author": "",
-    "vi": "Cô đã bên cạnh mình với sự tức giận sau khi tranh luận."
+    "vi": "Trong lúc cãi nhau, cô ấy giận đến mất bình tĩnh."
   },
   "x119-1": {
     "ja": "彼はいつも妻と口げんかをする。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "114550",
     "author": "",
-    "vi": "Anh ấy luôn cãi nhau với vợ."
+    "vi": "Anh ấy lúc nào cũng cãi nhau với vợ."
   },
   "t120": {
     "ja": "彼は怒るといつも私に向かって怒鳴る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101801",
     "author": "",
-    "vi": "Hắn luôn la mắng tôi mỗi khi hắn giận dữ."
+    "vi": "Mỗi khi giận, anh ấy lại quát tôi."
   },
   "t121": {
     "ja": "彼をなぐったことで君を責めはしない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95938",
     "author": "",
-    "vi": "Tôi không trách anh vì đánh anh ta."
+    "vi": "Tôi không trách bạn vì đã đánh anh ấy."
   },
   "t122": {
     "ja": "友達とは、お金の貸し借りをしない方がいい。",
@@ -1057,41 +1043,41 @@ window.TANGO_EXAMPLES = {
   },
   "t123": {
     "ja": "彼は内幕をばらすといっていますよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101558",
     "author": "",
-    "vi": "Hắn nói hắn sẽ cho nổ tung câu chuyện."
+    "vi": "Anh ấy nói sẽ tiết lộ chuyện nội bộ."
   },
   "t124": {
     "ja": "私は気まずい思いで体がほてった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "157736",
     "author": "",
-    "vi": "Tôi bị sốt cao vì xấu hổ."
+    "vi": "Tôi thấy nóng bừng người vì ngượng ngùng, khó xử."
   },
   "t125": {
     "ja": "今さら謝っても遅いよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "892466",
     "author": "bunbuku",
-    "vi": "Bây giờ đã quá trễ để xin lỗi rồi."
+    "vi": "Đến bây giờ mới xin lỗi thì muộn rồi."
   },
   "t126": {
     "ja": "風やら雨やらで旅行は台無しだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83999",
     "author": "",
-    "vi": "Chuyện gì với gió và mưa, chuyến đi của chúng tôi bị phá hoại."
+    "vi": "Gió và mưa làm hỏng chuyến du lịch."
   },
   "t127": {
     "ja": "失敗しても他人をうらんではいけない。",
     "vi": "Dù thất bại cũng không nên oán hận người khác.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x127-1": {
     "ja": "もう彼にうらみはない。",
     "vi": "Tôi không còn oán hận anh ấy nữa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t128": {
     "ja": "父とけんかして、家を追い出された。",
@@ -1101,83 +1087,81 @@ window.TANGO_EXAMPLES = {
   },
   "t129": {
     "ja": "仲間外れになるのが私の宿命みたいだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126433",
     "author": "",
-    "vi": "Có vẻ như tôi là một người đàn ông kỳ lạ."
+    "vi": "Dường như số phận tôi là bị mọi người cho ra rìa."
   },
   "t130": {
     "ja": "なんてばかな子なんだ、あいつは！",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "198918",
     "author": "",
-    "vi": "Đúng là một thằng nhóc ngu ngốc!"
+    "vi": "Tên đó đúng là một đứa ngốc!"
   },
   "x130-1": {
     "ja": "実際は、彼はいいやつだと思うよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "149308",
     "author": "",
-    "vi": "Thật ra mà nói, tôi nghĩ anh ta là người tốt."
+    "vi": "Thực ra tôi nghĩ anh ấy là người tốt."
   },
   "t131": {
     "ja": "彼は他人をばかにする傾向がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102608",
     "author": "",
-    "vi": "Hắn dễ chế giễu người khác."
+    "vi": "Anh ấy có xu hướng xem thường người khác."
   },
   "t132": {
     "ja": "すぐに一人住まいに慣れますよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "214913",
     "author": "",
-    "vi": "Anh sẽ sớm quen với việc sống một mình thôi."
+    "vi": "Bạn sẽ sớm quen với việc sống một mình."
   },
   "x132-1": {
     "ja": "母は田舎で一人暮らしをしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82885",
     "author": "",
-    "vi": "Mẹ tôi sống một cuộc sống cô đơn ở miền quê."
+    "vi": "Mẹ tôi sống một mình ở quê."
   },
   "t133": {
     "ja": "この部屋を学生に賃貸したいです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1882984",
     "author": "Unaden",
-    "vi": "Tôi muốn thuê phòng này cho một sinh viên."
+    "vi": "Tôi muốn cho sinh viên thuê căn phòng này."
   },
   "x133-1": {
     "ja": "駅の近くで賃貸住宅を探している。",
     "vi": "Tôi đang tìm nhà cho thuê gần ga.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t134": {
     "ja": "２ヶ月分の敷金を入れていただきます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "235554",
     "author": "e4zh1nmcz",
-    "vi": "Làm ơn trả tiền thuê nhà hai tháng."
+    "vi": "Anh/chị cần đặt cọc tiền thuê nhà tương đương hai tháng."
   },
   "x134-1": {
     "ja": "この部屋は礼金が不要です。",
     "vi": "Phòng này không cần tiền lễ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t135": {
     "ja": "この冬は降雪量の記録を更新した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "220343",
     "author": "",
-    "vi": "Mùa đông năm nay, kỷ lục tuyết rơi đã bị phá vỡ."
+    "vi": "Mùa đông năm nay đã phá kỷ lục về lượng tuyết rơi."
   },
   "t136": {
-    "ja": "私の家はローンの支払いが終わいる。",
-    "source": "Tatoeba · dịch máy",
-    "id": "163975",
-    "author": "",
-    "vi": "Nhà tôi là một ngôi nhà không có tiền thế chấp."
+    "ja": "住宅ローンの支払いが終わった。",
+    "vi": "Tôi đã trả hết khoản vay mua nhà.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t137": {
     "ja": "ここではペットを飼ってはいけない決まりがある。",
@@ -1187,24 +1171,24 @@ window.TANGO_EXAMPLES = {
   },
   "x137-1": {
     "ja": "ＧＰＬのルールに従い頒布可能です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76946",
     "author": "",
-    "vi": "Có thể được phân phát theo lệnh của máy bay."
+    "vi": "Có thể phân phối theo quy định của giấy phép GPL."
   },
   "t138": {
     "ja": "一戸建より共同住宅に住む世帯の増加率の方が高い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74258",
     "author": "fcbond",
-    "vi": "Tỷ lệ gia tăng trong gia đình cao hơn so với từng căn nhà."
+    "vi": "Tốc độ tăng số hộ sống trong chung cư cao hơn số hộ sống trong nhà riêng."
   },
   "x138-1": {
     "ja": "森の近くに一軒家がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145087",
     "author": "",
-    "vi": "Có một ngôi nhà gỗ gần khu rừng."
+    "vi": "Có một ngôi nhà riêng gần khu rừng."
   },
   "t139": {
     "ja": "日本でマイホームを買うのが夢だ。",
@@ -1221,14 +1205,14 @@ window.TANGO_EXAMPLES = {
   "x140-1": {
     "ja": "我が町には美しい公園がある。",
     "vi": "Thành phố của tôi có một công viên đẹp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x140-2": {
     "ja": "我が国の若年層は政治に無関心だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "186422",
     "author": "huizi99",
-    "vi": "Giới trẻ của đất nước chúng ta thờ ơ với chính trị."
+    "vi": "Giới trẻ nước tôi thiếu quan tâm đến chính trị."
   },
   "t141": {
     "ja": "実家は家屋は大きくないが、庭がとても広い。",
@@ -1250,31 +1234,29 @@ window.TANGO_EXAMPLES = {
   },
   "t144": {
     "ja": "物置に鍵をかけるのを忘れちゃった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83740",
     "author": "mookeee",
-    "vi": "Tôi quên khóa phòng kho."
+    "vi": "Tôi quên khóa nhà kho mất rồi."
   },
   "t145": {
-    "ja": "私たちはこの店と１６年間取り引きをしている。",
-    "source": "Tatoeba · dịch máy",
-    "id": "166532",
-    "author": "",
-    "vi": "Chúng ta đã làm việc với cửa hàng này 16 năm rồi."
+    "ja": "この部屋は間取りがいい。",
+    "vi": "Căn phòng này có cách bố trí hợp lý.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t146": {
     "ja": "光の波は空間や様々な種類の物質の中を通って進む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "174084",
     "author": "",
-    "vi": "Sóng ánh sáng đi qua không gian và nhiều loại vật liệu khác nhau."
+    "vi": "Sóng ánh sáng truyền qua không gian và nhiều loại vật chất."
   },
   "t147": {
     "ja": "彼は店の奥の暗い隅に姿を消した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101916",
     "author": "",
-    "vi": "Ông biến mất vào một góc tối ở phía sau cửa hàng."
+    "vi": "Anh ấy khuất bóng ở góc tối phía sâu trong cửa hàng."
   },
   "t148": {
     "ja": "そのドアは手前に引いてください。",
@@ -1284,24 +1266,24 @@ window.TANGO_EXAMPLES = {
   },
   "t149": {
     "ja": "その家は南向きである。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "212058",
     "author": "",
-    "vi": "Ngôi nhà có một khía cạnh ở phía nam."
+    "vi": "Ngôi nhà đó hướng về phía nam."
   },
   "x149-1": {
     "ja": "北向きの部屋は日当たりが悪い。",
     "vi": "Phòng hướng Bắc ít có ánh nắng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x149-2": {
     "ja": "西向きの窓から夕日が見える。",
     "vi": "Có thể thấy hoàng hôn từ cửa sổ hướng Tây.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x149-3": {
     "ja": "私の部屋は東向きです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "162726",
     "author": "tommy__san",
     "vi": "Phòng của tôi hướng về phía đông."
@@ -1326,10 +1308,10 @@ window.TANGO_EXAMPLES = {
   },
   "t153": {
     "ja": "停止標識を無視しませんでしたか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125548",
     "author": "",
-    "vi": "Không phải anh đã bỏ qua một dấu hiệu dừng lại sao?"
+    "vi": "Có phải bạn đã phớt lờ biển báo dừng xe không?"
   },
   "t154": {
     "ja": "上の部屋で大きな物音がする。",
@@ -1346,12 +1328,12 @@ window.TANGO_EXAMPLES = {
   "x155-1": {
     "ja": "入口に防犯カメラを設置した。",
     "vi": "Người ta lắp camera an ninh ở lối vào.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x155-2": {
     "ja": "子供に防犯ベルを持たせる。",
     "vi": "Cho trẻ mang theo chuông báo động chống tội phạm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t156": {
     "ja": "同じアパートに犯人が住んでいたなんて、ぞっとする。",
@@ -1361,118 +1343,118 @@ window.TANGO_EXAMPLES = {
   },
   "t157": {
     "ja": "５００人の警官が厳重な警備態勢に置かれた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "235186",
     "author": "e4zh1nmcz",
-    "vi": "500 cảnh sát được bố trí trong tình trạng an ninh nghiêm ngặt."
+    "vi": "Năm trăm cảnh sát được bố trí trong tình trạng an ninh nghiêm ngặt."
   },
   "x157-1": {
     "ja": "父は警備会社で働いている。",
     "vi": "Bố tôi làm việc tại một công ty bảo vệ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x157-2": {
     "ja": "その警備員は一晩中勤務だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "211177",
     "author": "",
-    "vi": "Người bảo vệ trực suốt đêm."
+    "vi": "Nhân viên bảo vệ đó làm việc suốt đêm."
   },
   "t158": {
     "ja": "私の家の前にビルが新築中です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "164003",
     "author": "",
-    "vi": "Một tòa nhà mới đang được xây dựng trước nhà tôi."
+    "vi": "Một tòa nhà mới đang được xây trước nhà tôi."
   },
   "x158-1": {
     "ja": "物件の築年数を確認した。",
     "vi": "Tôi kiểm tra số năm kể từ khi căn nhà được xây dựng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t159": {
     "ja": "僕は収入を越えた生活をしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81859",
     "author": "",
-    "vi": "Tôi sống trên phương tiện của mình."
+    "vi": "Tôi sống vượt quá mức thu nhập của mình."
   },
   "x159-1": {
     "ja": "政府の支出は少し放漫に流れている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "143149",
     "author": "",
-    "vi": "Tiền chi tiêu của chính phủ đang vượt quá tầm tay."
+    "vi": "Chi tiêu của chính phủ có phần lãng phí."
   },
   "x159-2": {
     "ja": "ここからあがる所得は無税である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224803",
     "author": "",
-    "vi": "Thu nhập từ nguồn này là miễn thuế."
+    "vi": "Thu nhập phát sinh từ đây được miễn thuế."
   },
   "x159-3": {
     "ja": "年収は１５００万円に近いと思う。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121805",
     "author": "",
-    "vi": "Thu nhập hàng năm của tôi xấp xỉ 15 triệu yên."
+    "vi": "Tôi nghĩ thu nhập hằng năm gần 15 triệu yên."
   },
   "t160": {
     "ja": "彼がそういうのはごく普通の事だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "120956",
     "author": "",
-    "vi": "Ông ấy nói vậy là khá thông thường."
+    "vi": "Việc anh ấy nói như vậy là rất bình thường."
   },
   "t161": {
     "ja": "そこにいたのはせいぜい５０人だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213700",
     "author": "",
-    "vi": "Ở đó chỉ có 50 người."
+    "vi": "Ở đó nhiều lắm cũng chỉ có 50 người."
   },
   "t162": {
     "ja": "車を持っていることは相当な出費だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148954",
     "author": "",
-    "vi": "Giữ một chiếc xe hơi là một khoản phí đáng kể."
+    "vi": "Việc sở hữu ô tô tốn khá nhiều chi phí."
   },
   "x162-1": {
     "ja": "その事業の経費は１億円にのぼる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "209993",
     "author": "",
-    "vi": "Tổng chi phí cho dự án là 100 triệu yên."
+    "vi": "Chi phí dự án đó lên tới 100 triệu yên."
   },
   "t163": {
     "ja": "彼はどうにか赤字を出さずにすんだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111708",
     "author": "",
-    "vi": "Anh ta đã xoay sở để kiếm sống bằng cả hai."
+    "vi": "Anh ấy xoay xở để không bị thua lỗ."
   },
   "t164": {
     "ja": "彼は農園を売って大金をにぎった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101326",
     "author": "",
-    "vi": "Ông nhận ra một số tiền lớn nhờ việc bán đồn điền."
+    "vi": "Anh ấy bán trang trại và thu được một khoản tiền lớn."
   },
   "t165": {
     "ja": "新しい税金がワインにかせられた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145362",
     "author": "",
-    "vi": "Một thuế mới được áp đặt trên rượu."
+    "vi": "Một loại thuế mới được áp lên rượu vang."
   },
   "x165-1": {
     "ja": "それは、税込みの値段ですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205599",
     "author": "mookeee",
-    "vi": "Có phải giá đó bao gồm thuế không?"
+    "vi": "Đó có phải là giá đã bao gồm thuế không?"
   },
   "t166": {
     "ja": "私は税金を、きちんと納めている。",
@@ -1482,17 +1464,17 @@ window.TANGO_EXAMPLES = {
   },
   "t167": {
     "ja": "この本は中に４０枚の写真を含む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "219574",
     "author": "",
-    "vi": "Cuốn sách này chứa 40 bức ảnh."
+    "vi": "Cuốn sách này có 40 bức ảnh."
   },
   "x167-1": {
     "ja": "私も含めて全員、バスに乗った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "152195",
     "author": "",
-    "vi": "Tất cả chúng tôi, kể cả tôi, đều lái xe buýt."
+    "vi": "Tất cả mọi người, kể cả tôi, đều đã lên xe buýt."
   },
   "t168": {
     "ja": "日本の公共料金は私の国よりずっと高い。",
@@ -1502,17 +1484,17 @@ window.TANGO_EXAMPLES = {
   },
   "t169": {
     "ja": "彼はそのお金を口座に払い込んだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113215",
     "author": "",
-    "vi": "Hắn đã trả tiền vào tài khoản của hắn."
+    "vi": "Anh ấy đã nộp số tiền đó vào tài khoản."
   },
   "x169-1": {
     "ja": "４５０ドル、私の口座に振り込んでください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "235234",
     "author": "e4zh1nmcz",
-    "vi": "Làm ơn chuyển 450 đô cho tài khoản của tôi."
+    "vi": "Vui lòng chuyển 450 đô la vào tài khoản của tôi."
   },
   "t170": {
     "ja": "光熱費は銀行の引き落としにしている。",
@@ -1523,19 +1505,19 @@ window.TANGO_EXAMPLES = {
   "x170-1": {
     "ja": "電気代は口座から引き落とされる。",
     "vi": "Tiền điện được tự động trừ từ tài khoản.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t171": {
     "ja": "それには手数料がかかりますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205656",
     "author": "bunbuku",
-    "vi": "Có phí dịch vụ cho việc đó không?"
+    "vi": "Việc đó có mất phí dịch vụ không?"
   },
   "t172": {
     "ja": "この口座ではお金の出し入れが自由だ。",
     "vi": "Có thể gửi và rút tiền tự do từ tài khoản này.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t173": {
     "ja": "一人暮らしの自炊は高くつくこともある。",
@@ -1546,7 +1528,7 @@ window.TANGO_EXAMPLES = {
   "x173-1": {
     "ja": "自分で料理すれば安く済む。",
     "vi": "Tự nấu ăn sẽ tiết kiệm chi phí.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t174": {
     "ja": "ときどき銀行の残高をチェックする。",
@@ -1562,10 +1544,10 @@ window.TANGO_EXAMPLES = {
   },
   "t176": {
     "ja": "警察官はその少女に、いなくなった犬の大まかな絵を描くように求めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "176079",
     "author": "",
-    "vi": "Cảnh sát yêu cầu cô gái phác thảo một con chó bị mất của mình."
+    "vi": "Cảnh sát yêu cầu cô bé phác họa sơ qua con chó đã mất tích."
   },
   "t177": {
     "ja": "給料から生活費を差し引くと、貯金はできない。",
@@ -1582,7 +1564,7 @@ window.TANGO_EXAMPLES = {
   "x178-1": {
     "ja": "毎日少しずつ努力している。",
     "vi": "Tôi cố gắng từng chút mỗi ngày.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t179": {
     "ja": "友達に飲み会の勘定を立て替えてもらった。",
@@ -1592,43 +1574,43 @@ window.TANGO_EXAMPLES = {
   },
   "t180": {
     "ja": "彼女の援助無しでもやっていける。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94620",
     "author": "",
-    "vi": "Tôi có thể bỏ qua với sự giúp đỡ của cô ấy."
+    "vi": "Tôi vẫn có thể xoay xở dù không có sự giúp đỡ của cô ấy."
   },
   "t181": {
     "ja": "彼は返済能力がないと宣告された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "100129",
     "author": "",
-    "vi": "Anh ta được tuyên bố là không kiềm chế."
+    "vi": "Anh ấy bị tuyên bố không có khả năng trả nợ."
   },
   "t182": {
     "ja": "卸売物価は基本的に安定している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "188339",
     "author": "bunbuku",
-    "vi": "Toàn bộ giá cả về cơ bản là bằng phẳng."
+    "vi": "Giá bán buôn về cơ bản ổn định."
   },
   "x182-1": {
     "ja": "この椅子は安定感がある。",
     "vi": "Chiếc ghế này tạo cảm giác vững chắc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x182-2": {
     "ja": "4月の天気は不安定です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11643167",
     "author": "small_snow",
-    "vi": "Thời tiết vào tháng 4 không ổn định."
+    "vi": "Thời tiết tháng Tư thất thường."
   },
   "t183": {
     "ja": "本当に好き嫌いが激しいんだから。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81528",
     "author": "bunbuku",
-    "vi": "Anh có quá nhiều sở thích và không thích."
+    "vi": "Thật là kén chọn quá đi!"
   },
   "t184": {
     "ja": "私の好物は肉料理と甘い物だ。",
@@ -1638,7 +1620,7 @@ window.TANGO_EXAMPLES = {
   },
   "x184-1": {
     "ja": "ピザは私の大好物です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197606",
     "author": "bunbuku",
     "vi": "Pizza là món tôi thích nhất."
@@ -1652,7 +1634,7 @@ window.TANGO_EXAMPLES = {
   "t186": {
     "ja": "この説明では物足りない。",
     "vi": "Lời giải thích này vẫn chưa đủ thỏa đáng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t187": {
     "ja": "この店の料理は、とてもボリュームがある。",
@@ -1662,29 +1644,29 @@ window.TANGO_EXAMPLES = {
   },
   "t188": {
     "ja": "私はただパンを一口食べただけだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "159580",
     "author": "bunbuku",
-    "vi": "Tôi chỉ cắn một miếng bánh mì."
+    "vi": "Tôi chỉ ăn một miếng bánh mì mà thôi."
   },
   "t189": {
-    "ja": "リンゴを一口噛じった。",
+    "ja": "リンゴを一口かじった。",
     "vi": "Tôi cắn một miếng táo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t190": {
     "ja": "母にひと月に一度手紙を書きます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83132",
     "author": "",
     "vi": "Tôi viết thư cho mẹ mỗi tháng một lần."
   },
   "x190-1": {
     "ja": "ひとたび躊躇したら、君はおしまいだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197499",
     "author": "",
-    "vi": "Một khi bạn do dự, bạn sẽ lạc lối."
+    "vi": "Một khi chần chừ thì bạn sẽ thất bại."
   },
   "t191": {
     "ja": "こんなにうまいラーメンは食べたことがない。",
@@ -1694,24 +1676,20 @@ window.TANGO_EXAMPLES = {
   },
   "t192": {
     "ja": "冷たいおでんも、なかなかいけるね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1033720",
     "author": "bunbuku",
-    "vi": "Ngay cả băng giá cũng khá tốt."
+    "vi": "Oden ăn nguội cũng khá ngon đấy nhỉ."
   },
   "t193": {
-    "ja": "彼は妻の無駄遣いに渋い顔をする。",
-    "source": "Tatoeba · dịch máy",
-    "id": "106888",
-    "author": "bunbuku",
-    "vi": "Hắn cau mày về việc vợ hắn đang lãng phí tiền."
+    "ja": "このお茶は少し渋い。",
+    "vi": "Loại trà này hơi chát.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t194": {
-    "ja": "くどいよ君の質問は、もううるさい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "225648",
-    "author": "",
-    "vi": "Đừng làm phiền tôi với những câu hỏi khó chịu của anh nữa!"
+    "ja": "この料理は味がくどくて、たくさん食べられない。",
+    "vi": "Món này có vị quá đậm ngấy nên tôi không ăn được nhiều.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t195": {
     "ja": "昼ご飯はファミレスで食べた。",
@@ -1722,7 +1700,7 @@ window.TANGO_EXAMPLES = {
   "x195-1": {
     "ja": "家族でファミリーレストランに行った。",
     "vi": "Cả gia đình đến nhà hàng bình dân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t196": {
     "ja": "彼にフランス料理のフルコースを、ごちそうしてもらった。",
@@ -1732,10 +1710,10 @@ window.TANGO_EXAMPLES = {
   },
   "t197": {
     "ja": "あなたのオーダーをチェックしろ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "233631",
     "author": "",
-    "vi": "Kiểm tra đồ của anh đi."
+    "vi": "Hãy kiểm tra đơn đặt hàng của bạn."
   },
   "t198": {
     "ja": "料理がなかなか来ないので、催促した。",
@@ -1752,21 +1730,21 @@ window.TANGO_EXAMPLES = {
   "x199-1": {
     "ja": "食事が終わって勘定を頼んだ。",
     "vi": "Ăn xong, tôi yêu cầu tính tiền.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t200": {
     "ja": "朝食はバイキング形式だって。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126198",
     "author": "small_snow",
-    "vi": "Bữa sáng là một bữa tiệc nướng."
+    "vi": "Nghe nói bữa sáng phục vụ theo kiểu buffet."
   },
   "x200-1": {
     "ja": "ビュッフェの内容を見せていただけますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197917",
     "author": "",
-    "vi": "Anh có thể cho tôi xem anh phục vụ gì trong bữa tiệc được không?"
+    "vi": "Cho tôi xem thực đơn buffet được không?"
   },
   "t201": {
     "ja": "ビュッフェでトレイの上に食べたいものを載せた。",
@@ -1775,18 +1753,16 @@ window.TANGO_EXAMPLES = {
     "page": 47
   },
   "t202": {
-    "ja": "彼は将来国家の棟梁たるべき器だ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "75109",
-    "author": "fcbond",
-    "vi": "Hắn có khả năng trở thành lãnh đạo tương lai của đất nước."
+    "ja": "料理をきれいな器に盛りつける。",
+    "vi": "Bày món ăn vào bát đĩa đẹp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t203": {
     "ja": "用紙は３枚重ねて出してください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78860",
     "author": "mookeee",
-    "vi": "Đưa ba tờ giấy cho nhau."
+    "vi": "Vui lòng xếp chồng ba tờ giấy rồi nộp."
   },
   "t204": {
     "ja": "パーティーの会場にずらりとごちそうが並んだ。",
@@ -1797,7 +1773,7 @@ window.TANGO_EXAMPLES = {
   "x204-1": {
     "ja": "店の前に人がずらっと並んでいる。",
     "vi": "Mọi người xếp hàng dài trước cửa hàng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t205": {
     "ja": "日本人の主食は米だ。",
@@ -1807,36 +1783,34 @@ window.TANGO_EXAMPLES = {
   },
   "t206": {
     "ja": "日本ではしばしば魚を生で食べる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "122796",
     "author": "arnab",
-    "vi": "Chúng tôi thường ăn cá sống ở Nhật Bản."
+    "vi": "Ở Nhật người ta thường ăn cá sống."
   },
   "x206-1": {
     "ja": "暑い日の生ビールの味はまた格別だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147467",
     "author": "bunbuku",
-    "vi": "Nước uống có vị đặc biệt ngon vào một ngày nóng."
+    "vi": "Bia tươi vào ngày nóng có hương vị đặc biệt."
   },
   "x206-2": {
     "ja": "彼女は好んで新鮮な生野菜を食べます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90153",
     "author": "",
-    "vi": "Cô ấy thích ăn rau tươi."
+    "vi": "Cô ấy thích ăn rau sống tươi."
   },
   "t207": {
-    "ja": "彼は生物の試験でカンニングした。",
-    "source": "Tatoeba · dịch máy",
-    "id": "103190",
-    "author": "",
-    "vi": "Anh ta đã gian lận trong kỳ thi sinh học."
+    "ja": "生物は冷蔵庫に入れてください。",
+    "vi": "Hãy cho đồ ăn tươi sống vào tủ lạnh.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x207-1": {
     "ja": "なま物は早めに食べてください。",
     "vi": "Hãy ăn thực phẩm tươi sống sớm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t208": {
     "ja": "私の特製ケーキで彼の誕生日を祝う。",
@@ -1845,65 +1819,63 @@ window.TANGO_EXAMPLES = {
     "page": 48
   },
   "t209": {
-    "ja": "私の車はとてもお粗末な物です。",
-    "source": "Tatoeba · dịch máy",
-    "id": "163431",
-    "author": "",
-    "vi": "Của tôi là một lời xin lỗi cho một chiếc xe."
+    "ja": "粗末な食事でも、家族と食べればおいしい。",
+    "vi": "Dù bữa ăn đơn sơ, ăn cùng gia đình vẫn ngon.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t210": {
     "ja": "私はその品物を半額で購入した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "159896",
     "author": "",
-    "vi": "Tôi mua hàng với nửa giá."
+    "vi": "Tôi mua món đồ đó với nửa giá."
   },
   "x210-1": {
     "ja": "販売用に装飾品が棚に広げられた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121188",
     "author": "",
-    "vi": "Các phụ kiện được đặt trên kệ để bán."
+    "vi": "Hàng trang trí được bày trên kệ để bán."
   },
   "t211": {
     "ja": "この時計は本当にお買い得です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "221583",
     "author": "mookeee",
-    "vi": "Cái đồng hồ này là một món hời."
+    "vi": "Chiếc đồng hồ này thực sự đáng mua."
   },
   "t212": {
     "ja": "休日に着る手頃な着物を今選んでいるところです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "182629",
     "author": "",
-    "vi": "Tôi chỉ đang sắp xếp vài bộ quần áo thích hợp để đi nghỉ hè."
+    "vi": "Tôi đang chọn bộ quần áo vừa phải để mặc ngày nghỉ."
   },
   "t213": {
     "ja": "どのくらいなら値引きできますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "200426",
     "author": "bunbuku",
-    "vi": "Anh có thể giảm giá bao nhiêu?"
+    "vi": "Có thể giảm giá đến mức nào?"
   },
   "x213-1": {
     "ja": "店員に少しまけてもらった。",
     "vi": "Tôi được nhân viên giảm giá một chút.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t214": {
     "ja": "この商品にはおまけが付く。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "221187",
     "author": "",
-    "vi": "Bài này đưa ra sự ban cho miễn phí."
+    "vi": "Sản phẩm này có kèm quà tặng."
   },
   "t215": {
     "ja": "返品した品物の代金を私の口座に振り込んで下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83339",
     "author": "",
-    "vi": "Xin hãy ghi lại tài khoản của tôi về món đồ đã trả lại."
+    "vi": "Vui lòng chuyển tiền món hàng đã trả lại vào tài khoản của tôi."
   },
   "t216": {
     "ja": "商品の代金は返金してもらえたが、手数料を取られた。",
@@ -1925,31 +1897,29 @@ window.TANGO_EXAMPLES = {
   },
   "x218-1": {
     "ja": "安価な簡易住宅を提供します。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74260",
     "author": "fcbond",
-    "vi": "Chúng tôi cung cấp những ngôi nhà có giá rẻ trước hôn lễ."
+    "vi": "Chúng tôi cung cấp nhà ở đơn giản với giá rẻ."
   },
   "t219": {
     "ja": "彼は彼女にかなりの金額を与えた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101044",
     "author": "",
-    "vi": "Hắn cho cô ấy một số tiền đáng kể."
+    "vi": "Anh ấy đã đưa cho cô ấy một khoản tiền khá lớn."
   },
   "t220": {
-    "ja": "精液は瓶詰めにする価値はあるよ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "76703",
-    "author": "mookeee",
-    "vi": "Semen đáng giá lắm."
+    "ja": "この本は読む価値がある。",
+    "vi": "Cuốn sách này đáng đọc.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t221": {
     "ja": "品質証明書を添付してください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85226",
     "author": "",
-    "vi": "Hãy đính kèm một chứng nhận chất lượng."
+    "vi": "Vui lòng đính kèm giấy chứng nhận chất lượng."
   },
   "t222": {
     "ja": "この価格には消費税が入っていますか。",
@@ -1960,19 +1930,19 @@ window.TANGO_EXAMPLES = {
   "t223": {
     "ja": "古い時計をオークションで買った。",
     "vi": "Tôi mua chiếc đồng hồ cũ tại buổi đấu giá.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t224": {
     "ja": "この地方の名物料理がありますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "220579",
     "author": "",
-    "vi": "Anh có đĩa vùng nào không?"
+    "vi": "Ở đây có món đặc sản địa phương nào không?"
   },
   "x224-1": {
     "ja": "この地域の特産品はお茶だ。",
     "vi": "Đặc sản của vùng này là trà.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t225": {
     "ja": "一年に数回、北海道のお菓子を取り寄せている。",
@@ -1982,24 +1952,24 @@ window.TANGO_EXAMPLES = {
   },
   "x225-1": {
     "ja": "お取り寄せいたしましょうか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "227085",
     "author": "bunbuku",
-    "vi": "Anh có muốn tôi đặt không?"
+    "vi": "Anh/chị có muốn chúng tôi đặt hàng từ nơi khác về không?"
   },
   "t226": {
     "ja": "電気をいい加減に扱うのは危険だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124845",
     "author": "",
-    "vi": "Thật nguy hiểm khi đi lung tung với điện."
+    "vi": "Sử dụng điện một cách bất cẩn rất nguy hiểm."
   },
   "x226-1": {
     "ja": "小包は隣の窓口で取り扱っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "146881",
     "author": "",
-    "vi": "Những chiếc xe tải được xử lý ở cửa sổ kế tiếp."
+    "vi": "Bưu kiện được xử lý tại quầy bên cạnh."
   },
   "t227": {
     "ja": "そろそろ車を買い換えようと考えている。",
@@ -2009,29 +1979,29 @@ window.TANGO_EXAMPLES = {
   },
   "x227-1": {
     "ja": "もう電子レンジは買い換えてもいい頃です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "194018",
     "author": "small_snow",
-    "vi": "Đã đến lúc chúng ta mua một cái lò vi sóng mới."
+    "vi": "Đã đến lúc có thể đổi lò vi sóng mới rồi."
   },
   "t228": {
     "ja": "東京で新型の車が売り出された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124267",
     "author": "",
-    "vi": "Họ bắt đầu bán một loại xe mới ở Tokyo."
+    "vi": "Một mẫu xe mới được tung ra thị trường Tokyo."
   },
   "x228-1": {
     "ja": "新製品は来月発売される。",
     "vi": "Sản phẩm mới sẽ được bán vào tháng tới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t229": {
     "ja": "先生はチラシを配布した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141681",
     "author": "",
-    "vi": "Thầy giáo phân phát tờ rơi."
+    "vi": "Giáo viên đã phát tờ rơi."
   },
   "t230": {
     "ja": "支払いのときに、この券を切り取って出すと安くなる。",
@@ -2040,30 +2010,28 @@ window.TANGO_EXAMPLES = {
     "page": 52
   },
   "t231": {
-    "ja": "このバックパックは彼のものですか。",
-    "source": "Tatoeba · dịch máy",
-    "id": "223327",
-    "author": "",
-    "vi": "Cái ba lô này có phải của hắn không?"
+    "ja": "牛乳を一パック買った。",
+    "vi": "Tôi mua một hộp sữa.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t232": {
     "ja": "食品包装は腐敗を減らす。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145773",
     "author": "",
-    "vi": "Gói thực phẩm làm giảm sự hư hỏng."
+    "vi": "Đóng gói thực phẩm giúp hạn chế hư hỏng."
   },
   "t233": {
     "ja": "彼女が作ったケーキを試食した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95412",
     "author": "",
-    "vi": "Tôi đã nếm thử cái bánh cô ấy nấu."
+    "vi": "Tôi nếm thử chiếc bánh cô ấy làm."
   },
   "x233-1": {
     "ja": "店で新しいお茶を試飲した。",
     "vi": "Tôi uống thử loại trà mới tại cửa hàng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t234": {
     "ja": "スカートは試着して買わないと心配だ。",
@@ -2073,36 +2041,36 @@ window.TANGO_EXAMPLES = {
   },
   "x234-1": {
     "ja": "試着室にご案内いたします。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "151005",
     "author": "",
-    "vi": "Hãy theo tôi đến một phòng phù hợp."
+    "vi": "Tôi xin dẫn anh/chị đến phòng thử đồ."
   },
   "t235": {
     "ja": "彼らは１時間３マイルの割合で歩いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98294",
     "author": "",
-    "vi": "Họ đi bộ với tốc độ 3 dặm 1 giờ."
+    "vi": "Họ đi bộ với tốc độ ba dặm một giờ."
   },
   "x235-1": {
     "ja": "今日はわりあいに暖かい。",
     "vi": "Hôm nay tương đối ấm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t236": {
     "ja": "祭日が日曜にダブると月曜が休みになる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170291",
     "author": "bunbuku",
-    "vi": "Khi một ngày lễ diễn ra vào Chủ Nhật, chúng tôi có thêm một kỳ nghỉ vào thứ hai."
+    "vi": "Khi ngày lễ trùng vào chủ nhật thì thứ Hai được nghỉ."
   },
   "t237": {
     "ja": "私はケイコに他人を利用するのはよすように言った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "161104",
     "author": "",
-    "vi": "Tôi đã khuyến khích chị đừng lợi dụng người khác vì lợi ích của chị."
+    "vi": "Tôi bảo Keiko đừng lợi dụng người khác nữa."
   },
   "t238": {
     "ja": "あの店は広くないが、わりと商品が充実している。",
@@ -2118,17 +2086,17 @@ window.TANGO_EXAMPLES = {
   },
   "t240": {
     "ja": "２粒の涙が彼女のほおを流れ落ちた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "235388",
     "author": "e4zh1nmcz",
-    "vi": "Hai giọt nước mắt rơi xuống má cô ấy."
+    "vi": "Hai giọt nước mắt lăn xuống má cô ấy."
   },
   "t241": {
     "ja": "どこでもスペースのある所にそれを置きなさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "200981",
     "author": "",
-    "vi": "Đặt nó ở bất cứ đâu có chỗ trống."
+    "vi": "Hãy đặt nó ở bất cứ chỗ nào còn khoảng trống."
   },
   "t242": {
     "ja": "実家を出て、現在は一人暮らしです。",
@@ -2138,10 +2106,10 @@ window.TANGO_EXAMPLES = {
   },
   "t243": {
     "ja": "老人は過去を振り返りがちである。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77279",
     "author": "mookeee",
-    "vi": "Người già có khuynh hướng nhìn lại quá khứ."
+    "vi": "Người già thường hay nhìn lại quá khứ."
   },
   "t244": {
     "ja": "長い年月をかけて、この木はこんなに成長した。",
@@ -2151,10 +2119,10 @@ window.TANGO_EXAMPLES = {
   },
   "t245": {
     "ja": "その二つの事件の間には何年もの月日が経っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207387",
     "author": "",
-    "vi": "Nhiều năm trôi qua giữa hai sự kiện."
+    "vi": "Nhiều năm đã trôi qua giữa hai sự kiện đó."
   },
   "t246": {
     "ja": "忘年会の日時はメールでお知らせします。",
@@ -2164,24 +2132,24 @@ window.TANGO_EXAMPLES = {
   },
   "x246-1": {
     "ja": "彼は１日ごとに日程を変える。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "115229",
     "author": "",
-    "vi": "Ông thay đổi thời gian biểu mỗi ngày."
+    "vi": "Anh ấy thay đổi lịch trình mỗi ngày."
   },
   "t247": {
     "ja": "今日は暖房器具を使っていません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76137",
     "author": "mookeee",
-    "vi": "Hôm nay tôi không dùng máy sưởi nhà."
+    "vi": "Hôm nay tôi không sử dụng thiết bị sưởi."
   },
   "t248": {
     "ja": "彼女は１９５０年代の生まれです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "93627",
     "author": "bunbuku",
-    "vi": "Bà sinh vào những năm 1950."
+    "vi": "Cô ấy sinh vào thập niên 1950."
   },
   "t249": {
     "ja": "年間の訪日観光客が急に増えた。",
@@ -2202,11 +2170,9 @@ window.TANGO_EXAMPLES = {
     "page": 55
   },
   "t252": {
-    "ja": "会社が日中合弁で経営しています。",
-    "source": "Tatoeba · dịch máy",
-    "id": "76285",
-    "author": "",
-    "vi": "Công ty đang hoạt động dưới sự quản lý của người Nhật."
+    "ja": "日中は仕事で家にいない。",
+    "vi": "Ban ngày tôi đi làm nên không có nhà.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t253": {
     "ja": "この辺りで夜間の一人歩きは危険だ。",
@@ -2222,24 +2188,24 @@ window.TANGO_EXAMPLES = {
   },
   "t255": {
     "ja": "父は先ほど帰宅したところです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84426",
     "author": "bunbuku",
-    "vi": "Cha tôi vừa về nhà."
+    "vi": "Bố tôi vừa về đến nhà lúc nãy."
   },
   "x255-1": {
     "ja": "後ほど、またお電話いただけますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "174313",
     "author": "bunbuku",
-    "vi": "Anh có thể gọi lại cho ông ấy sau được không?"
+    "vi": "Anh/chị có thể gọi lại cho tôi sau được không?"
   },
   "t256": {
     "ja": "彼の秘密は近々あばかれるだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116309",
     "author": "",
-    "vi": "Bí mật của hắn sẽ được tiết lộ sớm thôi."
+    "vi": "Bí mật của anh ấy sẽ sớm bị phơi bày."
   },
   "t257": {
     "ja": "詳しいことは後日決めましょう。",
@@ -2261,14 +2227,14 @@ window.TANGO_EXAMPLES = {
   },
   "t260": {
     "ja": "今後気をつけなくてはなりません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172420",
     "author": "",
-    "vi": "Từ giờ anh phải cẩn thận."
+    "vi": "Từ nay trở đi phải chú ý cẩn thận."
   },
   "t261": {
     "ja": "私はすでに宿題を終えてしまった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160505",
     "author": "",
     "vi": "Tôi đã làm xong bài tập về nhà rồi."
@@ -2281,10 +2247,10 @@ window.TANGO_EXAMPLES = {
   },
   "x262-1": {
     "ja": "事前に予約を取っておくべきだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150789",
     "author": "",
-    "vi": "Chúng ta nên đặt chỗ trước."
+    "vi": "Nên đặt chỗ trước."
   },
   "t263": {
     "ja": "従来のやり方を、そろそろ変えた方がいい。",
@@ -2295,24 +2261,24 @@ window.TANGO_EXAMPLES = {
   "t264": {
     "ja": "あくる朝、早く家を出た。",
     "vi": "Sáng hôm sau, tôi rời nhà sớm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x264-1": {
     "ja": "あくる日、彼から返事が来た。",
     "vi": "Ngày hôm sau, tôi nhận được câu trả lời của anh ấy.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t265": {
     "ja": "聞くは一時の恥、聞かぬは一生の恥。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83629",
     "author": "DanaDescalza",
-    "vi": "Không có gì là mất mát khi hỏi."
+    "vi": "Hỏi thì chỉ xấu hổ nhất thời, không hỏi thì xấu hổ cả đời."
   },
   "x265-1": {
     "ja": "いっとき雨がやんだ。",
     "vi": "Mưa tạnh trong chốc lát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t266": {
     "ja": "一生のお願いです。",
@@ -2322,47 +2288,47 @@ window.TANGO_EXAMPLES = {
   },
   "t267": {
     "ja": "人間の胸に希望は永遠にわき出る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144352",
     "author": "",
-    "vi": "Hy vọng chảy vào ngực con người mãi mãi."
+    "vi": "Hy vọng mãi mãi trào dâng trong lòng con người."
   },
   "x267-1": {
     "ja": "私はこの出来事を永久に忘れない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160858",
     "author": "",
-    "vi": "Tôi sẽ ghi nhớ sự cố này mãi mãi."
+    "vi": "Tôi sẽ không bao giờ quên sự kiện này."
   },
   "t268": {
     "ja": "登山者は夜明け前に目を覚ました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124599",
     "author": "",
-    "vi": "Những người leo núi thức dậy trước khi trời sáng."
+    "vi": "Những người leo núi thức dậy trước lúc bình minh."
   },
   "x268-1": {
     "ja": "明け方近くは、ぐっと冷え込む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80727",
     "author": "bunbuku",
-    "vi": "Trời sắp sáng rồi."
+    "vi": "Gần sáng, trời trở lạnh hẳn."
   },
   "t269": {
     "ja": "私は６時に起床することにしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "161904",
     "author": "",
-    "vi": "Tôi có thói quen thức dậy lúc 6 giờ."
+    "vi": "Tôi có thói quen thức dậy lúc sáu giờ."
   },
   "x269-1": {
     "ja": "毎晩十一時に就寝する。",
     "vi": "Tôi đi ngủ lúc 11 giờ mỗi tối.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t270": {
     "ja": "食後胃がもたれる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145872",
     "author": "",
     "vi": "Sau khi ăn, tôi cảm thấy đầy bụng, khó tiêu."
@@ -2370,7 +2336,7 @@ window.TANGO_EXAMPLES = {
   "t271": {
     "ja": "フレッシュな果物を買った。",
     "vi": "Tôi mua trái cây tươi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t272": {
     "ja": "朝ご飯は乳製品とサラダだ。",
@@ -2380,17 +2346,17 @@ window.TANGO_EXAMPLES = {
   },
   "t273": {
     "ja": "彼女は洗い物のたびに皿を割る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88229",
     "author": "",
-    "vi": "Mỗi lần rửa bát cô ấy lại đập bể dĩa."
+    "vi": "Mỗi lần rửa bát cô ấy lại làm vỡ một chiếc đĩa."
   },
   "t274": {
     "ja": "塩は一日もかかすことが出来ない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "188609",
     "author": "",
-    "vi": "Chúng ta không thể làm gì nếu không có muối dù chỉ một ngày."
+    "vi": "Không thể thiếu muối dù chỉ một ngày."
   },
   "t275": {
     "ja": "朝、新聞配達のバイトをしている。",
@@ -2400,10 +2366,10 @@ window.TANGO_EXAMPLES = {
   },
   "x275-1": {
     "ja": "彼は、新聞配達をしてお金をかせいだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "115465",
     "author": "",
-    "vi": "Anh ta kiếm tiền bằng cách giao báo."
+    "vi": "Anh ấy kiếm tiền bằng nghề giao báo."
   },
   "t276": {
     "ja": "ネットニュースの見出しをざっと見る。",
@@ -2426,33 +2392,33 @@ window.TANGO_EXAMPLES = {
   "t279": {
     "ja": "彼女はてきぱきと仕事を進める。",
     "vi": "Cô ấy xử lý công việc nhanh nhẹn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t280": {
     "ja": "休みの間に旅行した。",
     "vi": "Tôi đi du lịch trong kỳ nghỉ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t281": {
     "ja": "彼は南極周辺の地域を探検した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101556",
     "author": "",
-    "vi": "Anh ta đã thám hiểm vùng này quanh Nam Cực."
+    "vi": "Anh ấy thám hiểm khu vực quanh Nam Cực."
   },
   "t282": {
     "ja": "僕らの周囲で水はよどんでいた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81715",
     "author": "",
-    "vi": "Nước ở xung quanh chúng tôi đã chết."
+    "vi": "Nước quanh chúng tôi tù đọng."
   },
   "t283": {
     "ja": "電車はあと五分で到着の予定です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124790",
     "author": "KK_kaku_",
-    "vi": "Xe lửa sẽ đến đây trong 5 phút nữa."
+    "vi": "Dự kiến tàu điện sẽ đến sau năm phút nữa."
   },
   "t284": {
     "ja": "ごみを出しに行くと、いつも隣の人とすれ違う。",
@@ -2462,46 +2428,44 @@ window.TANGO_EXAMPLES = {
   },
   "t285": {
     "ja": "赤ん坊は歩く前にはう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "142162",
     "author": "",
-    "vi": "Trẻ con biết bò trước khi đi."
+    "vi": "Em bé biết bò trước khi biết đi."
   },
   "x285-1": {
     "ja": "赤ちゃんが床をはいはいしている。",
     "vi": "Em bé đang bò trên sàn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t286": {
     "ja": "庭に面した部屋に替えてください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125512",
     "author": "",
-    "vi": "Tôi muốn một căn phòng đối diện với khu vườn."
+    "vi": "Vui lòng đổi sang phòng nhìn ra vườn."
   },
   "x286-1": {
-    "ja": "新宿で電車を乗り換えるんだよ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "145263",
-    "author": "goodlearner",
-    "vi": "Anh phải đổi xe lửa ở Shinjuku."
+    "ja": "円をドルに換える。",
+    "vi": "Đổi tiền yên sang đô la.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t287": {
     "ja": "私の姉は毎週、髪を整えてもらう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "163536",
     "author": "",
-    "vi": "Em gái tôi làm tóc mỗi tuần."
+    "vi": "Tuần nào chị tôi cũng đi làm tóc."
   },
   "t288": {
     "ja": "忙しくてろくに食事もできなかった。",
     "vi": "Bận đến mức tôi không thể ăn uống tử tế.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x288-1": {
     "ja": "ろくな説明もないまま会議が終わった。",
     "vi": "Cuộc họp kết thúc mà chẳng có lời giải thích ra hồn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t289": {
     "ja": "日課を決めて、生活にめりはりをつけている。",
@@ -2511,31 +2475,31 @@ window.TANGO_EXAMPLES = {
   },
   "t290": {
     "ja": "おじいさんは、咳で何度も話を中断した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77291",
     "author": "arnab",
-    "vi": "Câu chuyện của ông già bị ho đánh dấu."
+    "vi": "Ông cụ nhiều lần ngắt quãng câu chuyện vì ho."
   },
   "t291": {
     "ja": "彼の生涯はほぼ１世紀にわたった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116705",
     "author": "",
-    "vi": "Cuộc sống của ông kéo dài gần một thế kỷ."
+    "vi": "Cuộc đời anh ấy kéo dài gần một thế kỷ."
   },
   "t292": {
     "ja": "ぶらぶら寄り道していこうよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197022",
     "author": "KK_kaku_",
-    "vi": "Hãy đi lang thang và xem nó đưa chúng ta tới đâu."
+    "vi": "Chúng ta cứ thong thả ghé qua vài nơi trên đường đi nhé."
   },
   "t293": {
     "ja": "彼は餓えたものに食物を供給した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109098",
     "author": "",
-    "vi": "Ngài cung cấp thức ăn cho những người đói."
+    "vi": "Anh ấy cung cấp thức ăn cho những người đói."
   },
   "t294": {
     "ja": "家に帰ったら、まず窓を開けて換気する。",
@@ -2544,23 +2508,21 @@ window.TANGO_EXAMPLES = {
     "page": 63
   },
   "t295": {
-    "ja": "いったん結婚したらおしまいだよ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "228877",
-    "author": "",
-    "vi": "Một khi anh đã kết hôn, anh sẽ tiêu đời."
+    "ja": "いったん決めたことは、最後までやり遂げる。",
+    "vi": "Một khi đã quyết định, tôi sẽ làm cho đến cùng.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t296": {
     "ja": "物干しに洗濯物を掛けた。",
     "vi": "Tôi treo đồ giặt lên chỗ phơi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t297": {
     "ja": "彼女は夕食後食卓の上を片付けた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86392",
     "author": "",
-    "vi": "Sau bữa ăn tối, cô ấy dọn bàn."
+    "vi": "Cô ấy dọn bàn ăn sau bữa tối."
   },
   "t298": {
     "ja": "食事を後回しにして、宿題を片付ける。",
@@ -2570,22 +2532,20 @@ window.TANGO_EXAMPLES = {
   },
   "t299": {
     "ja": "したがって生産費を削る必要がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "216172",
     "author": "",
-    "vi": "Vì thế, cần phải giảm bớt chi phí."
+    "vi": "Vì vậy cần phải cắt giảm chi phí sản xuất."
   },
   "t300": {
     "ja": "長年の夢をかなえたい。",
     "vi": "Tôi muốn thực hiện ước mơ lâu năm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x300-1": {
-    "ja": "たとえ彼が失敗してもかなうものか。",
-    "source": "Tatoeba · dịch máy",
-    "id": "77693",
-    "author": "",
-    "vi": "Nếu anh ta thất bại thì sao?"
+    "ja": "長年の夢がかなった。",
+    "vi": "Ước mơ nhiều năm của tôi đã trở thành hiện thực.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t301": {
     "ja": "エアコンの温度を調節する。",
@@ -2596,7 +2556,7 @@ window.TANGO_EXAMPLES = {
   "x301-1": {
     "ja": "自分の感情をコントロールする。",
     "vi": "Tôi kiểm soát cảm xúc của mình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t302": {
     "ja": "家に帰ったら、ゆったりした気分で過ごす。",
@@ -2606,24 +2566,24 @@ window.TANGO_EXAMPLES = {
   },
   "t303": {
     "ja": "商人は商品を売り買いする人だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147145",
     "author": "",
-    "vi": "Người buôn bán là người mua bán hàng hóa."
+    "vi": "Thương nhân là người mua bán hàng hóa."
   },
   "t304": {
     "ja": "突然私は妙案を思い浮かべた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123293",
     "author": "",
-    "vi": "Đột nhiên tôi nghĩ ra một ý tưởng vui vẻ."
+    "vi": "Bỗng nhiên tôi nghĩ ra một ý hay."
   },
   "x304-1": {
     "ja": "歯医者の遅刻の言い訳が思い浮かばないんだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150945",
     "author": "",
-    "vi": "Tôi không thể xin lỗi vì đến trễ nha sĩ được."
+    "vi": "Tôi không nghĩ ra được lý do để giải thích việc đến nha sĩ muộn."
   },
   "t305": {
     "ja": "テレビを見ながらつい独り言を言ってしまう。",
@@ -2639,22 +2599,22 @@ window.TANGO_EXAMPLES = {
   },
   "t307": {
     "ja": "我々は鼻でにおいをかぐ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "185554",
     "author": "",
-    "vi": "Chúng ta ngửi thấy mùi mũi."
+    "vi": "Chúng ta dùng mũi để ngửi mùi."
   },
   "t308": {
     "ja": "昨夜は寝つきが悪かった。",
     "vi": "Tối qua tôi khó ngủ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x308-1": {
     "ja": "いつも寝起きはいいです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11912832",
     "author": "small_snow",
-    "vi": "Tôi luôn thức dậy trong tâm trạng tốt."
+    "vi": "Tôi luôn tỉnh táo, thoải mái khi vừa ngủ dậy."
   },
   "t309": {
     "ja": "一人暮らしなので、いつも用心している。",
@@ -2664,17 +2624,17 @@ window.TANGO_EXAMPLES = {
   },
   "x309-1": {
     "ja": "なるほど彼は若いが、用心深い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "199035",
     "author": "",
-    "vi": "Thật người trẻ tuổi, nhưng khôn ngoan."
+    "vi": "Đúng là anh ấy còn trẻ nhưng rất thận trọng."
   },
   "t310": {
     "ja": "メッセージをもう一度読みなさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "194623",
     "author": "",
-    "vi": "Đọc thông điệp một lần nữa."
+    "vi": "Hãy đọc lại tin nhắn một lần nữa."
   },
   "t311": {
     "ja": "家事の中で炊事が一番好きだ。",
@@ -2685,7 +2645,7 @@ window.TANGO_EXAMPLES = {
   "t312": {
     "ja": "今日の献立を考える。",
     "vi": "Tôi lên thực đơn hôm nay.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t313": {
     "ja": "家族のリクエストで、メニューを決める。",
@@ -2701,10 +2661,10 @@ window.TANGO_EXAMPLES = {
   },
   "x314-1": {
     "ja": "流し台の中に汚れた食器がたくさんあります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1600199",
     "author": "jathonjet",
-    "vi": "Có rất nhiều đĩa bẩn trong bồn rửa."
+    "vi": "Trong bồn rửa có rất nhiều bát đĩa bẩn."
   },
   "t315": {
     "ja": "キャベツをちぎって、鍋に入れる。",
@@ -2720,17 +2680,17 @@ window.TANGO_EXAMPLES = {
   },
   "t317": {
     "ja": "タマネギはジャガイモよりはやく煮える。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "203276",
     "author": "small_snow",
-    "vi": "Cà chua nấu ăn nhanh hơn khoai tây."
+    "vi": "Hành tây chín nhanh hơn khoai tây khi luộc."
   },
   "t318": {
     "ja": "塩は味付けに使われる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "188605",
     "author": "",
-    "vi": "Muối được dùng để làm thức ăn."
+    "vi": "Muối được dùng để nêm gia vị."
   },
   "t319": {
     "ja": "味が少し濃いので、水で薄めた。",
@@ -2751,11 +2711,9 @@ window.TANGO_EXAMPLES = {
     "page": 67
   },
   "t322": {
-    "ja": "歳月は距離同様二重の魅力を添える。",
-    "source": "Tatoeba · dịch máy",
-    "id": "170306",
-    "author": "",
-    "vi": "Tuổi tác, như khoảng cách, cho phép một sự duyên dáng đôi."
+    "ja": "料理にレモンを添える。",
+    "vi": "Thêm một lát chanh vào món ăn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t323": {
     "ja": "パンに、いろいろな材料を挟む。",
@@ -2772,12 +2730,12 @@ window.TANGO_EXAMPLES = {
   "x324-1": {
     "ja": "スープの味加減を確かめる。",
     "vi": "Tôi kiểm tra độ đậm nhạt của súp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x324-2": {
     "ja": "塩加減に気をつけて料理する。",
     "vi": "Tôi chú ý lượng muối khi nấu ăn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t325": {
     "ja": "冷蔵庫に入れておいたゼリーが固まった。",
@@ -2787,17 +2745,17 @@ window.TANGO_EXAMPLES = {
   },
   "x325-1": {
     "ja": "基礎を固めることは大切です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "183530",
     "author": "tommy__san",
-    "vi": "Điều quan trọng là củng cố căn bản."
+    "vi": "Củng cố nền tảng là điều quan trọng."
   },
   "t326": {
     "ja": "彼は鉛筆をなめるくせがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109555",
     "author": "bunbuku",
-    "vi": "Hắn có thói quen mút bút chì."
+    "vi": "Anh ấy có thói quen liếm bút chì."
   },
   "t327": {
     "ja": "魚が焦げて、台所が臭い。",
@@ -2819,17 +2777,15 @@ window.TANGO_EXAMPLES = {
   },
   "t330": {
     "ja": "これらの容器は気密になっている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "217741",
     "author": "",
-    "vi": "Những thùng hàng này rất kín."
+    "vi": "Những vật chứa này được làm kín khí."
   },
   "x330-1": {
-    "ja": "眼窩とは、目をいれている骨のいれもののことです。",
-    "source": "Tatoeba · dịch máy",
-    "id": "74550",
-    "author": "fcbond",
-    "vi": "Cái hốc mắt là cái bình đựng xương mà mắt vừa vặn."
+    "ja": "小さな入れ物に薬を入れた。",
+    "vi": "Tôi cho thuốc vào một hộp nhỏ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t331": {
     "ja": "この缶詰は賞味期限が切れている。",
@@ -2840,77 +2796,77 @@ window.TANGO_EXAMPLES = {
   "x331-1": {
     "ja": "消費期限を確認してから食べる。",
     "vi": "Tôi kiểm tra hạn sử dụng trước khi ăn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t332": {
     "ja": "今日では、手作りの商品の値が高い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172017",
     "author": "",
-    "vi": "Ngày nay, hàng tự chế rất đắt tiền."
+    "vi": "Ngày nay, các sản phẩm làm thủ công có giá cao."
   },
   "x332-1": {
     "ja": "夕食は彼女のお手製だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79083",
     "author": "KK_kaku_",
-    "vi": "Cô ấy tự nấu bữa tối."
+    "vi": "Bữa tối do chính cô ấy tự làm."
   },
   "x332-2": {
     "ja": "君の手料理がきっと恋しくなると思うよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "178219",
     "author": "",
-    "vi": "Em sẽ nhớ món ăn của anh."
+    "vi": "Tôi chắc mình sẽ nhớ những món ăn bạn tự tay nấu."
   },
   "t333": {
     "ja": "彼女は誰を招いても厚くもてなす。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87962",
     "author": "",
-    "vi": "Bất cứ ai cô mời, cô rất hiếu khách."
+    "vi": "Cô ấy luôn tiếp đãi chu đáo bất cứ ai được mời đến."
   },
   "x333-1": {
     "ja": "心づくしのおもてなしを感謝します。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145602",
     "author": "",
-    "vi": "Cảm ơn rất nhiều vì lòng hiếu khách nồng nhiệt của anh."
+    "vi": "Xin cảm ơn sự tiếp đãi tận tình của anh/chị."
   },
   "t334": {
     "ja": "その秘密は直ぐにもれるだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207119",
     "author": "",
-    "vi": "Bí mật sẽ sớm lộ ra."
+    "vi": "Bí mật đó sẽ sớm bị lộ."
   },
   "x334-1": {
     "ja": "彼は秘密をもらすような人ではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "100740",
     "author": "tommy__san",
-    "vi": "Anh ta là người cuối cùng tiết lộ bí mật."
+    "vi": "Anh ấy không phải người sẽ tiết lộ bí mật."
   },
   "t335": {
     "ja": "ゴチャゴチャ文句を言いなさんな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224201",
     "author": "small_snow",
-    "vi": "Đừng làm ồn."
+    "vi": "Đừng lải nhải than phiền nữa."
   },
   "t336": {
     "ja": "彼女の髪は元の長さまで伸びた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94071",
     "author": "shishikyuu",
-    "vi": "Tóc cô ấy mọc trở lại."
+    "vi": "Tóc cô ấy đã dài trở lại như ban đầu."
   },
   "x336-1": {
     "ja": "彼らはもともと農業をやっていました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97610",
     "author": "arnab",
-    "vi": "Ban đầu họ là nông dân."
+    "vi": "Ban đầu họ làm nghề nông."
   },
   "t337": {
     "ja": "この掃除機は自動的に部屋をきれいにしてくれる。",
@@ -2920,10 +2876,10 @@ window.TANGO_EXAMPLES = {
   },
   "t338": {
     "ja": "編集者は原稿にさっと目を通した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83361",
     "author": "tommy__san",
-    "vi": "Người biên tập liếc qua bản thảo."
+    "vi": "Biên tập viên đọc lướt qua bản thảo."
   },
   "t339": {
     "ja": "年末の掃除は清掃会社に依頼する。",
@@ -2934,12 +2890,12 @@ window.TANGO_EXAMPLES = {
   "x339-1": {
     "ja": "玄関の掃き掃除をした。",
     "vi": "Tôi quét dọn lối vào nhà.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x339-2": {
     "ja": "床の拭き掃除をする。",
     "vi": "Tôi lau sàn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t340": {
     "ja": "掃除機のごみを取り除く。",
@@ -2962,14 +2918,14 @@ window.TANGO_EXAMPLES = {
   "x342-1": {
     "ja": "表示価格には税金が含まれる。",
     "vi": "Giá niêm yết đã bao gồm thuế.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t343": {
     "ja": "司書は主題によって本を分類した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168975",
     "author": "",
-    "vi": "Người thủ thư phân loại sách theo chủ đề."
+    "vi": "Thủ thư phân loại sách theo chủ đề."
   },
   "t344": {
     "ja": "洗濯機で洗濯物をすすぐ。",
@@ -2978,53 +2934,49 @@ window.TANGO_EXAMPLES = {
     "page": 70
   },
   "t345": {
-    "ja": "ネット経済は急進展している。",
-    "source": "Tatoeba · dịch máy",
-    "id": "198593",
-    "author": "",
-    "vi": "Nền kinh tế mạng đang bùng nổ."
+    "ja": "果物をネットに入れて売っている。",
+    "vi": "Trái cây được cho vào túi lưới để bán.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x345-1": {
     "ja": "わたしはあみで蝶を捕まえた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191875",
     "author": "",
-    "vi": "Tôi bắt bướm bằng lưới."
+    "vi": "Tôi dùng vợt lưới bắt bướm."
   },
   "t346": {
     "ja": "小さな会社が大組織に吸収された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147018",
     "author": "",
-    "vi": "Những công ty nhỏ được hấp thụ vào một tổ chức lớn."
+    "vi": "Công ty nhỏ bị sáp nhập vào tổ chức lớn."
   },
   "x346-1": {
     "ja": "乾いた砂は水を吸い込む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "184057",
     "author": "",
-    "vi": "Cát khô hấp thụ nước."
+    "vi": "Cát khô hút nước."
   },
   "t347": {
     "ja": "母さんは彼の靴から泥を落とした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83145",
     "author": "",
-    "vi": "Mẹ tôi đã lấy bùn ra khỏi giày anh ta."
+    "vi": "Mẹ lau bùn trên giày của anh ấy."
   },
   "x347-1": {
-    "ja": "私に泥をぶつけて、泥だらけになった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "164345",
-    "author": "",
-    "vi": "Hắn ném bùn vào tôi và làm tôi dơ bẩn."
+    "ja": "雨の中を歩いて、靴が泥だらけになった。",
+    "vi": "Đi bộ dưới mưa khiến giày tôi lấm lem bùn đất.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x347-2": {
     "ja": "私たちの町は泥んこ道で有名です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "166849",
     "author": "",
-    "vi": "Thị trấn chúng tôi nổi tiếng với những con đường bùn lầy."
+    "vi": "Thị trấn chúng tôi nổi tiếng với những con đường đầy bùn."
   },
   "t348": {
     "ja": "家事には昔の人の知恵が生きている。",
@@ -3041,24 +2993,24 @@ window.TANGO_EXAMPLES = {
   "x349-1": {
     "ja": "不燃ごみは指定の日に出す。",
     "vi": "Đem rác không cháy được ra vào ngày quy định.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t350": {
     "ja": "海は各種の資源を与えてくれる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "185095",
     "author": "",
-    "vi": "Đại dương có nhiều nguồn tài nguyên khác nhau."
+    "vi": "Biển mang lại nhiều loại tài nguyên."
   },
   "x350-1": {
     "ja": "空のアルミ缶を集める。",
     "vi": "Tôi thu gom lon nhôm rỗng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x350-2": {
     "ja": "新聞紙は資源ごみとして出す。",
     "vi": "Báo giấy được bỏ vào rác tái chế.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t351": {
     "ja": "粗大ごみを捨てるときは有料だ。",
@@ -3068,17 +3020,17 @@ window.TANGO_EXAMPLES = {
   },
   "t352": {
     "ja": "私は古新聞をちり紙と交換した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "157228",
     "author": "small_snow",
     "vi": "Tôi đổi báo cũ lấy giấy vệ sinh."
   },
   "x352-1": {
     "ja": "これらの古雑誌を処分して下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "217915",
     "author": "",
-    "vi": "Bỏ mấy tờ tạp chí cũ đi."
+    "vi": "Vui lòng bỏ những tạp chí cũ này đi."
   },
   "t353": {
     "ja": "日本は、ごみの分別がとても大変だ。",
@@ -3094,10 +3046,10 @@ window.TANGO_EXAMPLES = {
   },
   "t355": {
     "ja": "まな板が生臭いです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "13714049",
     "author": "GreySquirrel",
-    "vi": "Cái ván có mùi cá."
+    "vi": "Cái thớt có mùi tanh."
   },
   "t356": {
     "ja": "テレビは大小に関係なく、ごみに出せない。",
@@ -3120,14 +3072,14 @@ window.TANGO_EXAMPLES = {
   "x358-1": {
     "ja": "赤ちゃんの紙おむつを替える。",
     "vi": "Tôi thay tã giấy cho em bé.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t359": {
     "ja": "彼は私の事を双子の兄と間違えた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "105819",
     "author": "",
-    "vi": "Hắn bắt tôi vì em song sinh của tôi."
+    "vi": "Anh ấy nhầm tôi với anh trai sinh đôi của tôi."
   },
   "t360": {
     "ja": "暑くなってきたので、夏の衣類を出そう。",
@@ -3137,31 +3089,31 @@ window.TANGO_EXAMPLES = {
   },
   "t361": {
     "ja": "部屋の空気を入れ替えてください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84190",
     "author": "bunbuku",
-    "vi": "Xin hãy cho không khí trong phòng."
+    "vi": "Vui lòng thay không khí trong phòng."
   },
   "t362": {
     "ja": "彼女は怒りで気も狂うほどだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87737",
     "author": "",
-    "vi": "Cô ấy giận dữ."
+    "vi": "Cô ấy giận đến gần như phát điên."
   },
   "t363": {
     "ja": "これらの古雑誌を処分して下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "217915",
     "author": "",
-    "vi": "Bỏ mấy tờ tạp chí cũ đi."
+    "vi": "Vui lòng bỏ những tạp chí cũ này đi."
   },
   "t364": {
     "ja": "不用品を送っていただいた方にもれなくプレゼントいたします。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "75735",
     "author": "mookeee",
-    "vi": "Những người gửi những thứ cũ kỹ mà họ không sử dụng nữa sẽ nhận được một món quà, không ngoại lệ."
+    "vi": "Chúng tôi tặng quà cho tất cả những ai gửi đồ không còn dùng đến."
   },
   "t365": {
     "ja": "ポスターを壁からきれいにはがす。",
@@ -3171,24 +3123,24 @@ window.TANGO_EXAMPLES = {
   },
   "t366": {
     "ja": "新聞をたばにするのを手伝ってくれ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145124",
     "author": "",
-    "vi": "Giúp tôi đóng gói giấy tờ."
+    "vi": "Giúp tôi bó báo thành từng bó."
   },
   "x366-1": {
     "ja": "そこには札束がいくつも入っていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213679",
     "author": "bunbuku",
-    "vi": "Có những gói và những gói tiền mặt."
+    "vi": "Trong đó có nhiều tập tiền giấy."
   },
   "x366-2": {
     "ja": "彼は大きな花束を抱えてやって来た。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102487",
     "author": "",
-    "vi": "Ông ấy mang theo cả đống hoa."
+    "vi": "Anh ấy đến với một bó hoa lớn trong tay."
   },
   "t367": {
     "ja": "荷物のひもを、きちんとしばって運ぶ。",
@@ -3198,17 +3150,15 @@ window.TANGO_EXAMPLES = {
   },
   "x367-1": {
     "ja": "これらの包みをほどくのを手伝って下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "217785",
     "author": "",
-    "vi": "Giúp tôi một tay với mấy cái gói đồ này."
+    "vi": "Vui lòng giúp tôi mở những gói đồ này."
   },
   "x367-2": {
-    "ja": "実も結ぶが、挿し木でも根付くらしい？",
-    "source": "Tatoeba · dịch máy",
-    "id": "74124",
-    "author": "fcbond",
-    "vi": "Nó sinh hoa kết quả, nhưng dường như nó thậm chí còn không được cắt?"
+    "ja": "靴ひもを結ぶ。",
+    "vi": "Buộc dây giày.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t368": {
     "ja": "本を段ボールに入れて、トラックに積む。",
@@ -3219,7 +3169,7 @@ window.TANGO_EXAMPLES = {
   "t369": {
     "ja": "箱をガムテープで閉じた。",
     "vi": "Tôi dán kín hộp bằng băng keo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t370": {
     "ja": "段ボールに洋服を押し込んだ。",
@@ -3236,28 +3186,28 @@ window.TANGO_EXAMPLES = {
   "x371-1": {
     "ja": "必要なものをリストアップした。",
     "vi": "Tôi lập danh sách những thứ cần thiết.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t372": {
     "ja": "そんなのに引っかかるのは間抜けだよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "204221",
     "author": "",
-    "vi": "Cái đó dành cho mấy thằng khờ."
+    "vi": "Mắc lừa chuyện như vậy thì thật ngốc."
   },
   "x372-1": {
     "ja": "魚の骨がのどにひっかかりました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "182110",
     "author": "bunbuku",
-    "vi": "Tôi bị kẹt xương cá trong cổ họng."
+    "vi": "Xương cá mắc trong cổ họng tôi."
   },
   "x372-2": {
     "ja": "彼女は上着を引っかけると外へ出た。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88647",
     "author": "",
-    "vi": "Cô ấy mặc áo khoác và ra ngoài."
+    "vi": "Cô ấy khoác áo ngoài rồi đi ra ngoài."
   },
   "t373": {
     "ja": "ベッドを持ち上げて、掃除機をかける。",
@@ -3266,21 +3216,19 @@ window.TANGO_EXAMPLES = {
     "page": 76
   },
   "t374": {
-    "ja": "彼女はかつごうとしたのだと思います。",
-    "source": "Tatoeba · dịch máy",
-    "id": "93049",
-    "author": "",
-    "vi": "Tôi nghĩ cô ta đang cố làm nhanh."
+    "ja": "荷物を肩に担いで歩く。",
+    "vi": "Tôi vác hành lý trên vai và đi bộ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t375": {
     "ja": "長い旅行でくたびれた。",
     "vi": "Tôi kiệt sức vì chuyến đi dài.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t376": {
     "ja": "ドアのすき間から光が入る。",
     "vi": "Ánh sáng lọt qua khe cửa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t377": {
     "ja": "段ボールから中身を出して、引き出しに入れる。",
@@ -3291,7 +3239,7 @@ window.TANGO_EXAMPLES = {
   "t378": {
     "ja": "さっさと宿題を済ませよう。",
     "vi": "Hãy nhanh chóng làm xong bài tập.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t379": {
     "ja": "クローゼットに服をつるす。",
@@ -3301,38 +3249,38 @@ window.TANGO_EXAMPLES = {
   },
   "t380": {
     "ja": "彼女まさに出発しようとしていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86169",
     "author": "",
-    "vi": "Cô ấy sắp bắt đầu."
+    "vi": "Cô ấy vừa đúng lúc sắp khởi hành."
   },
   "t381": {
     "ja": "居心地がよく、自分の家みたい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "182174",
     "author": "",
-    "vi": "Ở đây thoải mái quá, tôi thực sự cảm thấy như ở nhà."
+    "vi": "Thật dễ chịu, giống như đang ở nhà mình."
   },
   "x381-1": {
     "ja": "着心地はいかがですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126599",
     "author": "small_snow",
-    "vi": "Làm thế nào để phù hợp với bạn?"
+    "vi": "Anh/chị mặc có thấy thoải mái không?"
   },
   "x381-2": {
     "ja": "この椅子はとても座り心地が良い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "223995",
     "author": "small_snow",
-    "vi": "Cái ghế này rất thoải mái."
+    "vi": "Chiếc ghế này ngồi rất thoải mái."
   },
   "x381-3": {
     "ja": "この電車は乗り心地がいい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "220385",
     "author": "xtofu80",
-    "vi": "Chuyến tàu này đi rất tốt."
+    "vi": "Chuyến tàu này đi rất êm."
   },
   "t382": {
     "ja": "日本で暮らし始めた日から、生活が一変した。",
@@ -3342,24 +3290,24 @@ window.TANGO_EXAMPLES = {
   },
   "t383": {
     "ja": "その男はアンテナを取り付けようとした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208111",
     "author": "bunbuku",
-    "vi": "Người đàn ông đã cố gắng lắp đặt ăng ten của riêng mình."
+    "vi": "Người đàn ông đó định lắp ăng-ten."
   },
   "t384": {
     "ja": "その仕事はいっそやめようかと思った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76620",
     "author": "tatoebane",
-    "vi": "Tôi có một nửa tâm trí để ném vào khăn tắm."
+    "vi": "Tôi đã nghĩ hay là nghỉ hẳn công việc đó."
   },
   "t385": {
     "ja": "私の事務所は５番街に面している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "163512",
     "author": "",
-    "vi": "Văn phòng của tôi đối diện với Đại lộ số 5."
+    "vi": "Văn phòng của tôi hướng ra Đại lộ số Năm."
   },
   "t386": {
     "ja": "この町は人口も増えて、立派な都市になった。",
@@ -3369,22 +3317,22 @@ window.TANGO_EXAMPLES = {
   },
   "x386-1": {
     "ja": "大都市には多くの娯楽があります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137379",
     "author": "tommy__san",
-    "vi": "Các thành phố lớn có rất nhiều thú vui."
+    "vi": "Ở các thành phố lớn có nhiều hình thức giải trí."
   },
   "x386-2": {
     "ja": "地方都市で暮らしたい。",
     "vi": "Tôi muốn sống ở một thành phố địa phương.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x386-3": {
     "ja": "彼は都会よりいなかの方が好きだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101861",
     "author": "",
-    "vi": "Anh ta thích đất nước hơn là thị trấn."
+    "vi": "Anh ấy thích nông thôn hơn thành thị."
   },
   "t387": {
     "ja": "私は東京の下町生まれだ。",
@@ -3418,10 +3366,10 @@ window.TANGO_EXAMPLES = {
   },
   "t392": {
     "ja": "昔はその坂はとてもさびしかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "142399",
     "author": "",
-    "vi": "Vào thời xưa, sườn dốc rất cô đơn."
+    "vi": "Trước đây con dốc đó rất vắng vẻ."
   },
   "t393": {
     "ja": "この辺りは公園が多く、散歩にぴったりだ。",
@@ -3444,14 +3392,14 @@ window.TANGO_EXAMPLES = {
   "x395-1": {
     "ja": "この住宅街は静かだ。",
     "vi": "Khu dân cư này yên tĩnh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x395-2": {
     "ja": "ここにどれくらいお住まいですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224472",
     "author": "bunbuku",
-    "vi": "Anh sống ở đây bao lâu rồi?"
+    "vi": "Anh/chị đã sống ở đây bao lâu rồi?"
   },
   "t396": {
     "ja": "ここは学校や幼稚園が多い地区だ。",
@@ -3467,17 +3415,17 @@ window.TANGO_EXAMPLES = {
   },
   "x397-1": {
     "ja": "彼の店は町の賑やかな区域にある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116460",
     "author": "",
-    "vi": "Cửa hàng của anh ta ở một khu phố đông đúc."
+    "vi": "Cửa hàng của anh ấy nằm ở khu vực sầm uất của thị trấn."
   },
   "x397-2": {
     "ja": "沿岸地帯には津波警報が出た。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "188785",
     "author": "KK_kaku_",
-    "vi": "Bờ biển đã được cảnh báo về sóng thần."
+    "vi": "Cảnh báo sóng thần đã được ban hành cho vùng ven biển."
   },
   "t398": {
     "ja": "家と駅の中間に、おしゃれなカフェがある。",
@@ -3486,18 +3434,16 @@ window.TANGO_EXAMPLES = {
     "page": 83
   },
   "t399": {
-    "ja": "彼は忘我の境をさまよっている。",
-    "source": "Tatoeba · dịch máy",
-    "id": "100007",
-    "author": "",
-    "vi": "Anh ta đang lang thang trong trạng thái hôn mê."
+    "ja": "ここが二つの県の境です。",
+    "vi": "Đây là ranh giới giữa hai tỉnh.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t400": {
     "ja": "彼は帽子を斜めにかぶっていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "100017",
     "author": "",
-    "vi": "Anh ta đội mũ bảo hiểm."
+    "vi": "Anh ấy đội mũ lệch sang một bên."
   },
   "t401": {
     "ja": "商店街の抽選で温泉旅行が当たった。",
@@ -3507,10 +3453,10 @@ window.TANGO_EXAMPLES = {
   },
   "x401-1": {
     "ja": "彼はくじ引きで一等賞を当てたよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "13715806",
     "author": "GreySquirrel",
-    "vi": "Anh ta thắng giải nhất trong giải xổ số."
+    "vi": "Anh ấy đã trúng giải nhất trong buổi bốc thăm."
   },
   "t402": {
     "ja": "地震のときは、近くの公園に避難する。",
@@ -3520,10 +3466,10 @@ window.TANGO_EXAMPLES = {
   },
   "x402-1": {
     "ja": "彼は雨を避ける避難場所を捜した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109816",
     "author": "",
-    "vi": "Ông tìm nơi trú mưa."
+    "vi": "Anh ấy tìm một nơi trú để tránh mưa."
   },
   "t403": {
     "ja": "この町では一年に一回、避難訓練を行う。",
@@ -3540,31 +3486,31 @@ window.TANGO_EXAMPLES = {
   "x404-1": {
     "ja": "警備員が夜の見回りをする。",
     "vi": "Nhân viên bảo vệ đi tuần ban đêm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t405": {
     "ja": "彼はこのビジネスで名声を築いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113796",
     "author": "",
-    "vi": "Anh ta đã tạo ra một danh tiếng tốt thông qua công việc này."
+    "vi": "Anh ấy đã xây dựng danh tiếng trong ngành kinh doanh này."
   },
   "t406": {
     "ja": "私は彼女の年を４０歳と見当をつけた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "153243",
     "author": "",
-    "vi": "Tôi đoán cô ấy 40 tuổi."
+    "vi": "Tôi phỏng đoán cô ấy khoảng 40 tuổi."
   },
   "t407": {
     "ja": "壁に落書きをしてはいけない。",
     "vi": "Không được vẽ bậy lên tường.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t408": {
     "ja": "会社は安全対策を強化した。",
     "vi": "Công ty đã tăng cường biện pháp an toàn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t409": {
     "ja": "日本には都道府県、市町村などの自治体がある。",
@@ -3580,15 +3526,15 @@ window.TANGO_EXAMPLES = {
   },
   "x410-1": {
     "ja": "私たちは彼を市長に選出しました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165235",
     "author": "",
-    "vi": "Chúng tôi đã bầu ông ấy làm thị trưởng."
+    "vi": "Chúng tôi đã bầu anh ấy làm thị trưởng."
   },
   "x410-2": {
     "ja": "町長が住民に説明した。",
     "vi": "Thị trưởng giải thích với người dân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t411": {
     "ja": "今度の知事は住民の期待に応えるだろう。",
@@ -3604,10 +3550,10 @@ window.TANGO_EXAMPLES = {
   },
   "t413": {
     "ja": "身分証明書を二枚拝見できますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144727",
     "author": "",
-    "vi": "Tôi có thể xem 2 bản chứng minh thư không?"
+    "vi": "Tôi có thể xem hai loại giấy tờ tùy thân của anh/chị không?"
   },
   "t414": {
     "ja": "ここに生年月日を書いてください。",
@@ -3617,15 +3563,15 @@ window.TANGO_EXAMPLES = {
   },
   "t415": {
     "ja": "彼は署名集めで近所を歩き回った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104266",
     "author": "",
-    "vi": "Anh ta đi khắp khu phố để thu thập chữ ký."
+    "vi": "Anh ấy đi khắp khu phố để thu thập chữ ký."
   },
   "x415-1": {
     "ja": "ここにサインしてください。",
     "vi": "Hãy ký tên ở đây.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t416": {
     "ja": "住所が間違っているので、修正してください。",
@@ -3636,7 +3582,7 @@ window.TANGO_EXAMPLES = {
   "x416-1": {
     "ja": "修正テープで間違いを消した。",
     "vi": "Tôi dùng băng xóa để xóa chỗ sai.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t417": {
     "ja": "国民は国に年金保険料を納めている。",
@@ -3653,7 +3599,7 @@ window.TANGO_EXAMPLES = {
   "x418-1": {
     "ja": "祖父は介護施設で暮らしている。",
     "vi": "Ông tôi sống tại cơ sở chăm sóc người cao tuổi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t419": {
     "ja": "市のプールには無料で使えるロッカーがある。",
@@ -3663,22 +3609,20 @@ window.TANGO_EXAMPLES = {
   },
   "x419-1": {
     "ja": "すみません、コインロッカーはどこですか？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "3010098",
     "author": "tommy_san",
-    "vi": "Xin lỗi, tủ để tiền ở đâu?"
+    "vi": "Xin lỗi, tủ gửi đồ tự động ở đâu vậy?"
   },
   "t420": {
     "ja": "新しい学校を建築している。",
     "vi": "Người ta đang xây một trường học mới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x420-1": {
-    "ja": "法隆寺は世界最古の木造建築である。",
-    "source": "Tatoeba · dịch máy",
-    "id": "82647",
-    "author": "KK_kaku_",
-    "vi": "Horyuji là tòa nhà gỗ cổ nhất thế giới."
+    "ja": "この寺は美しい木造建築で知られている。",
+    "vi": "Ngôi chùa này nổi tiếng với kiến trúc gỗ đẹp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t421": {
     "ja": "市民ホールがリニューアルされた。",
@@ -3688,17 +3632,17 @@ window.TANGO_EXAMPLES = {
   },
   "t422": {
     "ja": "子供たちをナイフに近づけるな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168699",
     "author": "",
-    "vi": "Giữ bọn trẻ tránh xa mấy con dao."
+    "vi": "Đừng để trẻ em lại gần dao."
   },
   "x422-1": {
     "ja": "冬が近づくにつれて日が短くなる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124386",
     "author": "",
-    "vi": "Ngày càng ngắn hơn khi mùa đông tới."
+    "vi": "Khi mùa đông đến gần, ban ngày ngắn dần."
   },
   "t423": {
     "ja": "この町は福祉が充実している。",
@@ -3708,24 +3652,24 @@ window.TANGO_EXAMPLES = {
   },
   "t424": {
     "ja": "零細小売店などは新年度には利益を上げるでしょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77605",
     "author": "",
-    "vi": "Các cửa hàng của bố mẹ và ông nội sẽ được lợi nhuận trong năm tài chính mới."
+    "vi": "Những cửa hàng bán lẻ nhỏ sẽ có lãi trong năm tài chính mới."
   },
   "x424-1": {
     "ja": "自動車の売れ行きは年度末に後退しました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150041",
     "author": "",
-    "vi": "Việc bán xe hơi bị thất bại vào cuối năm tài chính."
+    "vi": "Doanh số ô tô giảm vào cuối năm tài chính."
   },
   "t425": {
     "ja": "私たちは大阪まで交替で運転した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165458",
     "author": "",
-    "vi": "Chúng tôi thay phiên nhau lái xe trên đường đi Osaka."
+    "vi": "Chúng tôi thay phiên nhau lái xe đến Osaka."
   },
   "t426": {
     "ja": "ごみ収集のルールを町のホームページで調べる。",
@@ -3736,7 +3680,7 @@ window.TANGO_EXAMPLES = {
   "x426-1": {
     "ja": "毎朝ごみ収集車が来る。",
     "vi": "Xe thu gom rác đến mỗi sáng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t427": {
     "ja": "区役所はごみ出しのルールのパンフレットを配布している。",
@@ -3747,7 +3691,7 @@ window.TANGO_EXAMPLES = {
   "x427-1": {
     "ja": "資料を全員に配付した。",
     "vi": "Tôi phát tài liệu cho tất cả mọi người.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t428": {
     "ja": "自治体がこの地域のごみを処理している。",
@@ -3757,10 +3701,10 @@ window.TANGO_EXAMPLES = {
   },
   "t429": {
     "ja": "価格は需要と供給によって決まる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "187285",
     "author": "tommy__san",
-    "vi": "Giá cả phụ thuộc vào cung và cầu."
+    "vi": "Giá cả được quyết định bởi cung và cầu."
   },
   "t430": {
     "ja": "役所は生活に必要な情報を提供している。",
@@ -3770,45 +3714,45 @@ window.TANGO_EXAMPLES = {
   },
   "t431": {
     "ja": "その発見はいろいろな用途に応用できる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207191",
     "author": "mookeee",
-    "vi": "Chúng ta có thể áp dụng khám phá cho nhiều công dụng khác nhau."
+    "vi": "Phát hiện đó có thể được áp dụng vào nhiều mục đích sử dụng."
   },
   "t432": {
     "ja": "雪を見ると故郷を思い出す。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141962",
     "author": "small_snow",
-    "vi": "Snow làm tôi nhớ đến quê hương tôi."
+    "vi": "Nhìn thấy tuyết khiến tôi nhớ quê hương."
   },
   "t433": {
     "ja": "私は衣類は普通地元の店で買います。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "158520",
     "author": "",
     "vi": "Tôi thường mua quần áo ở cửa hàng địa phương."
   },
   "t434": {
     "ja": "彼はまもなく親の膝元を離れる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110751",
     "author": "",
-    "vi": "Nó sắp rời khỏi mái nhà của cha mẹ."
+    "vi": "Anh ấy sắp rời xa vòng tay cha mẹ."
   },
   "t435": {
     "ja": "彼女は状況をつかむことができる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1321362",
     "author": "bunbuku",
-    "vi": "Cô ấy có thể nắm bắt được tình hình."
+    "vi": "Cô ấy có thể nắm bắt tình hình."
   },
   "t436": {
     "ja": "彼女は今月の終わりに帰省します。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "237567",
     "author": "mookeee",
-    "vi": "Cô ấy sẽ về nhà vào cuối tháng này."
+    "vi": "Cô ấy sẽ về quê vào cuối tháng này."
   },
   "t437": {
     "ja": "この地域は東京からのアクセスが悪い。",
@@ -3818,17 +3762,17 @@ window.TANGO_EXAMPLES = {
   },
   "t438": {
     "ja": "彼は事態を改善しようと努力した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "105343",
     "author": "",
-    "vi": "Anh cố gắng cải thiện tình thế."
+    "vi": "Anh ấy cố gắng cải thiện tình hình."
   },
   "x438-1": {
     "ja": "有効な触媒がないので、その装置を改良することは困難であろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79264",
     "author": "",
-    "vi": "Thật khó để cải thiện thiết bị nếu không có chất xúc tác hữu hiệu."
+    "vi": "Vì không có chất xúc tác hiệu quả, việc cải tiến thiết bị đó có lẽ sẽ khó khăn."
   },
   "t439": {
     "ja": "私の国には、いろいろな行事がある。",
@@ -3850,27 +3794,27 @@ window.TANGO_EXAMPLES = {
   },
   "x441-1": {
     "ja": "私には誇るべきものが何もない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191808",
     "author": "small_snow",
-    "vi": "Tôi không có gì để khoe khoang."
+    "vi": "Tôi không có gì đáng tự hào."
   },
   "t442": {
     "ja": "選挙の結果は夕刊に載るでしょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141036",
     "author": "",
-    "vi": "Kết quả của cuộc bầu cử sẽ xuất hiện trên báo buổi tối."
+    "vi": "Kết quả bầu cử có lẽ sẽ được đăng trên báo chiều."
   },
   "x442-1": {
     "ja": "荷物を車に載せた。",
     "vi": "Tôi chất hành lý lên xe.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t443": {
     "ja": "新商品をネットで宣伝する。",
     "vi": "Công ty quảng cáo sản phẩm mới trên mạng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t444": {
     "ja": "国の文化を紹介するポスターを作成した。",
@@ -3887,7 +3831,7 @@ window.TANGO_EXAMPLES = {
   "x445-1": {
     "ja": "聞き慣れた声がした。",
     "vi": "Tôi nghe thấy giọng nói quen thuộc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t446": {
     "ja": "実家は東京の近郊にある。",
@@ -3897,10 +3841,10 @@ window.TANGO_EXAMPLES = {
   },
   "t447": {
     "ja": "彼の趣味は花の絵を描くことです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "117021",
     "author": "tommy_san",
-    "vi": "Sở thích của hắn là vẽ tranh hoa."
+    "vi": "Sở thích của anh ấy là vẽ tranh hoa."
   },
   "t448": {
     "ja": "私の故郷では若者が減少している。",
@@ -3911,7 +3855,7 @@ window.TANGO_EXAMPLES = {
   "t449": {
     "ja": "彼は地元へUターンした。",
     "vi": "Anh ấy trở về quê hương sinh sống.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t450": {
     "ja": "月に数回、故郷と東京を行き来している。",
@@ -3921,24 +3865,24 @@ window.TANGO_EXAMPLES = {
   },
   "t451": {
     "ja": "この梱包材が断熱機能を担っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76740",
     "author": "mookeee",
-    "vi": "Vật liệu đóng gói này cung cấp chất cách nhiệt."
+    "vi": "Vật liệu đóng gói này đảm nhiệm chức năng cách nhiệt."
   },
   "t452": {
     "ja": "行き先の住所はおわかりですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "173391",
     "author": "",
-    "vi": "Anh có địa chỉ không?"
+    "vi": "Anh/chị có biết địa chỉ nơi đến không?"
   },
   "x452-1": {
     "ja": "ついにわれわれは目的地に着いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "202667",
     "author": "bunbuku",
-    "vi": "Cuối cùng, chúng tôi đã đến nơi."
+    "vi": "Cuối cùng chúng tôi đã đến đích."
   },
   "t453": {
     "ja": "東京方面の電車が止まっているそうだ。",
@@ -3948,17 +3892,17 @@ window.TANGO_EXAMPLES = {
   },
   "t454": {
     "ja": "最初は別々だったんですがある日一緒行き帰りするようになりました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74454",
     "author": "fcbond",
-    "vi": "Lúc đầu chúng tôi thường đi riêng, nhưng một ngày nọ chúng tôi bắt đầu đi và trở về với nhau."
+    "vi": "Ban đầu chúng tôi đi riêng, nhưng từ một hôm nào đó đã bắt đầu cùng đi và về."
   },
   "x454-1": {
     "ja": "シカゴまで往復一枚ください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "216363",
     "author": "",
-    "vi": "Tôi muốn một vé đi Chicago."
+    "vi": "Cho tôi một vé khứ hồi đến Chicago."
   },
   "t455": {
     "ja": "車が行き来する道を横断するときは注意しよう。",
@@ -3968,10 +3912,10 @@ window.TANGO_EXAMPLES = {
   },
   "x455-1": {
     "ja": "あなたは横断歩道ではもっと注意すべきだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "232264",
     "author": "",
-    "vi": "Anh nên cẩn thận hơn khi đi qua đường."
+    "vi": "Bạn nên cẩn thận hơn khi ở vạch sang đường."
   },
   "t456": {
     "ja": "この道は車は通行できない。",
@@ -3981,17 +3925,17 @@ window.TANGO_EXAMPLES = {
   },
   "x456-1": {
     "ja": "道路は洪水のために通行禁止となった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123518",
     "author": "",
-    "vi": "Vì trận nước lụt, đường xá bị đóng cửa."
+    "vi": "Đường bị cấm lưu thông vì lũ lụt."
   },
   "x456-2": {
     "ja": "この道路は工事中のため通行止めだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "220257",
     "author": "bunbuku",
-    "vi": "Con đường này đóng cửa vì công việc xây dựng."
+    "vi": "Con đường này bị chặn vì đang thi công."
   },
   "t457": {
     "ja": "歩行者がトラックにひかれた。",
@@ -4001,31 +3945,31 @@ window.TANGO_EXAMPLES = {
   },
   "x457-1": {
     "ja": "追い剥ぎが通行人から金を奪った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125704",
     "author": "",
-    "vi": "Một người lái xe cao tốc đã cướp tiền của một hành khách."
+    "vi": "Tên cướp giật đã cướp tiền của người đi đường."
   },
   "t458": {
     "ja": "彼は私を絶えず侮辱して怒らせた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "105539",
     "author": "",
-    "vi": "Những lời lăng mạ không ngớt của ông ấy khiến tôi nổi giận."
+    "vi": "Anh ấy liên tục xúc phạm tôi, khiến tôi tức giận."
   },
   "x458-1": {
     "ja": "彼女は次々と論戦に挑んでいる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "89154",
     "author": "",
-    "vi": "Cô ta cứ tiếp tục tranh cãi liên tục."
+    "vi": "Cô ấy lần lượt tham gia các cuộc tranh luận."
   },
   "t459": {
     "ja": "目的は手段を正当化するだろうか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79894",
     "author": "",
-    "vi": "Kết cục có biện hộ cho phương tiện này không?"
+    "vi": "Liệu mục đích có biện minh được cho phương tiện?"
   },
   "t460": {
     "ja": "バスも電車も公共の交通手段だ。",
@@ -4059,24 +4003,22 @@ window.TANGO_EXAMPLES = {
   },
   "x464-1": {
     "ja": "最近やけに人身事故多くない？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "3490643",
     "author": "tommy_san",
-    "vi": "Gần đây không có nhiều tai nạn khủng khiếp sao?"
+    "vi": "Gần đây có nhiều tai nạn gây thương vong bất thường, đúng không?"
   },
   "t465": {
     "ja": "雷雨のため列車のダイヤが乱れた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78548",
     "author": "mookeee",
-    "vi": "Xe lửa bị phá vỡ do bão tố."
+    "vi": "Do giông bão, lịch chạy tàu bị xáo trộn."
   },
   "x465-1": {
-    "ja": "父は私の楽観を乱さないことにした。",
-    "source": "Tatoeba · dịch máy",
-    "id": "84491",
-    "author": "",
-    "vi": "Cha tôi đã chọn không quấy rầy sự lạc quan của tôi."
+    "ja": "会議中は秩序を乱さないでください。",
+    "vi": "Vui lòng không làm mất trật tự trong cuộc họp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t466": {
     "ja": "しばらくして、運転が再開された。",
@@ -4087,7 +4029,7 @@ window.TANGO_EXAMPLES = {
   "t467": {
     "ja": "ICカードを改札にかざす。",
     "vi": "Chạm thẻ IC vào máy soát vé.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t468": {
     "ja": "二十歳で車の運転免許を取った。",
@@ -4097,10 +4039,10 @@ window.TANGO_EXAMPLES = {
   },
   "x468-1": {
     "ja": "免許証を見せていただけますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80219",
     "author": "",
-    "vi": "Cho tôi xem bằng lái được không?"
+    "vi": "Tôi có thể xem bằng lái của anh/chị được không?"
   },
   "t469": {
     "ja": "自転車に乗ったら、左右をしっかり見て、交差点を曲がる。",
@@ -4110,10 +4052,10 @@ window.TANGO_EXAMPLES = {
   },
   "x469-1": {
     "ja": "体重は７０キロ前後ってところだよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "10798100",
     "author": "bunbuku",
-    "vi": "Tôi nặng 70 cân, cho hay lấy vài ký."
+    "vi": "Cân nặng của tôi khoảng 70 kg."
   },
   "t470": {
     "ja": "直線の道では車がスピードを出しがちだ。",
@@ -4136,19 +4078,19 @@ window.TANGO_EXAMPLES = {
   "t473": {
     "ja": "スムーズな進行を心がける。",
     "vi": "Tôi chú ý để tiến trình diễn ra thuận lợi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x473-1": {
     "ja": "円滑なコミュニケーションが必要だ。",
     "vi": "Cần có sự giao tiếp trôi chảy.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t474": {
     "ja": "＆という記号は、ａｎｄを指す。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "237582",
     "author": "mookeee",
-    "vi": "Dấu '&' viết là 'và'."
+    "vi": "Ký hiệu “&” chỉ từ “and”."
   },
   "t475": {
     "ja": "前の車がのろのろ走っている。",
@@ -4157,11 +4099,9 @@ window.TANGO_EXAMPLES = {
     "page": 97
   },
   "x475-1": {
-    "ja": "彼はのろいの言葉をつぶやいた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "111343",
-    "author": "",
-    "vi": "Anh ta đã nguyền rủa tôi."
+    "ja": "このパソコンは動作がのろい。",
+    "vi": "Chiếc máy tính này hoạt động chậm chạp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t476": {
     "ja": "道に迷って、同じ道をぐるぐる回った。",
@@ -4184,7 +4124,7 @@ window.TANGO_EXAMPLES = {
   "t479": {
     "ja": "最後まで気を抜くな。",
     "vi": "Đừng lơ là cho đến phút cuối.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t480": {
     "ja": "私の田舎では米の生産が盛んだ。",
@@ -4224,31 +4164,31 @@ window.TANGO_EXAMPLES = {
   },
   "x485-1": {
     "ja": "トムは小さな漁村に住んでいた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "2983002",
     "author": "tommy_san",
-    "vi": "Tom sống trong một làng chài nhỏ."
+    "vi": "Tom từng sống ở một làng chài nhỏ."
   },
   "x485-2": {
     "ja": "政府は工業の振興計画を開始した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "143101",
     "author": "",
-    "vi": "Chính phủ đã bắt đầu một chương trình cổ vũ công nghiệp."
+    "vi": "Chính phủ đã bắt đầu kế hoạch thúc đẩy ngành công nghiệp."
   },
   "x485-3": {
     "ja": "大阪は日本の商業の中心地です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137546",
     "author": "bunbuku",
-    "vi": "Osaka là trung tâm thương mại ở Nhật Bản."
+    "vi": "Osaka là một trung tâm thương mại của Nhật Bản."
   },
   "x485-4": {
     "ja": "農業はその国の経済のもとである。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121705",
     "author": "",
-    "vi": "Nông nghiệp là nền kinh tế của đất nước."
+    "vi": "Nông nghiệp là nền tảng kinh tế của đất nước đó."
   },
   "t486": {
     "ja": "この島は漁業で栄えている。",
@@ -4258,10 +4198,10 @@ window.TANGO_EXAMPLES = {
   },
   "t487": {
     "ja": "電子商取引が急速に普及し始めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124824",
     "author": "mookeee",
-    "vi": "Thương mại điện tử bắt đầu lan rộng nhanh chóng."
+    "vi": "Thương mại điện tử bắt đầu phổ biến nhanh chóng."
   },
   "t488": {
     "ja": "この辺りは最近観光客が急増している。",
@@ -4272,26 +4212,24 @@ window.TANGO_EXAMPLES = {
   "x488-1": {
     "ja": "利用者数が激減した。",
     "vi": "Số người sử dụng giảm mạnh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x488-2": {
     "ja": "問い合わせが激増した。",
     "vi": "Số lượt yêu cầu thông tin tăng vọt.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t489": {
-    "ja": "そのような情緒と行動の分離に比べれば、破局的結果の方がまだましである。",
-    "source": "Tatoeba · dịch máy",
-    "id": "76629",
-    "author": "",
-    "vi": "Ngay cả tai họa cũng tốt hơn là ly dị giữa cảm xúc và hành động."
+    "ja": "音楽は子供の情緒の発達に役立つ。",
+    "vi": "Âm nhạc giúp phát triển cảm xúc của trẻ em.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x489-1": {
     "ja": "異国情緒あふれる街並みが続く。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191018",
     "author": "bunbuku",
-    "vi": "Đường phố tràn ngập sự kỳ lạ."
+    "vi": "Dãy phố mang đậm nét ngoại quốc trải dài."
   },
   "t490": {
     "ja": "新しい技術で、この工場の生産性が向上した。",
@@ -4302,14 +4240,14 @@ window.TANGO_EXAMPLES = {
   "t491": {
     "ja": "五人でチームを構成する。",
     "vi": "Nhóm gồm năm thành viên.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t492": {
     "ja": "彼らは私の意見を重視しなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97012",
     "author": "",
-    "vi": "Họ không quan tâm nhiều đến ý kiến của tôi."
+    "vi": "Họ đã không coi trọng ý kiến của tôi."
   },
   "t493": {
     "ja": "地元の産業を生かした商品を提案する。",
@@ -4319,10 +4257,10 @@ window.TANGO_EXAMPLES = {
   },
   "t494": {
     "ja": "私たちはその件を詳細に検討した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "166410",
     "author": "pierrephi",
-    "vi": "Chúng tôi tranh luận rất lâu về vấn đề này."
+    "vi": "Chúng tôi đã xem xét vấn đề đó một cách chi tiết."
   },
   "t495": {
     "ja": "この国には新しい産業が不可欠だ。",
@@ -4344,10 +4282,10 @@ window.TANGO_EXAMPLES = {
   },
   "t498": {
     "ja": "両者の間には著しい違いがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78089",
     "author": "mookeee",
-    "vi": "Có những sự khác biệt đáng chú ý giữa hai người."
+    "vi": "Có sự khác biệt rõ rệt giữa hai bên."
   },
   "t499": {
     "ja": "このロボットは人間や動物の動きを参考にしている。",
@@ -4363,10 +4301,10 @@ window.TANGO_EXAMPLES = {
   },
   "t501": {
     "ja": "大洪水で現地の交通網が麻痺した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137563",
     "author": "",
-    "vi": "Trận lụt lớn làm tê liệt mạng lưới vận tải địa phương."
+    "vi": "Trận lụt lớn khiến mạng lưới giao thông địa phương tê liệt."
   },
   "t502": {
     "ja": "この学校で日本語だけでなく文化や習慣も教わった。",
@@ -4376,41 +4314,41 @@ window.TANGO_EXAMPLES = {
   },
   "t503": {
     "ja": "彼は東京銀行へ就職の願書を出した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101764",
     "author": "",
-    "vi": "Anh ta xin việc ở Ngân hàng Tokyo."
+    "vi": "Anh ấy đã nộp đơn xin việc vào Ngân hàng Tokyo."
   },
   "x503-1": {
     "ja": "入学願書は直接学校の事務室に送って下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "122078",
     "author": "",
-    "vi": "Gửi đơn xin nhập học trực tiếp đến văn phòng trường học."
+    "vi": "Vui lòng gửi đơn xin nhập học trực tiếp đến văn phòng trường."
   },
   "t504": {
     "ja": "先生が私を推薦してくれた。",
     "vi": "Giáo viên đã giới thiệu, tiến cử tôi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x504-1": {
     "ja": "先生は私のために推薦状を書いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141593",
     "author": "small_snow",
-    "vi": "Cô giáo viết thư giới thiệu cho tôi."
+    "vi": "Giáo viên đã viết thư giới thiệu cho tôi."
   },
   "x504-2": {
     "ja": "推薦入試で大学に合格した。",
     "vi": "Tôi đỗ đại học theo hình thức tuyển sinh tiến cử.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t505": {
     "ja": "彼は役員の地位をねらっている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99412",
     "author": "bunbuku",
-    "vi": "Anh ta nhắm vào chức giám đốc."
+    "vi": "Anh ấy đang nhắm đến vị trí lãnh đạo."
   },
   "t506": {
     "ja": "弟は強い意志で留学を決めた。",
@@ -4421,14 +4359,14 @@ window.TANGO_EXAMPLES = {
   "t507": {
     "ja": "会議は九時に開始する。",
     "vi": "Cuộc họp bắt đầu lúc 9 giờ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t508": {
     "ja": "彼は、通常バスで学校へ行きます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "115422",
     "author": "",
-    "vi": "Nó thường đi học bằng xe buýt."
+    "vi": "Anh ấy thường đi học bằng xe buýt."
   },
   "t509": {
     "ja": "私のクラスの担任は小林先生だ。",
@@ -4444,10 +4382,10 @@ window.TANGO_EXAMPLES = {
   },
   "x510-1": {
     "ja": "受け持ちの患者に客観的になる事は看護婦にとって困難だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148377",
     "author": "",
-    "vi": "Các y tá rất khó để khách quan về bệnh nhân của họ."
+    "vi": "Đối với y tá, thật khó giữ thái độ khách quan với bệnh nhân mình phụ trách."
   },
   "t511": {
     "ja": "今年はクラス委員になった。",
@@ -4457,10 +4395,10 @@ window.TANGO_EXAMPLES = {
   },
   "x511-1": {
     "ja": "彼は委員会の議長の職を辞任した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110120",
     "author": "",
-    "vi": "Anh ta từ chức chủ tịch hội đồng."
+    "vi": "Anh ấy từ chức chủ tịch ủy ban."
   },
   "t512": {
     "ja": "学校生活に、やっとなじんできた。",
@@ -4470,27 +4408,27 @@ window.TANGO_EXAMPLES = {
   },
   "t513": {
     "ja": "大いに充実した学生生活を送りたい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137765",
     "author": "wakatyann630",
-    "vi": "Tôi muốn có một cuộc sống đầy đủ và phong phú hơn."
+    "vi": "Tôi muốn có một cuộc sống sinh viên thật ý nghĩa."
   },
   "x513-1": {
     "ja": "仕事を終えて充実感を覚えた。",
     "vi": "Tôi cảm thấy thỏa mãn sau khi hoàn thành công việc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t514": {
     "ja": "高等教育を受ける機会がある。",
     "vi": "Có cơ hội tiếp nhận giáo dục bậc cao.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t515": {
     "ja": "焦らずに、目の前のステップを一つ一つのぼっていきたい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "146378",
     "author": "",
-    "vi": "Tôi muốn thực hiện từng bước một mà không bị bối rối."
+    "vi": "Tôi muốn kiên nhẫn bước qua từng bước trước mắt."
   },
   "t516": {
     "ja": "仕事の過程を上司に報告する。",
@@ -4500,10 +4438,10 @@ window.TANGO_EXAMPLES = {
   },
   "x516-1": {
     "ja": "これらのプロセスのどれも意識されていないということを強調することがもっとも重要である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "217970",
     "author": "",
-    "vi": "Điều quan trọng nhất là nhấn mạnh rằng những quá trình này không có ý thức."
+    "vi": "Cần đặc biệt nhấn mạnh rằng không quy trình nào trong số này được thực hiện một cách có ý thức."
   },
   "t517": {
     "ja": "授業で日本の若者文化を取り上げた。",
@@ -4513,66 +4451,66 @@ window.TANGO_EXAMPLES = {
   },
   "t518": {
     "ja": "彼は社会人としての自覚に欠ける。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104693",
     "author": "",
-    "vi": "Hắn thiếu ý thức rằng hắn là một thành viên của xã hội."
+    "vi": "Anh ấy thiếu ý thức trách nhiệm với tư cách người đi làm."
   },
   "t519": {
     "ja": "彼女は優秀な技術者だ。",
     "vi": "Cô ấy là một kỹ sư xuất sắc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t520": {
     "ja": "日本語のコースを修了した。",
     "vi": "Tôi đã hoàn thành khóa học tiếng Nhật.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x520-1": {
     "ja": "修了証書を受け取った。",
     "vi": "Tôi nhận chứng chỉ hoàn thành khóa học.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t521": {
     "ja": "彼こそその地位にふさわしい人だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "119303",
     "author": "",
-    "vi": "Anh ta là người thích hợp cho vị trí đó."
+    "vi": "Chính anh ấy mới là người phù hợp với vị trí đó."
   },
   "t522": {
     "ja": "問題の重要性を認識した。",
     "vi": "Tôi nhận thức được tầm quan trọng của vấn đề.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x522-1": {
     "ja": "認識不足が原因で失敗した。",
     "vi": "Tôi thất bại do thiếu hiểu biết.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t523": {
     "ja": "語学学校で日本語を学ぶ。",
     "vi": "Tôi học tiếng Nhật tại trường ngoại ngữ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t524": {
     "ja": "結局は誰でも自分で学ぶしかない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "75139",
     "author": "fcbond",
-    "vi": "Cuối cùng ai cũng phải tự học."
+    "vi": "Rốt cuộc ai cũng phải tự mình học hỏi."
   },
   "t525": {
     "ja": "毎日三十分学習する。",
     "vi": "Tôi học 30 phút mỗi ngày.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x525-1": {
     "ja": "外国語の新しい学習法を教えましょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "184784",
     "author": "",
-    "vi": "Tôi sẽ chỉ cho bạn một cách tiếp cận mới với việc học ngoại ngữ."
+    "vi": "Tôi sẽ giới thiệu một phương pháp học ngoại ngữ mới."
   },
   "t526": {
     "ja": "大学に進学できる学力をつけたい。",
@@ -4581,25 +4519,23 @@ window.TANGO_EXAMPLES = {
     "page": 106
   },
   "t527": {
-    "ja": "教養の点では彼らは野蛮人と同じ程度だ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "180140",
-    "author": "",
-    "vi": "Trong văn hóa, họ đang ở trên cùng một chiếc máy bay với những kẻ man rợ."
+    "ja": "彼女は豊かな教養を身につけている。",
+    "vi": "Cô ấy có kiến thức văn hóa và học vấn phong phú.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t528": {
     "ja": "私は手もとによい参考書を持っていない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "156084",
     "author": "autuno",
-    "vi": "Tôi không có cuốn sách tham khảo nào tốt cả."
+    "vi": "Tôi không có sách tham khảo tốt trong tay."
   },
   "x528-1": {
     "ja": "公式問題集には\"受け身の現在進行形\"と説明されています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "75078",
     "author": "fcbond",
-    "vi": "Trong bộ sưu tập câu hỏi chính thức, nó được giải thích là \"tiếng nói thông thường của tình trạng hiện tại liên tục\"."
+    "vi": "Sách bài tập chính thức giải thích đây là “dạng bị động ở thì hiện tại tiếp diễn”."
   },
   "t529": {
     "ja": "教科書に授業のメモを書き込む。",
@@ -4609,52 +4545,52 @@ window.TANGO_EXAMPLES = {
   },
   "x529-1": {
     "ja": "蔵書に書き込みをしないで下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "963653",
     "author": "jamesforsyth",
-    "vi": "Xin đừng viết trong thư viện này."
+    "vi": "Vui lòng không viết ghi chú vào sách của thư viện."
   },
   "t530": {
     "ja": "それを書き取るだけでよい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "204563",
     "author": "",
-    "vi": "Tất cả những gì anh phải làm là viết nó ra."
+    "vi": "Bạn chỉ cần chép lại điều đó là được."
   },
   "x530-1": {
     "ja": "今日は漢字の書き取りがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76138",
     "author": "mookeee",
-    "vi": "Hôm nay chúng ta có một bài kiểm tra đánh vầnkanji."
+    "vi": "Hôm nay có bài viết chính tả chữ Hán."
   },
   "x530-2": {
     "ja": "君の話がほとんど聞き取れない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "178005",
     "author": "",
-    "vi": "Tôi hầu như không nghe thấy gì."
+    "vi": "Tôi hầu như không nghe rõ bạn nói gì."
   },
   "t531": {
     "ja": "その記号は答えが正しいことを示す。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "211501",
     "author": "",
-    "vi": "“ Điềm ” có nghĩa là câu trả lời là đúng."
+    "vi": "Ký hiệu đó cho biết đáp án là đúng."
   },
   "t532": {
     "ja": "その図は体の働きを説明している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208732",
     "author": "",
-    "vi": "Biểu đồ cho thấy cách cơ thể vận hành."
+    "vi": "Sơ đồ đó giải thích hoạt động của cơ thể."
   },
   "x532-1": {
     "ja": "この線を軸にして図形を回転してください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "13714015",
     "author": "GreySquirrel",
-    "vi": "Hãy lấy dòng này như là trục và xoay các con số xung quanh nó."
+    "vi": "Vui lòng xoay hình quanh đường thẳng này."
   },
   "t533": {
     "ja": "教科書のキーワードに下線を引く。",
@@ -4665,7 +4601,7 @@ window.TANGO_EXAMPLES = {
   "x533-1": {
     "ja": "重要な部分にアンダーラインを引く。",
     "vi": "Gạch chân phần quan trọng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t534": {
     "ja": "インターネットで引力の法則について調べる。",
@@ -4675,34 +4611,34 @@ window.TANGO_EXAMPLES = {
   },
   "t535": {
     "ja": "彼女は女優になることを志した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88715",
     "author": "bunbuku",
-    "vi": "Cô ấy muốn trở thành một diễn viên."
+    "vi": "Cô ấy nuôi chí trở thành diễn viên."
   },
   "t536": {
     "ja": "彼女は病気の子供を徹夜で看病した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87010",
     "author": "",
-    "vi": "Cô ấy đã thức cả đêm để chăm sóc đứa con bị bệnh."
+    "vi": "Cô ấy thức trắng đêm chăm sóc đứa con bị bệnh."
   },
   "x536-1": {
     "ja": "彼は夜更かしをするようになった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99464",
     "author": "",
-    "vi": "Anh ấy có thói quen thức khuya."
+    "vi": "Anh ấy bắt đầu có thói quen thức khuya."
   },
   "t537": {
     "ja": "日本語が少し上達した。",
     "vi": "Tiếng Nhật của tôi đã tiến bộ đôi chút.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t538": {
     "ja": "こつこつと単語を覚える。",
     "vi": "Tôi kiên trì học từ vựng từng chút.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t539": {
     "ja": "毎日、地道に日本語を勉強している。",
@@ -4718,32 +4654,32 @@ window.TANGO_EXAMPLES = {
   },
   "x540-1": {
     "ja": "今やっていることを少し根気強く続けなさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172555",
     "author": "",
-    "vi": "Hãy kiên nhẫn với những gì anh đang làm."
+    "vi": "Hãy tiếp tục làm việc bạn đang làm với lòng kiên trì hơn một chút."
   },
   "t541": {
     "ja": "効率的な勉強法を探す。",
     "vi": "Tôi tìm cách học hiệu quả.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x541-1": {
     "ja": "これには合理的な説明が必要だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "218726",
     "author": "",
-    "vi": "Phải có một lời giải thích hợp lý cho việc này."
+    "vi": "Điều này cần một lời giải thích hợp lý."
   },
   "t542": {
     "ja": "彼は好奇心旺盛な子供だ。",
     "vi": "Cậu bé rất tò mò và ham học hỏi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x542-1": {
     "ja": "食欲旺盛な子供たちが集まった。",
     "vi": "Những đứa trẻ ăn uống rất ngon miệng tập trung lại.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t543": {
     "ja": "日本語の基礎を、しっかり学びたい。",
@@ -4753,17 +4689,17 @@ window.TANGO_EXAMPLES = {
   },
   "t544": {
     "ja": "この基本単語は必ず暗記しなさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "222541",
     "author": "",
-    "vi": "Đừng quên học thuộc lòng những từ cơ bản này."
+    "vi": "Nhất định hãy học thuộc những từ cơ bản này."
   },
   "t545": {
     "ja": "急所を除くすべての攻撃を認める。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74593",
     "author": "fcbond",
-    "vi": "Tôi cho phép tất cả các cuộc tấn công ngoại trừ các cơ quan trọng yếu."
+    "vi": "Trừ những đòn đánh vào chỗ hiểm, mọi đòn tấn công đều được phép."
   },
   "t546": {
     "ja": "先生に、現状では希望の大学は難しいと言われた。",
@@ -4786,7 +4722,7 @@ window.TANGO_EXAMPLES = {
   "t549": {
     "ja": "夢を実現するために働く。",
     "vi": "Tôi làm việc để hiện thực hóa ước mơ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t550": {
     "ja": "似ている副詞は混同しやすい。",
@@ -4797,7 +4733,7 @@ window.TANGO_EXAMPLES = {
   "x550-1": {
     "ja": "職場では公私混同を避けるべきだ。",
     "vi": "Nên tránh lẫn lộn việc công và việc tư ở nơi làm việc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t551": {
     "ja": "日本語の名詞には単数形も複数形もない。",
@@ -4808,36 +4744,36 @@ window.TANGO_EXAMPLES = {
   "t552": {
     "ja": "空き時間を活用して勉強する。",
     "vi": "Tôi tận dụng thời gian rảnh để học.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t553": {
     "ja": "新しい仕事に挑戦する。",
     "vi": "Tôi thử sức với công việc mới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x553-1": {
     "ja": "難しい問題にチャレンジする。",
     "vi": "Tôi thử sức với một vấn đề khó.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t554": {
     "ja": "お前の思考パターン、読まれてるぞ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "10996545",
     "author": "small_snow",
-    "vi": "Các mô hình tư duy của bạn đang được đọc."
+    "vi": "Lối suy nghĩ của cậu đã bị đoán ra rồi đấy."
   },
   "t555": {
     "ja": "今回の模試も志望校合格範囲内か。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76152",
     "author": "mookeee",
-    "vi": "Có phải lần này điểm thi giả mạo của con trong phạm vi thi đậu của trường con yêu thích không?"
+    "vi": "Điểm thi thử lần này cũng nằm trong mức có thể đỗ trường nguyện vọng chứ?"
   },
   "x555-1": {
     "ja": "いつもワンパターンの料理だ。",
     "vi": "Món ăn lúc nào cũng rập khuôn một kiểu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t556": {
     "ja": "試験前にあらゆるパターンの問題をやってみた。",
@@ -4848,14 +4784,12 @@ window.TANGO_EXAMPLES = {
   "x556-1": {
     "ja": "ありとあらゆる方法を試した。",
     "vi": "Tôi đã thử mọi phương pháp có thể.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t557": {
-    "ja": "多く学生が課題を出しそこなった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "138290",
-    "author": "",
-    "vi": "Một số học sinh đã thất bại trong nhiệm sở."
+    "ja": "多くの学生が課題を出しそこなった。",
+    "vi": "Nhiều sinh viên đã không nộp được bài tập.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t558": {
     "ja": "最後の段落に重要なことが書かれている。",
@@ -4865,51 +4799,51 @@ window.TANGO_EXAMPLES = {
   },
   "t559": {
     "ja": "先生はもう一度重要な箇所を要約した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141664",
     "author": "",
-    "vi": "Thầy giáo của chúng tôi lại nhắc lại những điểm quan trọng."
+    "vi": "Giáo viên tóm tắt lại những chỗ quan trọng."
   },
   "t560": {
     "ja": "用紙は３枚重ねて出してください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78860",
     "author": "mookeee",
-    "vi": "Đưa ba tờ giấy cho nhau."
+    "vi": "Vui lòng xếp chồng ba tờ giấy rồi nộp."
   },
   "x560-1": {
     "ja": "解答用紙に名前を書く。",
     "vi": "Viết tên vào phiếu trả lời.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x560-2": {
     "ja": "生徒は先生に答案用紙を提出した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "142722",
     "author": "",
-    "vi": "Người học sinh trao bài kiểm tra cho cô giáo."
+    "vi": "Học sinh nộp bài làm cho giáo viên."
   },
   "x560-3": {
     "ja": "試験の問題用紙を配る。",
     "vi": "Phát đề thi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t561": {
     "ja": "学んだ知識を実務に応用する。",
     "vi": "Tôi áp dụng kiến thức đã học vào công việc thực tế.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t562": {
     "ja": "最適な方法を選択した。",
     "vi": "Tôi đã lựa chọn phương pháp tối ưu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x562-1": {
     "ja": "どちらの選択肢も慎重に検討した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "200753",
     "author": "",
-    "vi": "Chúng tôi đã suy nghĩ cẩn thận về cả hai cách thay thế."
+    "vi": "Tôi đã cân nhắc kỹ cả hai lựa chọn."
   },
   "t563": {
     "ja": "次の言葉の中から当てはまるものを選びましょう。",
@@ -4919,10 +4853,10 @@ window.TANGO_EXAMPLES = {
   },
   "x563-1": {
     "ja": "彼はこの理論をこの場合にあてはめた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113705",
     "author": "",
-    "vi": "Ông ta áp dụng lý thuyết này vào trường hợp của mình."
+    "vi": "Anh ấy áp dụng lý thuyết này vào trường hợp đó."
   },
   "t564": {
     "ja": "この段落で筆者が意見を述べている。",
@@ -4937,51 +4871,47 @@ window.TANGO_EXAMPLES = {
     "page": 111
   },
   "x565-1": {
-    "ja": "口数が少なければ言い直しもたやすい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "173899",
-    "author": "",
-    "vi": "Ít nhất thì cũng được chữa lành sớm nhất."
+    "ja": "説明がわかりにくかったので、言い直した。",
+    "vi": "Vì lời giải thích khó hiểu nên tôi đã nói lại.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t566": {
     "ja": "何を考え込んじゃってるの。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "187558",
     "author": "",
-    "vi": "Một xu cho suy nghĩ của anh."
+    "vi": "Bạn đang mải suy nghĩ chuyện gì vậy?"
   },
   "t567": {
     "ja": "雨の日は外に出ないに限る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "189566",
     "author": "KK_kaku_",
-    "vi": "Đặt cược tốt nhất vào một ngày mưa là ở trong nhà."
+    "vi": "Vào ngày mưa, tốt nhất là không ra ngoài."
   },
   "t568": {
     "ja": "これはちょっと紛らわしいな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "9959651",
     "author": "small_snow",
-    "vi": "Điều này là một chút bối rối."
+    "vi": "Cái này hơi dễ nhầm lẫn nhỉ."
   },
   "t569": {
     "ja": "この問題はさっぱり分からない。",
     "vi": "Tôi hoàn toàn không hiểu bài này.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t570": {
     "ja": "その新聞記者はニュースを嗅ぎつける鋭い勘を持っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208817",
     "author": "",
-    "vi": "Người đưa tin có mũi để nghe tin tức."
+    "vi": "Nhà báo đó có trực giác sắc bén để đánh hơi tin tức."
   },
   "x570-1": {
-    "ja": "彼は直感で彼女の嘘をついているとわかった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "102030",
-    "author": "",
-    "vi": "Bằng trực giác hắn biết cô ta đang nói dối."
+    "ja": "彼は直感で、彼女が嘘をついていることがわかった。",
+    "vi": "Bằng trực giác, anh ấy nhận ra cô ấy đang nói dối.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t571": {
     "ja": "試験の本番が近づいてきて、緊張している。",
@@ -4991,27 +4921,25 @@ window.TANGO_EXAMPLES = {
   },
   "x571-1": {
     "ja": "当日雨天の場合は順延となります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123963",
     "author": "",
-    "vi": "Nếu trời mưa vào ngày đó, trận đấu sẽ bị hoãn lại cho đến ngày đẹp trời tiếp theo."
+    "vi": "Nếu hôm đó trời mưa, sự kiện sẽ được dời sang ngày sau."
   },
   "t572": {
-    "ja": "彼はしつこく退職を迫られました。",
-    "source": "Tatoeba · dịch máy",
-    "id": "113591",
-    "author": "",
-    "vi": "Anh ta bị lôi cuốn vào việc bỏ thuốc."
+    "ja": "試験の日が迫っている。",
+    "vi": "Ngày thi đang đến gần.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t573": {
     "ja": "必死な表情で走ってきた。",
     "vi": "Anh ấy chạy đến với vẻ mặt vô cùng khẩn trương.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x573-1": {
     "ja": "一生懸命勉強した。",
     "vi": "Tôi đã học hết sức mình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t574": {
     "ja": "受験生はいっせいに問題を読み始めた。",
@@ -5039,17 +4967,17 @@ window.TANGO_EXAMPLES = {
   },
   "t578": {
     "ja": "それは決して確実なことではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205238",
     "author": "",
-    "vi": "Chắc chắn là không."
+    "vi": "Điều đó hoàn toàn chưa chắc chắn."
   },
   "t579": {
     "ja": "学生はこれらの英語コースの中から１つを受講する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "184263",
     "author": "",
-    "vi": "Học sinh sẽ tham gia một khóa học tiếng Anh."
+    "vi": "Sinh viên chọn tham dự một trong các khóa tiếng Anh này."
   },
   "t580": {
     "ja": "講義の内容を、しっかり書き留める。",
@@ -5059,10 +4987,10 @@ window.TANGO_EXAMPLES = {
   },
   "t581": {
     "ja": "人生の目標を見失ってはいけない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144005",
     "author": "bunbuku",
-    "vi": "Bạn không được quên mục tiêu trong đời sống."
+    "vi": "Không được đánh mất mục tiêu cuộc đời."
   },
   "t582": {
     "ja": "大学では積極的に学ぼうとする心構えが必要だ。",
@@ -5073,14 +5001,14 @@ window.TANGO_EXAMPLES = {
   "x582-1": {
     "ja": "日々の心掛けが大切だ。",
     "vi": "Điều cần lưu tâm mỗi ngày rất quan trọng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t583": {
     "ja": "彼女は学問を愛する気持ちがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90684",
     "author": "",
-    "vi": "Cô ấy thích học hỏi."
+    "vi": "Cô ấy có niềm yêu thích học vấn."
   },
   "t584": {
     "ja": "この大学は科学の分野で知られている。",
@@ -5090,57 +5018,57 @@ window.TANGO_EXAMPLES = {
   },
   "x584-1": {
     "ja": "このジャンルの曲が好きです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "8585822",
     "author": "small_snow",
-    "vi": "Tôi thích loại nhạc này."
+    "vi": "Tôi thích những bài hát thuộc thể loại này."
   },
   "t585": {
     "ja": "彼女はその問題に取り組んでいる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92288",
     "author": "KK_kaku_",
-    "vi": "Cô ấy đang giải quyết vấn đề."
+    "vi": "Cô ấy đang nỗ lực giải quyết vấn đề đó."
   },
   "x585-1": {
     "ja": "社長が社員の主体的な取り組みを促した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74138",
     "author": "fcbond",
-    "vi": "Tổng thống khuyến khích các nhân viên hành động theo sáng kiến của họ."
+    "vi": "Giám đốc khuyến khích nhân viên chủ động thực hiện công việc."
   },
   "t586": {
     "ja": "その老人は生きる意欲をなくした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "206112",
     "author": "small_snow",
-    "vi": "Ông già mất ý chí để sống."
+    "vi": "Ông cụ đó đã mất đi ý chí sống."
   },
   "t587": {
     "ja": "彼はすばらしい考えを思い付いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113359",
     "author": "",
-    "vi": "Ông ấy đã nghĩ ra một ý tưởng tuyệt vời."
+    "vi": "Anh ấy nghĩ ra một ý tưởng tuyệt vời."
   },
   "x587-1": {
     "ja": "何てよい思いつきなのでしょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "187821",
     "author": "",
-    "vi": "Ý hay đấy!"
+    "vi": "Thật là một ý tưởng hay!"
   },
   "t588": {
     "ja": "彼は便利な機械を発明した。",
     "vi": "Anh ấy phát minh ra một chiếc máy hữu ích.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x588-1": {
     "ja": "その発明家は世界中に知られている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207182",
     "author": "",
-    "vi": "Nhà phát minh nổi tiếng khắp thế giới."
+    "vi": "Nhà phát minh đó được cả thế giới biết đến."
   },
   "t589": {
     "ja": "データを分析して、結果をレポートにまとめる。",
@@ -5162,29 +5090,29 @@ window.TANGO_EXAMPLES = {
   },
   "t592": {
     "ja": "国籍に関係なく誰でも受け入れる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "173041",
     "author": "",
-    "vi": "Chúng tôi chấp nhận bất cứ ai, bất kể quốc tịch nào."
+    "vi": "Tiếp nhận mọi người bất kể quốc tịch."
   },
   "t593": {
     "ja": "キャンパスを案内してもらえますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "225808",
     "author": "bunbuku",
-    "vi": "Cô có thể cho tôi xem khuôn viên trường được không?"
+    "vi": "Bạn có thể dẫn tôi tham quan khuôn viên trường không?"
   },
   "t594": {
     "ja": "今日は台風のため休講になった。",
     "vi": "Hôm nay buổi học bị hủy vì bão.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t595": {
     "ja": "講師は本題から脱線してしまった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "173292",
     "author": "",
-    "vi": "Diễn giả đi ra xa đề tài."
+    "vi": "Giảng viên đã đi lạc khỏi chủ đề chính."
   },
   "t596": {
     "ja": "先週、日本語の学会に出席した。",
@@ -5200,17 +5128,17 @@ window.TANGO_EXAMPLES = {
   },
   "t598": {
     "ja": "彼は論理的な推論で議論に勝つ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98860",
     "author": "",
-    "vi": "Ông thắng các lập luận của mình bằng những lập luận hợp lý."
+    "vi": "Anh ấy thắng cuộc tranh luận bằng suy luận logic."
   },
   "t599": {
     "ja": "彼らはその問題を詳細に論じた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97841",
     "author": "",
-    "vi": "Họ bàn bạc chi tiết về vấn đề này."
+    "vi": "Họ đã thảo luận chi tiết về vấn đề đó."
   },
   "t600": {
     "ja": "他人の論文を引用するときにはルールがある。",
@@ -5220,78 +5148,76 @@ window.TANGO_EXAMPLES = {
   },
   "t601": {
     "ja": "彼はフランス語を日本語に訳した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111056",
     "author": "",
-    "vi": "Ông dịch tiếng Pháp sang tiếng Nhật."
+    "vi": "Anh ấy dịch tiếng Pháp sang tiếng Nhật."
   },
   "t602": {
     "ja": "動画を編集する。",
     "vi": "Tôi chỉnh sửa video.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x602-1": {
     "ja": "編集者は原稿にさっと目を通した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83361",
     "author": "tommy__san",
-    "vi": "Người biên tập liếc qua bản thảo."
+    "vi": "Biên tập viên đọc lướt qua bản thảo."
   },
   "t603": {
     "ja": "以下は大統領の演説の要旨だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191219",
     "author": "",
-    "vi": "Đây là bản tóm tắt bài phát biểu của tổng thống."
+    "vi": "Sau đây là tóm tắt nội dung bài diễn văn của tổng thống."
   },
   "x603-1": {
     "ja": "彼の話の要点が理解できなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "115801",
     "author": "",
-    "vi": "Cô ấy không hiểu ý nghĩa câu chuyện của anh ta."
+    "vi": "Tôi không hiểu được điểm chính trong câu chuyện của anh ấy."
   },
   "t604": {
     "ja": "明確な陳述をしていただけませんか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80703",
     "author": "",
-    "vi": "Anh có thể nói rõ hơn không?"
+    "vi": "Anh/chị có thể trình bày rõ ràng được không?"
   },
   "t605": {
-    "ja": "質問があれば右手を挙げて下さい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "149532",
-    "author": "bunbuku",
-    "vi": "Nếu bạn có câu hỏi, xin hãy giơ tay phải lên."
+    "ja": "具体的な例を三つ挙げる。",
+    "vi": "Nêu ba ví dụ cụ thể.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t606": {
     "ja": "文の初めには大文字が用いられる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83692",
     "author": "mookeee",
-    "vi": "Một chữ viết hoa được dùng ở đầu một câu."
+    "vi": "Ở đầu câu, chữ cái viết hoa được sử dụng."
   },
   "t607": {
     "ja": "手書きだったので、その手紙はあまり読みやすくなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148534",
     "author": "bunbuku",
-    "vi": "Viết bằng tay, lá thư không dễ đọc."
+    "vi": "Vì được viết tay nên bức thư đó không dễ đọc lắm."
   },
   "t608": {
     "ja": "今こそ一気に取引をまとめるときだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172860",
     "author": "",
-    "vi": "Bây giờ là lúc thỏa thuận."
+    "vi": "Giờ chính là lúc hoàn tất giao dịch một mạch."
   },
   "t609": {
     "ja": "彼らは時をたがえず橋を完成した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96947",
     "author": "",
-    "vi": "Họ đã hoàn thành việc xây cầu đúng giờ."
+    "vi": "Họ đã hoàn thành cây cầu đúng thời hạn."
   },
   "t610": {
     "ja": "パソコンを起動する。",
@@ -5302,7 +5228,7 @@ window.TANGO_EXAMPLES = {
   "x610-1": {
     "ja": "パソコンを再起動してください。",
     "vi": "Hãy khởi động lại máy tính.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t611": {
     "ja": "このパソコンの本体は日本製だ。",
@@ -5311,21 +5237,19 @@ window.TANGO_EXAMPLES = {
     "page": 118
   },
   "t612": {
-    "ja": "今、キーボードがダブって見えるぐらい酔ってます。",
-    "source": "Tatoeba · dịch máy",
-    "id": "74635",
-    "author": "fcbond",
-    "vi": "Bây giờ tôi say đến nỗi thấy hai bàn phím."
+    "ja": "新しいキーボードを買った。",
+    "vi": "Tôi đã mua một chiếc bàn phím mới.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t613": {
-    "ja": "デイスプレイの明るさを調整した。",
+    "ja": "ディスプレイの明るさを調整した。",
     "vi": "Tôi điều chỉnh độ sáng màn hình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x613-1": {
     "ja": "ディスプレイに文字を表示する。",
     "vi": "Hiển thị chữ trên màn hình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t614": {
     "ja": "インターネットに接続して、検索する。",
@@ -5336,12 +5260,12 @@ window.TANGO_EXAMPLES = {
   "t615": {
     "ja": "必要な情報を検索する。",
     "vi": "Tôi tìm kiếm thông tin cần thiết.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t616": {
     "ja": "メールを担当者に転送した。",
     "vi": "Tôi chuyển tiếp email cho người phụ trách.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t617": {
     "ja": "パソコンで文書を作る。",
@@ -5352,14 +5276,14 @@ window.TANGO_EXAMPLES = {
   "t618": {
     "ja": "パスワードを設定する。",
     "vi": "Tôi cài đặt mật khẩu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t619": {
     "ja": "彼は作文の余白に自分の論評を書いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "106821",
     "author": "",
-    "vi": "Ông đã viết lời bình luận của mình ở lề của tác phẩm."
+    "vi": "Anh ấy viết lời nhận xét vào phần lề bài văn."
   },
   "t620": {
     "ja": "細いフォントを選んで、メールを書く。",
@@ -5370,7 +5294,7 @@ window.TANGO_EXAMPLES = {
   "t621": {
     "ja": "カーソルを右に動かす。",
     "vi": "Di chuyển con trỏ sang phải.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t622": {
     "ja": "文章が読みやすいように改行する。",
@@ -5380,15 +5304,15 @@ window.TANGO_EXAMPLES = {
   },
   "t623": {
     "ja": "グラウンドは白線で３つに区切られている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "225535",
     "author": "",
-    "vi": "Sân chơi được chia thành ba khu vực bởi những đường màu trắng."
+    "vi": "Sân được chia thành ba khu vực bằng vạch trắng."
   },
   "x623-1": {
     "ja": "仕事に区切りをつける。",
     "vi": "Tôi kết thúc một giai đoạn của công việc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t624": {
     "ja": "画像をコピーして、新規ファイルに貼り付ける。",
@@ -5410,39 +5334,39 @@ window.TANGO_EXAMPLES = {
   },
   "x626-1": {
     "ja": "工場は生産を縮小せざるをえなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "173722",
     "author": "tommy__san",
-    "vi": "Nhà máy phải cắt giảm sản xuất của nó."
+    "vi": "Nhà máy buộc phải thu hẹp sản xuất."
   },
   "t627": {
     "ja": "不要なファイルを消去した。",
     "vi": "Tôi xóa tệp không cần thiết.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t628": {
     "ja": "変更内容を上書き保存する。",
     "vi": "Lưu đè nội dung đã chỉnh sửa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t629": {
     "ja": "何をするにも順序を踏んでやりなさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "187590",
     "author": "",
-    "vi": "Cho dù anh có làm gì, anh cũng phải tuân theo đúng mệnh lệnh."
+    "vi": "Dù làm gì cũng hãy thực hiện theo trình tự."
   },
   "t630": {
     "ja": "印刷の誤りがたくさん見つかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "190002",
     "author": "bunbuku",
-    "vi": "Nhiều lỗi hình chữ nhật đã được tìm thấy."
+    "vi": "Phát hiện nhiều lỗi in ấn."
   },
   "x630-1": {
     "ja": "書類をプリントアウトした。",
     "vi": "Tôi in tài liệu ra.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t631": {
     "ja": "最近、プリンターの調子が悪い。",
@@ -5452,39 +5376,39 @@ window.TANGO_EXAMPLES = {
   },
   "t632": {
     "ja": "彼女はインクを机の上にこぼした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "93186",
     "author": "",
-    "vi": "Cô ta làm rơi mực lên bàn."
+    "vi": "Cô ấy làm đổ mực lên bàn."
   },
   "t633": {
     "ja": "IT企業の求人を探している。",
     "vi": "Tôi đang tìm tin tuyển dụng của công ty IT.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x633-1": {
     "ja": "私はその求人広告に応募したいと思います。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160178",
     "author": "arnab",
-    "vi": "Tôi nghĩ rằng tôi muốn nộp đơn xin việc trong quảng cáo."
+    "vi": "Tôi muốn ứng tuyển theo thông báo tuyển dụng đó."
   },
   "t634": {
     "ja": "銀行のIT部門を志望している。",
     "vi": "Tôi mong muốn ứng tuyển vào bộ phận IT của ngân hàng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x634-1": {
     "ja": "今回の模試も志望校合格範囲内か。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76152",
     "author": "mookeee",
-    "vi": "Có phải lần này điểm thi giả mạo của con trong phạm vi thi đậu của trường con yêu thích không?"
+    "vi": "Điểm thi thử lần này cũng nằm trong mức có thể đỗ trường nguyện vọng chứ?"
   },
   "x634-2": {
     "ja": "この大学が第一志望だ。",
     "vi": "Trường đại học này là nguyện vọng một của tôi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t635": {
     "ja": "いくつかの企業にエントリーした。",
@@ -5494,10 +5418,10 @@ window.TANGO_EXAMPLES = {
   },
   "x635-1": {
     "ja": "トムはエントリーシートを書いている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "2903639",
     "author": "tommy_san",
-    "vi": "Tom đang điền vào đơn xin việc."
+    "vi": "Tom đang điền đơn ứng tuyển."
   },
   "t636": {
     "ja": "福祉の仕事に携わりたい。",
@@ -5513,24 +5437,24 @@ window.TANGO_EXAMPLES = {
   },
   "t638": {
     "ja": "貴社の最寄り駅を教えて下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "183044",
     "author": "",
-    "vi": "Xin hãy cho tôi biết trạm gần nhất văn phòng anh."
+    "vi": "Xin quý công ty cho biết nhà ga gần nhất."
   },
   "x638-1": {
     "ja": "御社のお考えを先におっしゃってください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76178",
     "author": "mookeee",
-    "vi": "Xin hãy cho chúng tôi biết suy nghĩ của công ty anh về vấn đề này trước."
+    "vi": "Xin quý công ty vui lòng cho biết ý kiến trước."
   },
   "x638-2": {
     "ja": "弊社の会社案内を同封いたします。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83527",
     "author": "",
-    "vi": "Bao gồm là hồ sơ công ty của chúng tôi."
+    "vi": "Chúng tôi xin gửi kèm tài liệu giới thiệu công ty."
   },
   "t639": {
     "ja": "会社への手紙には会社名の後に「御中」と書く。",
@@ -5547,7 +5471,7 @@ window.TANGO_EXAMPLES = {
   "x640-1": {
     "ja": "面接で志望動機を話した。",
     "vi": "Tôi trình bày lý do ứng tuyển trong buổi phỏng vấn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t641": {
     "ja": "面接では入社したいという熱意を見せた。",
@@ -5564,37 +5488,37 @@ window.TANGO_EXAMPLES = {
   "t643": {
     "ja": "経験不問の求人を見つけた。",
     "vi": "Tôi tìm thấy tin tuyển dụng không yêu cầu kinh nghiệm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x643-1": {
     "ja": "この仕事は性別不問です。",
-    "vi": "Công việc này không yêu cầu giới tính.",
-    "source": "Ví dụ luyện tập"
+    "vi": "Công việc này không giới hạn giới tính.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x643-2": {
     "ja": "年齢は問わない。",
     "vi": "Không giới hạn độ tuổi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x643-3": {
     "ja": "年齢不問で募集している。",
     "vi": "Đang tuyển dụng không giới hạn tuổi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t644": {
     "ja": "利用時間を制限する。",
     "vi": "Giới hạn thời gian sử dụng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x644-1": {
     "ja": "速度制限を守って運転する。",
     "vi": "Tôi lái xe tuân thủ giới hạn tốc độ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x644-2": {
     "ja": "会場には人数制限がある。",
     "vi": "Địa điểm tổ chức có giới hạn số người.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t645": {
     "ja": "私の趣味・特技は、テニスと料理です。",
@@ -5611,7 +5535,7 @@ window.TANGO_EXAMPLES = {
   "x646-1": {
     "ja": "チームでは協調性が求められる。",
     "vi": "Tinh thần hợp tác là điều cần thiết trong nhóm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t647": {
     "ja": "日本の会社では協調性が肝心だ。",
@@ -5621,20 +5545,20 @@ window.TANGO_EXAMPLES = {
   },
   "t648": {
     "ja": "彼はわずかな収入を精一杯活かした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110252",
     "author": "",
-    "vi": "Ông đã tận dụng thu nhập nhỏ của mình."
+    "vi": "Anh ấy tận dụng tối đa khoản thu nhập ít ỏi của mình."
   },
   "t649": {
     "ja": "面接で自分の強みをアピールする。",
     "vi": "Tôi làm nổi bật ưu điểm của mình trong buổi phỏng vấn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x649-1": {
     "ja": "自己アピールを練習した。",
     "vi": "Tôi luyện tập phần giới thiệu và thể hiện bản thân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t650": {
     "ja": "面接の質問に、しっかり対応できたと思う。",
@@ -5645,7 +5569,7 @@ window.TANGO_EXAMPLES = {
   "t651": {
     "ja": "二社が合同で説明会を開く。",
     "vi": "Hai công ty cùng tổ chức buổi giới thiệu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t652": {
     "ja": "この会社では語学のできる人が望ましいそうだ。",
@@ -5660,21 +5584,19 @@ window.TANGO_EXAMPLES = {
     "page": 125
   },
   "x653-1": {
-    "ja": "フランス料理は私の甚だ好む所だ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "1172729",
-    "author": "mookeee",
-    "vi": "Tôi rất thích đồ ăn Pháp."
+    "ja": "彼女はフランス料理を好む。",
+    "vi": "Cô ấy thích món ăn Pháp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t654": {
     "ja": "公平な判断が必要だ。",
     "vi": "Cần có sự đánh giá công bằng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x654-1": {
     "ja": "公正な選考を行う。",
     "vi": "Tiến hành tuyển chọn công minh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t655": {
     "ja": "せめて、一社だけでも内定が欲しい。",
@@ -5697,38 +5619,38 @@ window.TANGO_EXAMPLES = {
   "t658": {
     "ja": "内定を辞退した。",
     "vi": "Tôi đã từ chối lời mời tuyển dụng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t659": {
     "ja": "週間契約の特別料金はありますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148141",
     "author": "",
-    "vi": "Có tỷ lệ hàng tuần không?"
+    "vi": "Có mức giá đặc biệt cho hợp đồng theo tuần không?"
   },
   "x659-1": {
     "ja": "短期契約社員達は予告なしに解雇された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "127365",
     "author": "",
-    "vi": "Các nhân viên hợp đồng ngắn hạn bị sa thải mà không thông báo gì."
+    "vi": "Những nhân viên hợp đồng ngắn hạn bị sa thải mà không được báo trước."
   },
   "x659-2": {
     "ja": "契約書に名前を署名してください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "176547",
     "author": "",
-    "vi": "Hãy ký tên vào hợp đồng."
+    "vi": "Vui lòng ký tên vào hợp đồng."
   },
   "t660": {
     "ja": "来月新しい会社に入社する。",
     "vi": "Tôi vào làm tại công ty mới vào tháng tới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x660-1": {
     "ja": "彼は先月退社した。",
     "vi": "Anh ấy nghỉ việc ở công ty tháng trước.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t661": {
     "ja": "社会人と学生との違いを心得ておく。",
@@ -5750,43 +5672,41 @@ window.TANGO_EXAMPLES = {
   },
   "x663-1": {
     "ja": "初期の自覚症状としては、排尿障害がありますが、多くの場合、はっきりとした症状がありません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74095",
     "author": "fcbond",
-    "vi": "Một trong những triệu chứng đáng chú ý ban đầu là vấn đề tiểu, nhưng thường thì không có triệu chứng rõ ràng."
+    "vi": "Các triệu chứng tự nhận thấy ở giai đoạn đầu gồm khó tiểu, nhưng phần lớn trường hợp không có biểu hiện rõ ràng."
   },
   "t664": {
-    "ja": "いよいよ薄暮、もうすぐ宵闇。",
-    "source": "Tatoeba · dịch máy",
-    "id": "76857",
-    "author": "mookeee",
-    "vi": "Nó ngày càng tối đi, sắp tối rồi."
+    "ja": "いよいよ明日が試験だ。",
+    "vi": "Cuối cùng ngày thi cũng đến, chính là ngày mai.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t665": {
     "ja": "大企業が業界を支配しています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137598",
     "author": "",
-    "vi": "Các công ty lớn trong ngành công nghiệp này gọi tất cả các cảnh quay."
+    "vi": "Các doanh nghiệp lớn đang thống trị ngành này."
   },
   "x665-1": {
     "ja": "その会社は一流企業です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "211822",
     "author": "mookeee",
-    "vi": "Công ty đó là một trong những công ty tốt nhất."
+    "vi": "Công ty đó là doanh nghiệp hàng đầu."
   },
   "x665-2": {
     "ja": "中小企業で働いている。",
     "vi": "Tôi làm việc ở một doanh nghiệp vừa và nhỏ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t666": {
     "ja": "大手銀行の大半がこの制度を導入している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137517",
     "author": "bunbuku",
-    "vi": "Phần lớn các ngân hàng lớn đang giới thiệu hệ thống này."
+    "vi": "Phần lớn các ngân hàng lớn đang áp dụng chế độ này."
   },
   "t667": {
     "ja": "私の会社は日本を代表するメーカーの一つだ。",
@@ -5801,44 +5721,40 @@ window.TANGO_EXAMPLES = {
     "page": 127
   },
   "t669": {
-    "ja": "彼女の事業は会社の組織になった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "94355",
-    "author": "",
-    "vi": "Việc kinh doanh của cô ấy đã được kết hợp."
+    "ja": "会社の組織を見直す。",
+    "vi": "Xem xét lại cơ cấu tổ chức công ty.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t670": {
     "ja": "彼は従業員のほとんどを首にした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104348",
     "author": "",
-    "vi": "Hắn đã sa thải hầu hết người của hắn."
+    "vi": "Anh ấy sa thải hầu hết nhân viên."
   },
   "x670-1": {
     "ja": "労働者は一般に１日に８時間働く。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77366",
     "author": "arnab",
-    "vi": "Người lao công, theo quy định, làm việc 8 tiếng một ngày."
+    "vi": "Người lao động thường làm việc tám giờ một ngày."
   },
   "t671": {
-    "ja": "新入社員は初めての失敗をうまくいいぬけた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "145215",
-    "author": "",
-    "vi": "Nhân viên mới đã bỏ qua sai lầm đầu tiên của mình."
+    "ja": "新入社員に仕事の流れを説明した。",
+    "vi": "Tôi giải thích quy trình công việc cho nhân viên mới.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t672": {
     "ja": "彼女は派遣社員です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87570",
     "author": "",
-    "vi": "Cô ta chỉ là tạm thời thôi."
+    "vi": "Cô ấy là nhân viên phái cử."
   },
   "x672-1": {
     "ja": "派遣会社に登録した。",
     "vi": "Tôi đăng ký với công ty cung ứng nhân lực.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t673": {
     "ja": "彼は社長でもあり、オーナーでもある。",
@@ -5848,17 +5764,17 @@ window.TANGO_EXAMPLES = {
   },
   "t674": {
     "ja": "彼はどこかの会社の重役に違いない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111675",
     "author": "",
-    "vi": "Phải có ai đó làm giám đốc điều hành trong một công ty nào đó."
+    "vi": "Anh ấy chắc hẳn là lãnh đạo cấp cao của một công ty nào đó."
   },
   "x674-1": {
     "ja": "彼は役員の地位をねらっている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99412",
     "author": "bunbuku",
-    "vi": "Anh ta nhắm vào chức giám đốc."
+    "vi": "Anh ấy đang nhắm đến vị trí thành viên ban lãnh đạo."
   },
   "t675": {
     "ja": "オフィスが郊外に移転した。",
@@ -5873,45 +5789,43 @@ window.TANGO_EXAMPLES = {
     "page": 129
   },
   "x676-1": {
-    "ja": "健康であれば、当然医療費を抑制できる。健康であれば働くことが出来、年金支給開始年齢の引き上げと支給額の抑制に役立つ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "175523",
-    "author": "",
-    "vi": "Những người làm việc, khỏe mạnh góp phần làm giảm chi phí y tế, tăng độ tuổi thích hợp để hưởng lợi và giảm chi phí."
+    "ja": "今月の手当の支給額を確認した。",
+    "vi": "Tôi kiểm tra số tiền phụ cấp được chi trả trong tháng này.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t677": {
     "ja": "彼は若いうちに出世した。",
     "vi": "Anh ấy đã thăng tiến từ khi còn trẻ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t678": {
     "ja": "彼女は先輩を追い越して昇進した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88233",
     "author": "",
-    "vi": "Cô ấy được thăng chức trên đầu học sinh năm cuối."
+    "vi": "Cô ấy được thăng chức vượt qua những người vào trước."
   },
   "t679": {
     "ja": "会社は彼の転勤願いを却下した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "185236",
     "author": "",
-    "vi": "Công ty từ chối yêu cầu thuyên chuyển của ông ta."
+    "vi": "Công ty bác bỏ đơn xin chuyển công tác của anh ấy."
   },
   "t680": {
     "ja": "新任の部長が着任した。",
     "vi": "Trưởng phòng mới đã đến nhận chức.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x680-1": {
     "ja": "父は大阪に単身赴任している。",
     "vi": "Bố tôi đi làm xa một mình ở Osaka.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x680-2": {
     "ja": "東京の支店に赴任する。",
     "vi": "Tôi đi nhận chức tại chi nhánh Tokyo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t681": {
     "ja": "この会社は有給休暇が取りやすい。",
@@ -5922,7 +5836,7 @@ window.TANGO_EXAMPLES = {
   "x681-1": {
     "ja": "明日は有休を取る。",
     "vi": "Ngày mai tôi nghỉ phép có lương.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t682": {
     "ja": "ある日、人事の担当者に呼ばれた。",
@@ -5932,10 +5846,10 @@ window.TANGO_EXAMPLES = {
   },
   "t683": {
     "ja": "彼は会社にとって重要な人材だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109063",
     "author": "bunbuku",
-    "vi": "Anh ta là một món hàng có giá trị cho công ty chúng ta."
+    "vi": "Anh ấy là nhân sự quan trọng đối với công ty."
   },
   "t684": {
     "ja": "会社が忙しくなり、人手が足りない。",
@@ -5946,7 +5860,7 @@ window.TANGO_EXAMPLES = {
   "x684-1": {
     "ja": "人手不足で店が忙しい。",
     "vi": "Cửa hàng bận rộn vì thiếu nhân lực.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t685": {
     "ja": "お店や商品のモニターをして、ポイントをもらった。",
@@ -5956,24 +5870,24 @@ window.TANGO_EXAMPLES = {
   },
   "t686": {
     "ja": "彼女は会社の業績を丹念に調べた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90776",
     "author": "",
-    "vi": "Cô ta đã điều tra kỹ hồ sơ xuất khẩu của công ty."
+    "vi": "Cô ấy đã tìm hiểu kỹ kết quả kinh doanh của công ty."
   },
   "t687": {
     "ja": "健康が私の唯一の資本です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "175537",
     "author": "",
-    "vi": "Sức khỏe của tôi là vốn duy nhất của tôi."
+    "vi": "Sức khỏe là vốn liếng duy nhất của tôi."
   },
   "x687-1": {
     "ja": "この計画の資本金が用意された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "222211",
     "author": "",
-    "vi": "Thủ đô của kế hoạch này đã được chuẩn bị."
+    "vi": "Vốn để thực hiện kế hoạch này đã được chuẩn bị."
   },
   "t688": {
     "ja": "社長が今後の方針を述べた。",
@@ -5983,10 +5897,10 @@ window.TANGO_EXAMPLES = {
   },
   "t689": {
     "ja": "隣人を愛するのは我々のつとめだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77745",
     "author": "mookeee",
-    "vi": "Yêu thương người lân cận là bổn phận của chúng ta."
+    "vi": "Yêu thương người láng giềng là bổn phận của chúng ta."
   },
   "t690": {
     "ja": "あの企業は時代に合った製品を開発している。",
@@ -5996,10 +5910,10 @@ window.TANGO_EXAMPLES = {
   },
   "t691": {
     "ja": "売れ行きは目標に達しなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121474",
     "author": "",
-    "vi": "Việc bán hàng không đạt mục tiêu."
+    "vi": "Doanh số bán hàng không đạt mục tiêu."
   },
   "t692": {
     "ja": "商品がヒットして、売り上げが伸びた。",
@@ -6009,17 +5923,17 @@ window.TANGO_EXAMPLES = {
   },
   "x692-1": {
     "ja": "重税とセールス不振のために会社は倒産した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1734002",
     "author": "mookeee",
-    "vi": "Thuế cao và doanh thu thấp đã phá sản công ty."
+    "vi": "Công ty phá sản vì thuế nặng và tình hình kinh doanh kém."
   },
   "t693": {
     "ja": "彼らはコストを押さえようとしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98086",
     "author": "huizi99",
-    "vi": "Họ đang cố giảm chi phí."
+    "vi": "Họ đang cố gắng kiềm chế chi phí."
   },
   "t694": {
     "ja": "大きな仕事が終わり、責任を果たした。",
@@ -6028,18 +5942,16 @@ window.TANGO_EXAMPLES = {
     "vi": "Tôi hoàn thành công việc lớn và làm tròn trách nhiệm."
   },
   "t695": {
-    "ja": "美の認識は倫理の検査となり得る。",
-    "source": "Tatoeba · dịch máy",
-    "id": "85557",
-    "author": "",
-    "vi": "Nhận thức về cái đẹp là một thử thách đạo đức."
+    "ja": "仕事を通じて貴重な経験を得た。",
+    "vi": "Tôi đã có được kinh nghiệm quý giá thông qua công việc.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t696": {
     "ja": "急所を除くすべての攻撃を認める。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74593",
     "author": "fcbond",
-    "vi": "Tôi cho phép tất cả các cuộc tấn công ngoại trừ các cơ quan trọng yếu."
+    "vi": "Trừ những đòn đánh vào chỗ hiểm, mọi đòn tấn công đều được cho phép."
   },
   "t697": {
     "ja": "日本でビジネスチャンスをつかみたい。",
@@ -6049,10 +5961,10 @@ window.TANGO_EXAMPLES = {
   },
   "x697-1": {
     "ja": "彼は一介のビジネスマンにすぎない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110032",
     "author": "",
-    "vi": "Anh ta chẳng là gì ngoài một doanh nhân."
+    "vi": "Anh ấy chỉ là một doanh nhân bình thường."
   },
   "t698": {
     "ja": "希望していた仕事に就くことができた。",
@@ -6073,42 +5985,40 @@ window.TANGO_EXAMPLES = {
     "page": 133
   },
   "t701": {
-    "ja": "めんどりは卵がかえるまで抱く。",
-    "source": "Tatoeba · dịch máy",
-    "id": "194575",
-    "author": "",
-    "vi": "Con gà mái ngồi trên trứng cho đến khi chúng nở."
+    "ja": "彼は将来に大きな夢を抱いている。",
+    "vi": "Anh ấy ấp ủ ước mơ lớn cho tương lai.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t702": {
-    "ja": "明日の予定を打ち合わせする。",
+    "ja": "明日の予定について打ち合わせをする。",
     "vi": "Chúng tôi họp bàn về lịch ngày mai.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x702-1": {
     "ja": "その仕事をブラウン氏と打ち合わせた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "210335",
     "author": "",
-    "vi": "Tôi đã sắp xếp công việc với ông Brown."
+    "vi": "Tôi đã bàn bạc về công việc đó với ông Brown."
   },
   "t703": {
     "ja": "明後日のアポイントを取りたいのですが。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "403781",
     "author": "blay_paul",
-    "vi": "Tôi muốn hẹn ngày kia."
+    "vi": "Tôi muốn đặt một cuộc hẹn vào ngày kia."
   },
   "x703-1": {
     "ja": "アポなしで訪問するのは避けよう。",
     "vi": "Hãy tránh đến thăm mà không hẹn trước.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x703-2": {
     "ja": "伊藤さんにアポ取っておいてくれる？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191151",
     "author": "wakatyann630",
-    "vi": "Cô sẽ hẹn với ông lto chứ?"
+    "vi": "Bạn có thể hẹn trước với anh/chị Ito giúp tôi không?"
   },
   "t704": {
     "ja": "今日は朝から電話の応対で忙しい。",
@@ -6119,7 +6029,7 @@ window.TANGO_EXAMPLES = {
   "x704-1": {
     "ja": "担当者が来客に応接した。",
     "vi": "Người phụ trách tiếp đón khách.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t705": {
     "ja": "部長に伝言をお願いできますか。",
@@ -6129,10 +6039,10 @@ window.TANGO_EXAMPLES = {
   },
   "t706": {
     "ja": "いずれ改めてお伺いいたします。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "229099",
     "author": "",
-    "vi": "Tôi sẽ gọi lại cho anh."
+    "vi": "Hôm nào đó tôi sẽ lại đến thăm quý vị."
   },
   "t707": {
     "ja": "この件は上司にじかに報告した方がいい。",
@@ -6142,20 +6052,20 @@ window.TANGO_EXAMPLES = {
   },
   "t708": {
     "ja": "プロジェクトの経過は下記の通りです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "196878",
     "author": "wat",
-    "vi": "Tình trạng của dự án như sau."
+    "vi": "Tiến độ của dự án như trình bày dưới đây."
   },
   "x708-1": {
     "ja": "プロジェクトチームに参加した。",
     "vi": "Tôi tham gia nhóm dự án.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t709": {
     "ja": "その発言の意図を確認した。",
     "vi": "Tôi xác nhận ý định đằng sau phát ngôn đó.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t710": {
     "ja": "新たなプロジェクトが進んでいる。",
@@ -6164,33 +6074,31 @@ window.TANGO_EXAMPLES = {
     "page": 134
   },
   "t711": {
-    "ja": "彼は足を組んで黙って座っていた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "102680",
-    "author": "",
-    "vi": "Ông ngồi lặng lẽ với đôi chân của mình vượt qua."
+    "ja": "新しいプロジェクトのためにチームを組む。",
+    "vi": "Thành lập nhóm để thực hiện dự án mới.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t712": {
     "ja": "海外の企業と取引きをしている。",
     "vi": "Chúng tôi giao dịch với doanh nghiệp nước ngoài.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x712-1": {
     "ja": "クライアントの要望を確認した。",
     "vi": "Tôi xác nhận yêu cầu của khách hàng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x712-2": {
     "ja": "長年その店と取り引きしている。",
     "vi": "Chúng tôi làm ăn với cửa hàng đó nhiều năm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x712-3": {
     "ja": "彼は取引先に照会状を書いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104512",
     "author": "bunbuku",
-    "vi": "Ông ấy đã viết một lá thư điều tra để liên lạc làm ăn với ông ấy."
+    "vi": "Anh ấy viết thư hỏi thông tin đối tác kinh doanh."
   },
   "t713": {
     "ja": "デザイナーにパンフレットのデザインを依頼する。",
@@ -6200,10 +6108,10 @@ window.TANGO_EXAMPLES = {
   },
   "t714": {
     "ja": "支払いは全部私にまかせて下さい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168197",
     "author": "",
-    "vi": "Tất cả là do tôi."
+    "vi": "Xin cứ giao toàn bộ việc thanh toán cho tôi."
   },
   "t715": {
     "ja": "仕事の依頼を引き受けた。",
@@ -6226,7 +6134,7 @@ window.TANGO_EXAMPLES = {
   "t718": {
     "ja": "今月の目標を達成した。",
     "vi": "Tôi đã đạt mục tiêu tháng này.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t719": {
     "ja": "彼は、いつも効率よく作業を進める。",
@@ -6237,7 +6145,7 @@ window.TANGO_EXAMPLES = {
   "t720": {
     "ja": "その件は保留にした。",
     "vi": "Vấn đề đó được tạm hoãn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t721": {
     "ja": "ミスが見つかったので、もう一度やり直した。",
@@ -6247,17 +6155,17 @@ window.TANGO_EXAMPLES = {
   },
   "t722": {
     "ja": "彼らはその件について私に尋ねた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97955",
     "author": "",
-    "vi": "Họ hỏi tôi về vấn đề này."
+    "vi": "Họ hỏi tôi về việc đó."
   },
   "x722-1": {
     "ja": "内容が件名で判断出来ますので、記入をお願い致します。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "75831",
     "author": "mookeee",
-    "vi": "Tôi sử dụng dòng chủ đề để xác định nội dung của nó vì vậy xin vui lòng điền vào."
+    "vi": "Vui lòng điền tiêu đề vì có thể xác định nội dung dựa vào tiêu đề."
   },
   "t723": {
     "ja": "急用ができ、午後の会議に出られなくなった。",
@@ -6273,10 +6181,10 @@ window.TANGO_EXAMPLES = {
   },
   "x724-1": {
     "ja": "今すぐいるんだ、大至急お願い！",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172835",
     "author": "KK_kaku_",
-    "vi": "Tôi cần nó hôm qua."
+    "vi": "Tôi cần ngay bây giờ, xin hãy làm gấp!"
   },
   "t725": {
     "ja": "仕事の手順を早く覚えたい。",
@@ -6292,17 +6200,17 @@ window.TANGO_EXAMPLES = {
   },
   "t727": {
     "ja": "私のおじいちゃんは大工です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "164274",
     "author": "tommy_san",
-    "vi": "Ông nội tôi là thợ mộc."
+    "vi": "Ông tôi là thợ mộc."
   },
   "t728": {
     "ja": "彼はこのビルのガードマンだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113794",
     "author": "",
-    "vi": "Hắn là người canh gác trong tòa nhà này."
+    "vi": "Anh ấy là nhân viên bảo vệ tòa nhà này."
   },
   "t729": {
     "ja": "地位の高い人とは少し話しにくい。",
@@ -6312,38 +6220,38 @@ window.TANGO_EXAMPLES = {
   },
   "x729-1": {
     "ja": "彼の公式の肩書きは環境庁長官です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "117475",
     "author": "mookeee",
-    "vi": "Danh hiệu chính thức của anh ta là Giám đốc cục môi trường."
+    "vi": "Chức danh chính thức của ông ấy là người đứng đầu Cơ quan Môi trường."
   },
   "x729-2": {
     "ja": "もとは相当の身分の人だったそうです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "193186",
     "author": "",
-    "vi": "Người ta nói ông là một người có địa vị đáng kính."
+    "vi": "Nghe nói trước đây người đó có địa vị khá cao."
   },
   "t730": {
     "ja": "彼は目上の人に対して丁重である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99494",
     "author": "",
-    "vi": "Người đó cư xử lễ phép với cấp trên."
+    "vi": "Anh ấy cư xử lễ phép với những người bề trên."
   },
   "x730-1": {
     "ja": "目下の者をないがしろにするな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79919",
     "author": "",
-    "vi": "Đừng bỏ qua cấp dưới của anh."
+    "vi": "Đừng xem nhẹ những người dưới mình."
   },
   "t731": {
     "ja": "親に対して敬意を表さなければいけない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144835",
     "author": "",
-    "vi": "Bạn nên tôn trọng cha mẹ."
+    "vi": "Phải thể hiện sự kính trọng đối với cha mẹ."
   },
   "t732": {
     "ja": "目上の人を心から敬う。",
@@ -6353,25 +6261,25 @@ window.TANGO_EXAMPLES = {
   },
   "t733": {
     "ja": "間髪を入れず、迅速かつ的確な応対、畏れ入ります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "183700",
     "author": "",
-    "vi": "Một câu trả lời chính xác, đầy chớp nhoáng, tôi có thể nói gì?"
+    "vi": "Xin cảm ơn sự xử lý nhanh chóng, chính xác và không hề chậm trễ của anh/chị."
   },
   "t734": {
     "ja": "先輩が私に忠告してくれた。",
     "vi": "Đàn anh đã khuyên bảo tôi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x734-1": {
     "ja": "友達にアドバイスを求めた。",
     "vi": "Tôi xin lời khuyên từ bạn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t735": {
     "ja": "新人の学習をサポートする。",
     "vi": "Tôi hỗ trợ việc học của nhân viên mới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t736": {
     "ja": "部下に対していばる上司には、なりたくない。",
@@ -6381,10 +6289,10 @@ window.TANGO_EXAMPLES = {
   },
   "t737": {
     "ja": "彼女はその仕事を私に押し付けた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92472",
     "author": "",
-    "vi": "Cô ta ép tôi làm việc đó."
+    "vi": "Cô ấy đùn đẩy công việc đó cho tôi."
   },
   "t738": {
     "ja": "先生、久しくご無沙汰しております。",
@@ -6406,10 +6314,10 @@ window.TANGO_EXAMPLES = {
   },
   "t741": {
     "ja": "本能に従うと道を誤ることが多い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81463",
     "author": "",
-    "vi": "Bản năng thường là một hướng dẫn kém."
+    "vi": "Làm theo bản năng thường khiến người ta chọn sai đường."
   },
   "t742": {
     "ja": "上司は私の話を、いつもうなずきながら聞いてくれる。",
@@ -6425,15 +6333,15 @@ window.TANGO_EXAMPLES = {
   },
   "t744": {
     "ja": "その男は私の足を踏んだのにわびることさえしなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208049",
     "author": "bunbuku",
-    "vi": "Người đàn ông đó không xin lỗi tôi vì đã dẫm lên chân tôi."
+    "vi": "Người đàn ông đó giẫm lên chân tôi mà thậm chí không xin lỗi."
   },
   "x744-1": {
     "ja": "迷惑をかけたことをおわびします。",
     "vi": "Tôi xin lỗi vì đã gây phiền hà.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t745": {
     "ja": "上司にやる気をアピールして、プロジェクトに参加した。",
@@ -6443,10 +6351,10 @@ window.TANGO_EXAMPLES = {
   },
   "t746": {
     "ja": "彼女はすぐにお世辞に乗りやすい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92749",
     "author": "",
-    "vi": "Nàng dễ bị tâng bốc."
+    "vi": "Cô ấy dễ bị những lời nịnh hót làm mềm lòng."
   },
   "t747": {
     "ja": "上司にごまをするなんて嫌だ。",
@@ -6456,10 +6364,10 @@ window.TANGO_EXAMPLES = {
   },
   "x747-1": {
     "ja": "ボブは本当にごますりだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "195982",
     "author": "arnab",
-    "vi": "Bob đúng là một cái mũi nâu."
+    "vi": "Bob thực sự là một kẻ nịnh bợ."
   },
   "t748": {
     "ja": "夏と冬に、クライアントに上等なワインを贈る。",
@@ -6469,71 +6377,71 @@ window.TANGO_EXAMPLES = {
   },
   "x748-1": {
     "ja": "高級な品物を買う事は、結局は損にならない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "173223",
     "author": "",
-    "vi": "Về lâu về dài, người ta trả tiền để mua những hàng hóa chất lượng cao."
+    "vi": "Mua hàng chất lượng cao thì xét cho cùng cũng không bị thiệt."
   },
   "t749": {
     "ja": "残業が毎日続くのは苦痛だ。",
-    "vi": "Tăng ca liên tục mỗi ngày thật khổ sở.",
+    "vi": "Việc phải tăng ca liên tục mỗi ngày thật khổ sở.",
     "source": "Tango 2500 N2 (hiệu chỉnh OCR)",
     "page": 139
   },
   "t750": {
     "ja": "スミス夫人は車で教会に行きます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "214218",
     "author": "mookeee",
-    "vi": "Bà Smith đi nhà thờ bằng xe hơi."
+    "vi": "Bà Smith đi nhà thờ bằng ô tô."
   },
   "x750-1": {
     "ja": "婦人に開放されている職業は多い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84970",
     "author": "",
-    "vi": "Có nhiều nghề dành cho phụ nữ."
+    "vi": "Có nhiều nghề mở cửa cho phụ nữ."
   },
   "t751": {
     "ja": "父はこの道２０年のベテランです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84728",
     "author": "bunbuku",
-    "vi": "Cha tôi đã làm công việc này 20 năm rồi."
+    "vi": "Bố tôi là người có hai mươi năm kinh nghiệm trong nghề này."
   },
   "t752": {
     "ja": "私はまだ平社員だ。",
     "vi": "Tôi vẫn là nhân viên thường.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t753": {
     "ja": "彼は今年退職する。",
     "vi": "Anh ấy nghỉ việc trong năm nay.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x753-1": {
     "ja": "彼は１００万ドルの退職金をもらった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "115325",
     "author": "",
-    "vi": "Anh ta được trả 1 triệu đô tiền trợ cấp hưu trí."
+    "vi": "Anh ấy nhận một triệu đô la tiền trợ cấp nghỉ việc."
   },
   "x753-2": {
     "ja": "上司に退職届を出した。",
     "vi": "Tôi nộp đơn xin nghỉ việc cho cấp trên.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x753-3": {
     "ja": "父は六十歳で定年退職した。",
     "vi": "Bố tôi nghỉ hưu đúng tuổi vào năm 60 tuổi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x753-4": {
     "ja": "本気で会社辞めること考えてるの？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "2303016",
     "author": "tommy_san",
-    "vi": "Anh thật sự nghĩ về việc nghỉ việc sao?"
+    "vi": "Bạn thực sự đang cân nhắc nghỉ việc ở công ty sao?"
   },
   "t754": {
     "ja": "もっとかせげる会社に転職したい。",
@@ -6543,10 +6451,10 @@ window.TANGO_EXAMPLES = {
   },
   "t755": {
     "ja": "彼が首になるのも無理はない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "226148",
     "author": "",
-    "vi": "Anh ta có thể bị sa thải."
+    "vi": "Việc anh ấy bị sa thải cũng là dễ hiểu."
   },
   "t756": {
     "ja": "会社の売り上げが下がり、リストラされた。",
@@ -6563,57 +6471,55 @@ window.TANGO_EXAMPLES = {
   "t758": {
     "ja": "準備は着々と進んでいる。",
     "vi": "Công tác chuẩn bị đang tiến triển từng bước vững chắc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t759": {
     "ja": "フリーな時間を楽しむ。",
     "vi": "Tôi tận hưởng thời gian tự do.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x759-1": {
     "ja": "商品に関するお問い合わせは、フリーダイヤルをご利用ください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147117",
     "author": "mookeee",
-    "vi": "Xin hãy dùng số điện thoại miễn phí của chúng tôi để gọi về hàng hóa."
+    "vi": "Nếu có câu hỏi về sản phẩm, vui lòng sử dụng số điện thoại miễn cước."
   },
   "t760": {
     "ja": "彼女は不平を並べてばかりいます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86977",
     "author": "",
-    "vi": "Cô ta chẳng làm gì ngoài việc phàn nàn."
+    "vi": "Cô ấy chỉ toàn than phiền."
   },
   "x760-1": {
     "ja": "君の不平不満にはうんざりだよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "178069",
     "author": "KK_kaku_",
-    "vi": "Tôi mệt mỏi với khiếu nại của anh rồi."
+    "vi": "Tôi đã chán ngấy những lời bất bình và bất mãn của bạn."
   },
   "t761": {
     "ja": "試験の結果に満足している。",
     "vi": "Tôi hài lòng với kết quả thi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x761-1": {
     "ja": "自己満足で終わらないようにする。",
     "vi": "Tôi cố gắng tránh dừng lại ở sự tự mãn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t762": {
-    "ja": "他人には辛抱するようにしなさい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "138554",
-    "author": "",
-    "vi": "Hãy kiên nhẫn với người khác."
+    "ja": "少し辛抱すれば、状況はよくなる。",
+    "vi": "Nếu kiên nhẫn chịu đựng một chút, tình hình sẽ tốt lên.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x762-1": {
     "ja": "彼女は君ほどしんぼう強くない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90343",
     "author": "",
-    "vi": "Cô ấy không kiên nhẫn như anh."
+    "vi": "Cô ấy không kiên nhẫn bằng bạn."
   },
   "t763": {
     "ja": "嫌なことがあっても、辞めずにぐっと我慢する。",
@@ -6623,10 +6529,10 @@ window.TANGO_EXAMPLES = {
   },
   "t764": {
     "ja": "両親は子供達の教育に責任を負う。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78013",
     "author": "mookeee",
-    "vi": "Cha mẹ chịu trách nhiệm về giáo dục con cái."
+    "vi": "Cha mẹ chịu trách nhiệm về việc giáo dục con cái."
   },
   "t765": {
     "ja": "会社の雰囲気に溶け込めず、転職した。",
@@ -6636,10 +6542,10 @@ window.TANGO_EXAMPLES = {
   },
   "t766": {
     "ja": "彼らはやむを得ず出発を延期した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97606",
     "author": "bunbuku",
-    "vi": "Họ buộc phải hoãn chuyến đi."
+    "vi": "Họ bất đắc dĩ phải hoãn việc khởi hành."
   },
   "t767": {
     "ja": "退職して、自分の会社を立ち上げた。",
@@ -6661,15 +6567,15 @@ window.TANGO_EXAMPLES = {
   },
   "t770": {
     "ja": "彼はそのことをもう悔やんでいた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113188",
     "author": "",
-    "vi": "Hắn đã hối hận rồi."
+    "vi": "Anh ấy đã hối hận về chuyện đó rồi."
   },
   "x770-1": {
     "ja": "もっと勉強すればよかったと後悔した。",
     "vi": "Tôi hối hận vì đã không học nhiều hơn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t771": {
     "ja": "退職は、しばらく見送ることにした。",
@@ -6679,24 +6585,24 @@ window.TANGO_EXAMPLES = {
   },
   "t772": {
     "ja": "君がそんなチャンスを逃すとは残念だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "179132",
     "author": "",
-    "vi": "Thật đáng tiếc là anh lại mất đi một cơ hội như vậy."
+    "vi": "Thật đáng tiếc khi bạn bỏ lỡ một cơ hội như vậy."
   },
   "t773": {
     "ja": "彼女は昨年不幸なことが重なった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "89872",
     "author": "",
-    "vi": "Năm ngoái, cô ấy gặp nhiều bất hạnh."
+    "vi": "Năm ngoái, nhiều chuyện không may liên tiếp xảy đến với cô ấy."
   },
   "t774": {
     "ja": "警察は怒った群衆を引き止めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "176146",
     "author": "",
-    "vi": "Cảnh sát đã giữ chân đám đông giận dữ."
+    "vi": "Cảnh sát ngăn đám đông đang giận dữ tiến lên."
   },
   "t775": {
     "ja": "この仕事には特殊な能力が必要だ。",
@@ -6706,52 +6612,52 @@ window.TANGO_EXAMPLES = {
   },
   "t776": {
     "ja": "これはみんな身の回り品ですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "218515",
     "author": "",
-    "vi": "Đây là tất cả đồ đạc của anh à?"
+    "vi": "Đây đều là đồ dùng cá nhân của bạn phải không?"
   },
   "t777": {
     "ja": "全般的な状況はわれわれに有利だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "140766",
     "author": "",
-    "vi": "Nói chung, tình trạng này có lợi cho chúng ta."
+    "vi": "Tình hình chung có lợi cho chúng ta."
   },
   "x777-1": {
     "ja": "彼はその情況を把握していた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112628",
     "author": "",
-    "vi": "Ông ấy là bậc thầy trong tình huống này."
+    "vi": "Anh ấy đã nắm rõ tình hình đó."
   },
   "t778": {
     "ja": "彼はその競技の出場資格を失った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112996",
     "author": "",
-    "vi": "Anh ta bị loại khỏi tham gia cuộc thi."
+    "vi": "Anh ấy mất tư cách tham gia môn thi đấu đó."
   },
   "x778-1": {
     "ja": "彼は陸上競技会で見事な成績をあげた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99060",
     "author": "bunbuku",
-    "vi": "Anh ta đã tự tha bổng tại cuộc thi."
+    "vi": "Anh ấy đạt thành tích xuất sắc tại cuộc thi điền kinh."
   },
   "x778-2": {
     "ja": "群衆が競技場からどっと流れ出した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "176716",
     "author": "",
-    "vi": "Đám đông đổ ra khỏi sân vận động."
+    "vi": "Đám đông ồ ạt rời khỏi sân thi đấu."
   },
   "t779": {
     "ja": "彼らは賞を取ろうとお互いに競った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96828",
     "author": "",
-    "vi": "Họ tranh giành nhau để giành giải thưởng."
+    "vi": "Họ cạnh tranh với nhau để giành giải thưởng."
   },
   "t780": {
     "ja": "次の試合で人気チーム同士が戦う。",
@@ -6762,7 +6668,7 @@ window.TANGO_EXAMPLES = {
   "x780-1": {
     "ja": "来週は強いチームと対戦する。",
     "vi": "Tuần sau chúng tôi thi đấu với một đội mạnh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t781": {
     "ja": "ライバルの選手と勝負して、負けた。",
@@ -6778,17 +6684,17 @@ window.TANGO_EXAMPLES = {
   },
   "x782-1": {
     "ja": "勝ち負けの確率は五分五分だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147198",
     "author": "",
-    "vi": "Cơ hội chiến thắng hoặc thất bại là ngang nhau."
+    "vi": "Khả năng thắng và thua là ngang nhau."
   },
   "x782-2": {
     "ja": "昨日の試合で早稲田は慶応と引き分けた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170039",
     "author": "mookeee",
-    "vi": "Wasda đã trói Keio trong trò chơi hôm qua."
+    "vi": "Trong trận đấu hôm qua, Waseda hòa với Keio."
   },
   "t783": {
     "ja": "ついに我々のチームが大きな試合で勝利した。",
@@ -6797,11 +6703,9 @@ window.TANGO_EXAMPLES = {
     "page": 148
   },
   "t784": {
-    "ja": "僕は決して法律を破ることはしない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "81919",
-    "author": "",
-    "vi": "Tôi sẽ không bao giờ phạm luật nữa."
+    "ja": "強い相手を破って、決勝に進んだ。",
+    "vi": "Đội đã đánh bại đối thủ mạnh và tiến vào trận chung kết.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t785": {
     "ja": "今日こそ敵をやっつけよう。",
@@ -6811,82 +6715,82 @@ window.TANGO_EXAMPLES = {
   },
   "t786": {
     "ja": "敗れても彼の意気はくじけなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121573",
     "author": "",
-    "vi": "Thất bại không làm ông ấy mất tinh thần."
+    "vi": "Dù thua trận, tinh thần của anh ấy vẫn không suy sụp."
   },
   "x786-1": {
     "ja": "勝つか負けるかはどうでもいい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147197",
     "author": "KK_kaku_",
-    "vi": "Thắng hay không không quan trọng."
+    "vi": "Thắng hay thua cũng chẳng quan trọng."
   },
   "t787": {
     "ja": "敵が後方から攻めてきた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11686087",
     "author": "bunbuku",
-    "vi": "Kẻ thù tấn công từ phía sau."
+    "vi": "Quân địch tấn công từ phía sau."
   },
   "t788": {
-    "ja": "最後に試合を逆転した。",
+    "ja": "試合の終盤で逆転した。",
     "vi": "Chúng tôi lật ngược tình thế ở cuối trận.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t789": {
     "ja": "大会は午前十時に開会する。",
     "vi": "Đại hội khai mạc lúc 10 giờ sáng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x789-1": {
     "ja": "会議は午後五時に閉会した。",
     "vi": "Hội nghị bế mạc lúc 5 giờ chiều.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x789-2": {
     "ja": "彼は閉会式には沢山の客を招待することを計画するでしょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "100160",
     "author": "",
-    "vi": "Ông ấy đang lên kế hoạch mời rất nhiều khách dự lễ bế mạc."
+    "vi": "Có lẽ anh ấy sẽ lên kế hoạch mời nhiều khách đến lễ bế mạc."
   },
   "t790": {
     "ja": "雨で試合が中断された。",
     "vi": "Trận đấu bị tạm dừng vì mưa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t791": {
     "ja": "市はバス路線を１０Ｋｍ延長した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168371",
     "author": "tigro1973",
-    "vi": "Thành phố mở rộng tuyến xe buýt thêm 10km nữa."
+    "vi": "Thành phố đã kéo dài tuyến xe buýt thêm 10 km."
   },
   "x791-1": {
     "ja": "試合は延長戦に入った。",
     "vi": "Trận đấu bước vào hiệp phụ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t792": {
     "ja": "彼女は勇ましかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86454",
     "author": "bunbuku",
     "vi": "Cô ấy rất dũng cảm."
   },
   "t793": {
     "ja": "ものすごい勢いで駆けていった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "193179",
     "author": "",
-    "vi": "Anh ta đang bay trên đường."
+    "vi": "Anh ấy lao đi với khí thế mạnh mẽ."
   },
   "t794": {
     "ja": "さすがに今日は疲れた。",
     "vi": "Quả thật hôm nay tôi mệt.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t795": {
     "ja": "競技場に多くの観客が集まった。",
@@ -6896,17 +6800,17 @@ window.TANGO_EXAMPLES = {
   },
   "t796": {
     "ja": "彼らは敵に激しい攻撃を開始した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96502",
     "author": "",
-    "vi": "Họ bắt đầu tấn công kẻ thù một cách hung bạo."
+    "vi": "Họ bắt đầu tấn công kẻ địch dữ dội."
   },
   "x796-1": {
     "ja": "彼は当然私の味方になると思った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101735",
     "author": "",
-    "vi": "Tôi xem đó là điều đương nhiên khi anh ấy đứng về phía tôi."
+    "vi": "Tôi nghĩ đương nhiên anh ấy sẽ đứng về phía tôi."
   },
   "t797": {
     "ja": "グラウンドに観客の声が響いた。",
@@ -6917,21 +6821,21 @@ window.TANGO_EXAMPLES = {
   "t798": {
     "ja": "試験の順位が上がった。",
     "vi": "Thứ hạng thi của tôi đã tăng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x798-1": {
     "ja": "タバコを止めるという誓いは、毎年、新年の抱負ランキングのトップ10に入っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "8750569",
     "author": "small_snow",
-    "vi": "Lời cam kết ngừng hút thuốc lá xếp hạng trong số 10 nghị quyết hàng đầu của năm mới."
+    "vi": "Quyết tâm bỏ thuốc lá luôn nằm trong mười mục tiêu năm mới hàng đầu mỗi năm."
   },
   "t799": {
     "ja": "トレーナーは彼女の健康のことを考えるべきだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "199673",
     "author": "",
-    "vi": "Huấn luyện viên phải nghĩ đến sức khỏe của cô ấy."
+    "vi": "Huấn luyện viên nên quan tâm đến sức khỏe của cô ấy."
   },
   "t800": {
     "ja": "有名な選手に指導を受ける。",
@@ -6941,10 +6845,10 @@ window.TANGO_EXAMPLES = {
   },
   "x800-1": {
     "ja": "彼女はクラブの指導者をつとめた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92944",
     "author": "bunbuku",
-    "vi": "Cô ta đóng vai thủ lĩnh của câu lạc bộ."
+    "vi": "Cô ấy đảm nhiệm vai trò lãnh đạo câu lạc bộ."
   },
   "t801": {
     "ja": "今年から新しいトレーニング法を取り入れている。",
@@ -6961,7 +6865,7 @@ window.TANGO_EXAMPLES = {
   "x802-1": {
     "ja": "毎日ハードトレーニングを続ける。",
     "vi": "Tôi duy trì luyện tập cường độ cao mỗi ngày.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t803": {
     "ja": "彼は世界に通用する選手になるはずだ。",
@@ -6971,24 +6875,22 @@ window.TANGO_EXAMPLES = {
   },
   "t804": {
     "ja": "柔道では力より技のほうが大切である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147997",
     "author": "",
-    "vi": "Ở judo, kỹ thuật quan trọng hơn sức mạnh."
+    "vi": "Trong judo, kỹ thuật quan trọng hơn sức mạnh."
   },
   "x804-1": {
-    "ja": "先生の秘書のおかげで秘密の登録テクニックがわかった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "141723",
-    "author": "",
-    "vi": "Tôi đã biết về kỹ thuật đăng ký cửa sau từ thư ký của anh ta."
+    "ja": "新しいテクニックを練習する。",
+    "vi": "Luyện tập một kỹ thuật mới.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t805": {
     "ja": "彼は今にひとかどの人物になるよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107191",
     "author": "",
-    "vi": "Tôi chắc rằng một ngày nào đó anh ấy sẽ trở thành một ai đó."
+    "vi": "Chẳng bao lâu anh ấy sẽ trở thành một người có vị thế."
   },
   "t806": {
     "ja": "そんな格好で外出するのは、やめなさい。",
@@ -6998,15 +6900,15 @@ window.TANGO_EXAMPLES = {
   },
   "x806-1": {
     "ja": "これは兄です。かっこいいですね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74148",
     "author": "fcbond",
-    "vi": "Đây là anh trai tôi, đẹp trai, phải không?"
+    "vi": "Đây là anh trai tôi. Anh ấy rất ngầu nhỉ."
   },
   "x806-2": {
     "ja": "人のせいにするのはかっこ悪い。",
     "vi": "Đổ lỗi cho người khác thật đáng xấu hổ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t807": {
     "ja": "この女優の持ち物は全て有名ブランド品だ。",
@@ -7016,10 +6918,10 @@ window.TANGO_EXAMPLES = {
   },
   "t808": {
     "ja": "泳ぎを身につけるのは簡単なことだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "189261",
     "author": "",
-    "vi": "Học bơi cũng khó đấy."
+    "vi": "Học được kỹ năng bơi lội là điều đơn giản."
   },
   "t809": {
     "ja": "彼女はセンスがよく、とても個性的だ。",
@@ -7036,14 +6938,14 @@ window.TANGO_EXAMPLES = {
   "t811": {
     "ja": "このデザインはいまひとつだ。",
     "vi": "Thiết kế này vẫn còn thiếu một chút.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x811-1": {
     "ja": "あの人のルックスはいまいちね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "230762",
     "author": "",
-    "vi": "Chắc là ổng không có gì nhiều để xem."
+    "vi": "Ngoại hình người đó không được ấn tượng lắm nhỉ."
   },
   "t812": {
     "ja": "彼女はモデルみたいにスタイルがいい。",
@@ -7071,24 +6973,24 @@ window.TANGO_EXAMPLES = {
   },
   "x815-1": {
     "ja": "外見から判断すると、彼は病気だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "184847",
     "author": "",
-    "vi": "Dựa trên ngoại hình, anh ta bị bệnh."
+    "vi": "Xét vẻ ngoài thì anh ấy đang bị bệnh."
   },
   "x815-2": {
     "ja": "彼は見かけほど歳をとっていない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107680",
     "author": "tommy__san",
-    "vi": "Hắn không già như bề ngoài đâu."
+    "vi": "Anh ấy không lớn tuổi như vẻ bề ngoài."
   },
   "t816": {
     "ja": "意外に人目を気にするタイプだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191069",
     "author": "",
-    "vi": "Ngạc nhiên thay, anh là loại người lo lắng về việc có mặt nơi công cộng."
+    "vi": "Người đó bất ngờ lại thuộc kiểu quan tâm đến ánh mắt người khác."
   },
   "t817": {
     "ja": "この服は色彩は豊かだが、派手ではない。",
@@ -7104,25 +7006,25 @@ window.TANGO_EXAMPLES = {
   },
   "t819": {
     "ja": "布は鮮やかな赤色に染められた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84918",
     "author": "mookeee",
-    "vi": "Tấm vải nhuộm đỏ tươi."
+    "vi": "Tấm vải được nhuộm màu đỏ rực rỡ."
   },
   "t820": {
     "ja": "書類の形式を統一する。",
     "vi": "Thống nhất định dạng tài liệu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x820-1": {
     "ja": "部屋全体に統一感がある。",
     "vi": "Toàn bộ căn phòng tạo cảm giác đồng bộ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t821": {
     "ja": "この帽子はフリーサイズです。",
     "vi": "Chiếc mũ này có kích cỡ tự do.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t822": {
     "ja": "この服はデザインは好みだが、ぶかぶかだ。",
@@ -7132,10 +7034,10 @@ window.TANGO_EXAMPLES = {
   },
   "x822-1": {
     "ja": "彼女はだぶだぶの上着を着ている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92147",
     "author": "",
-    "vi": "Cô ấy đang mặc áo khoác lỏng."
+    "vi": "Cô ấy đang mặc một chiếc áo khoác rộng thùng thình."
   },
   "t823": {
     "ja": "社長のスーツの生地は上等だ。",
@@ -7145,48 +7047,46 @@ window.TANGO_EXAMPLES = {
   },
   "x823-1": {
     "ja": "布は鮮やかな赤色に染められた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84918",
     "author": "mookeee",
-    "vi": "Tấm vải nhuộm đỏ tươi."
+    "vi": "Tấm vải được nhuộm màu đỏ rực rỡ."
   },
   "t824": {
-    "ja": "この綿のシャツは洗濯がよく効く。",
-    "source": "Tatoeba · dịch máy",
-    "id": "219459",
-    "author": "",
-    "vi": "Cái áo bông này được rửa sạch."
+    "ja": "この綿のシャツは洗濯しやすい。",
+    "vi": "Áo sơ mi cotton này dễ giặt.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x824-1": {
     "ja": "コットンの服が好き。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11795620",
     "author": "small_snow",
-    "vi": "Tôi thích quần áo bông."
+    "vi": "Tôi thích quần áo bằng cotton."
   },
   "t825": {
     "ja": "私の服は、どれもオーダーメードなのよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11124375",
     "author": "bunbuku",
-    "vi": "Tất cả quần áo của tôi đều được làm theo phong tục."
+    "vi": "Quần áo của tôi đều được đặt may."
   },
   "t826": {
     "ja": "度の強いサングラスが欲しいのですが。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124509",
     "author": "",
-    "vi": "Tôi cần một cái kính râm tốt."
+    "vi": "Tôi muốn một chiếc kính râm có độ cao."
   },
   "t827": {
     "ja": "シャツのボタンが取れた。",
     "vi": "Cúc áo sơ mi bị tuột.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t828": {
     "ja": "夏祭りに浴衣を着た。",
     "vi": "Tôi mặc yukata đi lễ hội mùa hè.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t829": {
     "ja": "週末のイベントが楽しみだ。",
@@ -7201,18 +7101,16 @@ window.TANGO_EXAMPLES = {
     "page": 156
   },
   "x830-1": {
-    "ja": "この芸能人、本当に催眠術にかかってるのかなあ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "10917107",
-    "author": "small_snow",
-    "vi": "Tôi tự hỏi không biết nghệ sĩ này có thực sự bị thôi miên không."
+    "ja": "この芸能人はテレビによく出演している。",
+    "vi": "Nghệ sĩ này thường xuất hiện trên truyền hình.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x830-2": {
     "ja": "あのタレントはひっぱりだこである。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "231310",
     "author": "",
-    "vi": "Tài năng đó được tìm kiếm rất nhiều."
+    "vi": "Người nổi tiếng đó được rất nhiều nơi mời."
   },
   "t831": {
     "ja": "アイドルがステージに現れた。",
@@ -7222,15 +7120,15 @@ window.TANGO_EXAMPLES = {
   },
   "x831-1": {
     "ja": "舞台には有名な音楽家がいますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84257",
     "author": "",
-    "vi": "Có nhạc công nổi tiếng nào trên sân khấu không?"
+    "vi": "Có nhạc sĩ nổi tiếng nào trên sân khấu không?"
   },
   "t832": {
     "ja": "試合を見て興奮した。",
     "vi": "Tôi phấn khích khi xem trận đấu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t833": {
     "ja": "会場に続々と人が集まった。",
@@ -7240,15 +7138,15 @@ window.TANGO_EXAMPLES = {
   },
   "t834": {
     "ja": "私は日本演劇を勉強しています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "154720",
     "author": "",
-    "vi": "Tôi đang nghiên cứu phim truyền hình Nhật Bản."
+    "vi": "Tôi đang nghiên cứu kịch nghệ Nhật Bản."
   },
   "x834-1": {
     "ja": "劇場でお芝居を見た。",
     "vi": "Tôi xem một vở kịch ở nhà hát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t835": {
     "ja": "今度の日曜に、劇場に芝居を見に行く。",
@@ -7258,10 +7156,10 @@ window.TANGO_EXAMPLES = {
   },
   "t836": {
     "ja": "その役者の事は聞いたことが無い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "206326",
     "author": "mookeee",
-    "vi": "Tôi chưa từng nghe đến diễn viên đó."
+    "vi": "Tôi chưa từng nghe nói về diễn viên đó."
   },
   "t837": {
     "ja": "主役は今一番人気がある女優だ。",
@@ -7271,36 +7169,36 @@ window.TANGO_EXAMPLES = {
   },
   "t838": {
     "ja": "それはこっちのセリフですよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76604",
     "author": "mookeee",
-    "vi": "Đó là điều tôi muốn nói."
+    "vi": "Đó là câu tôi mới phải nói chứ."
   },
   "t839": {
     "ja": "彼女は自然な演技をした。",
     "vi": "Cô ấy diễn xuất tự nhiên.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x839-1": {
     "ja": "彼はマクベスの役を非常にうまく演じる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110891",
     "author": "",
-    "vi": "Anh ta đóng vai Macbeth với những kỹ năng tuyệt vời."
+    "vi": "Anh ấy diễn vai Macbeth rất xuất sắc."
   },
   "x839-2": {
     "ja": "彼は芝居を見に行くのが大好きだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104710",
     "author": "bunbuku",
-    "vi": "Ông ấy rất thích đến rạp hát."
+    "vi": "Anh ấy rất thích đi xem kịch."
   },
   "t840": {
     "ja": "指揮者はオーケストラの指揮をする。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168237",
     "author": "",
-    "vi": "Một nhạc trưởng điều khiển một dàn nhạc."
+    "vi": "Nhạc trưởng chỉ huy dàn nhạc giao hưởng."
   },
   "t841": {
     "ja": "リズムに合わせて、みんなで踊る。",
@@ -7311,19 +7209,19 @@ window.TANGO_EXAMPLES = {
   "t842": {
     "ja": "美術館で絵画を鑑賞する。",
     "vi": "Tôi thưởng thức tranh ở bảo tàng mỹ thuật.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t843": {
     "ja": "彼は断じて芸術家なんかではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102267",
     "author": "",
-    "vi": "Anh ta là bất cứ thứ gì ngoài cái đó."
+    "vi": "Anh ấy tuyệt đối không phải là nghệ sĩ gì cả."
   },
   "t844": {
     "ja": "彼はその映画を監督した。",
     "vi": "Anh ấy đạo diễn bộ phim đó.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t845": {
     "ja": "ネットであらすじを見てから、映画を見に行く。",
@@ -7333,10 +7231,10 @@ window.TANGO_EXAMPLES = {
   },
   "t846": {
     "ja": "全くありふれた人間にすぎない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "140910",
     "author": "",
-    "vi": "Anh ta chỉ là một người bình thường."
+    "vi": "Chỉ là một người hoàn toàn bình thường mà thôi."
   },
   "t847": {
     "ja": "あの映画はばかばかしいストーリーだが、面白かった。",
@@ -7347,28 +7245,28 @@ window.TANGO_EXAMPLES = {
   "x847-1": {
     "ja": "そんな話はばからしい。",
     "vi": "Câu chuyện như thế thật ngớ ngẩn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t848": {
     "ja": "彼の小説の大部分はとても退屈だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116943",
     "author": "",
-    "vi": "Những cuốn tiểu thuyết của ông ấy, nói chung, rất nhàm chán."
+    "vi": "Phần lớn tiểu thuyết của anh ấy rất tẻ nhạt."
   },
   "t849": {
     "ja": "彼は男らしい勇気を持った人物だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102255",
     "author": "",
-    "vi": "Anh ấy là một người đàn ông can đảm."
+    "vi": "Anh ấy là người có lòng dũng cảm mạnh mẽ."
   },
   "t850": {
     "ja": "撃ち合い場面の多い西部劇ですよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "175978",
     "author": "",
-    "vi": "Nó là một khẩu súng bắn thẳng về phía tây."
+    "vi": "Đó là phim miền Tây có nhiều cảnh đấu súng."
   },
   "t851": {
     "ja": "このゲームは予想できない展開で、面白かった。",
@@ -7378,10 +7276,10 @@ window.TANGO_EXAMPLES = {
   },
   "t852": {
     "ja": "その試合はテンポが遅くおまけに退屈だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "210029",
     "author": "",
-    "vi": "Trò chơi rất chậm chạp, và nó cũng rất chán."
+    "vi": "Trận đấu đó diễn ra chậm chạp và còn tẻ nhạt nữa."
   },
   "t853": {
     "ja": "彼の映画は評判がいいが、私は好きではない。",
@@ -7391,55 +7289,53 @@ window.TANGO_EXAMPLES = {
   },
   "t854": {
     "ja": "私はよい音楽を正当に評価する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "158676",
     "author": "",
-    "vi": "Tôi đánh giá cao âm nhạc tốt."
+    "vi": "Tôi đánh giá đúng giá trị của âm nhạc hay."
   },
   "x854-1": {
     "ja": "劇の批評はおしなべて好評だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76205",
     "author": "mookeee",
-    "vi": "Hầu như tất cả những bài phê bình vở kịch đều có lợi."
+    "vi": "Các bài phê bình về vở kịch nhìn chung đều tích cực."
   },
   "t855": {
     "ja": "彼はその詩の感想を述べた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112805",
     "author": "",
-    "vi": "Ông ấy đã cho chúng ta ấn tượng về bài thơ."
+    "vi": "Anh ấy nêu cảm tưởng về bài thơ đó."
   },
   "x855-1": {
     "ja": "読書の感想文を書いた。",
     "vi": "Tôi viết bài cảm nhận sau khi đọc sách.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t856": {
     "ja": "彼女は全部の賞をさらって行った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88210",
     "author": "",
-    "vi": "Cô ấy đã mang theo tất cả các giải thưởng."
+    "vi": "Cô ấy đã giành hết tất cả các giải thưởng."
   },
   "x856-1": {
     "ja": "グランプリに勝つことは有名なレーサーにとっては名誉であった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "225532",
     "author": "",
-    "vi": "Chiến thắng giải Grand Prix là một cái lông chim trên đỉnh của những tay đua nổi tiếng."
+    "vi": "Giành chiến thắng tại Grand Prix là một vinh dự đối với tay đua nổi tiếng."
   },
   "x856-2": {
     "ja": "彼女は文学賞を受賞した。",
     "vi": "Cô ấy nhận giải thưởng văn học.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x856-3": {
-    "ja": "薫、今のところおまえが一番のリアクション、大賞だよ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "74676",
-    "author": "fcbond",
-    "vi": "Kaoru, phản ứng của anh là tốt nhất cho đến giờ... anh đã giành được giải thưởng lớn."
+    "ja": "彼女の映画が今年の大賞に選ばれた。",
+    "vi": "Bộ phim của cô ấy được chọn trao giải thưởng lớn năm nay.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t857": {
     "ja": "子どもの頃から書物に親しむことは大切だ。",
@@ -7448,11 +7344,9 @@ window.TANGO_EXAMPLES = {
     "page": 160
   },
   "x857-1": {
-    "ja": "自然と書籍はそれを見る眼のものだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "150104",
-    "author": "",
-    "vi": "Thiên nhiên và sách vở thuộc về đôi mắt nhìn thấy chúng."
+    "ja": "図書館には専門的な書籍が多い。",
+    "vi": "Thư viện có nhiều sách chuyên ngành.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t858": {
     "ja": "絵本は子どもだけじゃなく、大人にも人気だ。",
@@ -7462,10 +7356,10 @@ window.TANGO_EXAMPLES = {
   },
   "t859": {
     "ja": "彼女の作品は私のより優れている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94399",
     "author": "",
-    "vi": "Công việc của cô ấy cao cấp hơn công việc của tôi."
+    "vi": "Tác phẩm của cô ấy hay hơn tác phẩm của tôi."
   },
   "t860": {
     "ja": "本屋で著者のサイン会が開かれている。",
@@ -7475,53 +7369,53 @@ window.TANGO_EXAMPLES = {
   },
   "x860-1": {
     "ja": "その小説の作者は誰でしょうか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "209271",
     "author": "bunbuku",
-    "vi": "Ai là tác giả của cuốn tiểu thuyết?"
+    "vi": "Tác giả của cuốn tiểu thuyết đó là ai vậy?"
   },
   "x860-2": {
     "ja": "この記事の筆者は有名な批評家だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "222411",
     "author": "",
-    "vi": "Tác giả của bài này là một nhà phê bình nổi tiếng."
+    "vi": "Người viết bài báo này là một nhà phê bình nổi tiếng."
   },
   "t861": {
     "ja": "書き手の言わんとすることが理解できなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11167369",
     "author": "bunbuku",
-    "vi": "Tôi không hiểu tác giả muốn nói gì."
+    "vi": "Tôi không hiểu điều tác giả muốn nói."
   },
   "x861-1": {
     "ja": "聞き手に分かりやすく話す。",
     "vi": "Nói sao cho người nghe dễ hiểu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x861-2": {
     "ja": "私は話し手に対して反感を持った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "152241",
     "author": "",
-    "vi": "Tôi có cảm giác bị xúc phạm đối với diễn giả."
+    "vi": "Tôi có cảm giác phản cảm với người đang phát biểu."
   },
   "x861-3": {
     "ja": "読み手の立場で文章を書く。",
     "vi": "Viết bài từ góc nhìn của người đọc.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t862": {
     "ja": "ペンネームで小説を書いている。",
     "vi": "Tôi viết tiểu thuyết bằng bút danh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x862-1": {
     "ja": "本名を教えてください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11604008",
     "author": "bunbuku",
-    "vi": "Làm ơn cho tôi biết tên thật của anh."
+    "vi": "Xin cho biết tên thật của bạn."
   },
   "t863": {
     "ja": "この物語の主人公は不思議な人物だ。",
@@ -7531,17 +7425,17 @@ window.TANGO_EXAMPLES = {
   },
   "x863-1": {
     "ja": "彼らは彼をヒーローだと思っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96314",
     "author": "",
-    "vi": "Họ coi anh ta là một anh hùng."
+    "vi": "Họ coi anh ấy là người hùng."
   },
   "x863-2": {
     "ja": "彼女は私よりも上手にヒロインを演じた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "89298",
     "author": "mookeee",
-    "vi": "Cô ta đóng vai nữ anh hùng giỏi hơn tôi."
+    "vi": "Cô ấy diễn vai nữ chính giỏi hơn tôi."
   },
   "t864": {
     "ja": "彼が書くストーリーにはロマンがある。",
@@ -7551,17 +7445,15 @@ window.TANGO_EXAMPLES = {
   },
   "x864-1": {
     "ja": "トムは詩的でロマンティストだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "7217931",
     "author": "Aya",
-    "vi": "Tom rất thi vị và lãng mạn."
+    "vi": "Tom có tâm hồn thơ mộng và lãng mạn."
   },
   "t865": {
-    "ja": "偉大な天才は最短の伝記を有する。",
-    "source": "Tatoeba · dịch máy",
-    "id": "191129",
-    "author": "",
-    "vi": "Những thiên tài vĩ đại có những tiểu sử ngắn nhất."
+    "ja": "その作家の伝記を読んだ。",
+    "vi": "Tôi đã đọc tiểu sử của nhà văn đó.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t866": {
     "ja": "ある野球選手の人生が本になった。",
@@ -7583,24 +7475,24 @@ window.TANGO_EXAMPLES = {
   },
   "x868-1": {
     "ja": "彼は古代神話に基づく小説を書いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107548",
     "author": "tommy__san",
-    "vi": "Ông viết một cuốn tiểu thuyết dựa trên những truyền thuyết cổ đại."
+    "vi": "Anh ấy viết một cuốn tiểu thuyết dựa trên thần thoại cổ đại."
   },
   "t869": {
     "ja": "彼らは元々あった文明を破壊した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97238",
     "author": "",
-    "vi": "Họ đã phá hủy nền văn minh bản địa."
+    "vi": "Họ đã phá hủy nền văn minh vốn tồn tại ở đó."
   },
   "t870": {
     "ja": "犬というものは忠実な動物である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "175334",
     "author": "",
-    "vi": "Con chó là một con vật trung thành."
+    "vi": "Chó là loài động vật trung thành."
   },
   "t871": {
     "ja": "このまんがのストーリーは奇妙だ。",
@@ -7622,27 +7514,27 @@ window.TANGO_EXAMPLES = {
   },
   "t874": {
     "ja": "彼は料理がまずいと文句を言った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98953",
     "author": "",
-    "vi": "Ông phàn nàn về món ăn có vị không tốt."
+    "vi": "Anh ấy phàn nàn rằng món ăn không ngon."
   },
   "t875": {
     "ja": "そのうわさは果たして本当だろうか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213353",
     "author": "mookeee",
-    "vi": "Tin đồn đó có thật không?"
+    "vi": "Liệu tin đồn đó có thật không?"
   },
   "t876": {
     "ja": "自由な発想が大切だ。",
     "vi": "Tư duy và ý tưởng tự do rất quan trọng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t877": {
     "ja": "地名の由来を調べた。",
     "vi": "Tôi tìm hiểu nguồn gốc tên địa danh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t878": {
     "ja": "これは空想の世界の物語だ。",
@@ -7653,7 +7545,7 @@ window.TANGO_EXAMPLES = {
   "t879": {
     "ja": "この香りから故郷を連想する。",
     "vi": "Mùi hương này gợi tôi nhớ đến quê hương.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t880": {
     "ja": "本の解釈は一つではない。",
@@ -7664,7 +7556,7 @@ window.TANGO_EXAMPLES = {
   "t881": {
     "ja": "新しい雑誌が発行された。",
     "vi": "Một tạp chí mới đã được phát hành.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t882": {
     "ja": "彼はデビュー以来、多くの名作を生み出している。",
@@ -7674,24 +7566,24 @@ window.TANGO_EXAMPLES = {
   },
   "t883": {
     "ja": "僕だってちょっとした読書家なんだよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82317",
     "author": "small_snow",
-    "vi": "Bản thân tôi cũng là một người đọc sách."
+    "vi": "Tôi cũng là một người khá mê đọc sách đấy."
   },
   "x883-1": {
     "ja": "ジョンは天才というより努力家だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "215239",
     "author": "",
-    "vi": "John không phải là một thiên tài như một nhân viên chăm chỉ."
+    "vi": "John là người nỗ lực hơn là một thiên tài."
   },
   "x883-2": {
     "ja": "私のクラスは全員が勉強家です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "164206",
     "author": "",
-    "vi": "Tất cả các lớp học của tôi đều rất chăm chỉ."
+    "vi": "Tất cả mọi người trong lớp tôi đều chăm học."
   },
   "t884": {
     "ja": "子どもの頃、ピアノなどの習い事をしていた。",
@@ -7701,17 +7593,17 @@ window.TANGO_EXAMPLES = {
   },
   "x884-1": {
     "ja": "彼女は六歳でピアノのけいこを始めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "86198",
     "author": "",
-    "vi": "Cô ấy bắt đầu học đàn piano lúc 6 tuổi."
+    "vi": "Cô ấy bắt đầu luyện piano khi sáu tuổi."
   },
   "t885": {
     "ja": "得しようとこだわると損する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11052746",
     "author": "small_snow",
-    "vi": "Nếu anh quá quan tâm đến những gì anh có, anh sẽ thua."
+    "vi": "Mải cố kiếm lợi cho mình thì có khi lại bị thiệt."
   },
   "t886": {
     "ja": "彼はコーヒーの入れ方にこだわりがある。",
@@ -7721,15 +7613,15 @@ window.TANGO_EXAMPLES = {
   },
   "t887": {
     "ja": "美術に凝っているわけでもない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85551",
     "author": "",
-    "vi": "Tôi không giỏi nghệ thuật cho lắm."
+    "vi": "Tôi cũng không đến mức say mê mỹ thuật."
   },
   "x887-1": {
     "ja": "兄は凝り性で模型作りに夢中だ。",
     "vi": "Anh trai tôi có tính say mê và rất mê làm mô hình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t888": {
     "ja": "弟はオンラインゲームに熱中している。",
@@ -7740,14 +7632,14 @@ window.TANGO_EXAMPLES = {
   "t889": {
     "ja": "切手をコレクションしている。",
     "vi": "Tôi đang sưu tầm tem.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x889-1": {
     "ja": "今でもその値段でならオークションで買うというコレクターはいますよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172779",
     "author": "",
-    "vi": "Giá là những nhà sưu tập đó sẽ phải trả tại đấu giá bây giờ."
+    "vi": "Đến bây giờ vẫn có nhà sưu tầm sẵn sàng mua với mức giá đó tại phiên đấu giá."
   },
   "t890": {
     "ja": "先生は多彩な趣味を持っている。",
@@ -7757,17 +7649,17 @@ window.TANGO_EXAMPLES = {
   },
   "t891": {
     "ja": "法律用語の大半は素人にはわかりにくい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82648",
     "author": "",
-    "vi": "Ngôn ngữ pháp lý rất khó hiểu đối với một người thường."
+    "vi": "Phần lớn thuật ngữ pháp luật khó hiểu đối với người không chuyên."
   },
   "x891-1": {
     "ja": "あの人の歌は玄人はだしです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "230758",
     "author": "",
-    "vi": "Bài hát của anh ta có tác dụng với một chuyên gia."
+    "vi": "Giọng hát của người đó chẳng thua gì ca sĩ chuyên nghiệp."
   },
   "t892": {
     "ja": "この教室は茶道の初心者でも、ていねいに教える。",
@@ -7778,7 +7670,7 @@ window.TANGO_EXAMPLES = {
   "x892-1": {
     "ja": "日本語の初歩から学ぶ。",
     "vi": "Tôi học tiếng Nhật từ những kiến thức cơ bản.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t893": {
     "ja": "本格的に絵を習うことにした。",
@@ -7793,11 +7685,9 @@ window.TANGO_EXAMPLES = {
     "page": 166
   },
   "x894-1": {
-    "ja": "彼女はタイプの達人だ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "92195",
-    "author": "",
-    "vi": "Cô ấy là chuyên gia đánh máy."
+    "ja": "彼女は料理の達人だ。",
+    "vi": "Cô ấy là một bậc thầy nấu ăn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t895": {
     "ja": "彼との共通の趣味はクラシック音楽だ。",
@@ -7807,34 +7697,34 @@ window.TANGO_EXAMPLES = {
   },
   "t896": {
     "ja": "小型車のブームは終わろうとしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "146969",
     "author": "KK_kaku_",
-    "vi": "Vụ nổ xe nhỏ đã kết thúc."
+    "vi": "Trào lưu xe cỡ nhỏ sắp kết thúc."
   },
   "x896-1": {
     "ja": "最近のマイブームは散歩だ。",
     "vi": "Sở thích gần đây của tôi là đi dạo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t897": {
     "ja": "アウトドアの活動が好きだけど虫は嫌い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "234532",
     "author": "",
-    "vi": "Tôi thích ở ngoài trời, nhưng tôi ghét côn trùng."
+    "vi": "Tôi thích hoạt động ngoài trời nhưng ghét côn trùng."
   },
   "x897-1": {
     "ja": "アウトドアライフを楽しんでいる。",
     "vi": "Tôi tận hưởng các hoạt động ngoài trời.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x897-2": {
     "ja": "彼氏がインドア派なので、今年の夏は海にも山にも行かなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "1114325",
     "author": "mookeee",
-    "vi": "Vì bạn trai tôi là một người thường xuyên ở trong nhà, nên chúng tôi không đi ra bãi biển, cũng không đi lên núi vào mùa hè này."
+    "vi": "Vì bạn trai thích ở nhà, mùa hè năm nay tôi không đi biển cũng không lên núi."
   },
   "t898": {
     "ja": "母から編み物を教わっている。",
@@ -7844,55 +7734,53 @@ window.TANGO_EXAMPLES = {
   },
   "x898-1": {
     "ja": "彼女は草を編んで籠を作った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88166",
     "author": "",
-    "vi": "Cô ấy đan cỏ vào một cái giỏ."
+    "vi": "Cô ấy đan cỏ thành chiếc giỏ."
   },
   "t899": {
     "ja": "ぼくは手品を熱心に研究している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "196312",
     "author": "",
-    "vi": "Tôi là một học trò đầy nhiệt huyết của pháp thuật."
+    "vi": "Tôi đang nhiệt tình tìm hiểu về ảo thuật."
   },
   "x899-1": {
     "ja": "彼はちょっとしたマジシャンだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111940",
     "author": "",
-    "vi": "Anh ta là một ảo thuật gia."
+    "vi": "Anh ấy cũng là một nhà ảo thuật khá giỏi."
   },
   "x899-2": {
-    "ja": "赤と黒のマジックかサインペン持ってない？",
-    "source": "Tatoeba · dịch máy",
-    "id": "142223",
-    "author": "",
-    "vi": "Tôi cần đánh dấu màu đỏ và đen hoặc bút cảm giác."
+    "ja": "彼のマジックに観客は驚いた。",
+    "vi": "Khán giả kinh ngạc trước màn ảo thuật của anh ấy.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t900": {
     "ja": "昨日の易者の占いなんか気にすることないよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76121",
     "author": "mookeee",
-    "vi": "Những gì thầy bói nói hôm qua không có gì phải lo lắng cả."
+    "vi": "Đừng bận tâm đến lời bói của thầy bói hôm qua."
   },
   "x900-1": {
     "ja": "私は運勢を占ってもらった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "158385",
     "author": "bunbuku",
-    "vi": "Tôi đã được kể về vận may của mình."
+    "vi": "Tôi đã nhờ người ta xem vận mệnh cho mình."
   },
   "x900-2": {
     "ja": "友達と血液型占いの話をした。",
     "vi": "Tôi nói chuyện với bạn về bói nhóm máu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x900-3": {
     "ja": "祭りで手相占いをしてもらった。",
     "vi": "Tôi được xem bói chỉ tay tại lễ hội.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t901": {
     "ja": "先月から手話の教室に通い始めた。",
@@ -7914,15 +7802,15 @@ window.TANGO_EXAMPLES = {
   },
   "t904": {
     "ja": "私は写真撮影に興味を持っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "156155",
     "author": "",
-    "vi": "Tôi thích chụp ảnh."
+    "vi": "Tôi quan tâm đến việc chụp ảnh."
   },
   "x904-1": {
     "ja": "卒業式で記念撮影をした。",
     "vi": "Tôi chụp ảnh lưu niệm tại lễ tốt nghiệp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t905": {
     "ja": "このレンズはカメラより高かった。",
@@ -7938,31 +7826,29 @@ window.TANGO_EXAMPLES = {
   },
   "t907": {
     "ja": "歯茎に当たるところはないですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150931",
     "author": "",
-    "vi": "Có thứ gì chạm vào kẹo cao su không?"
+    "vi": "Có chỗ nào chạm vào lợi gây khó chịu không?"
   },
   "x907-1": {
     "ja": "彼女の年齢を当ててみようとした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94090",
     "author": "",
-    "vi": "Tôi đoán ở tuổi cô ấy."
+    "vi": "Tôi định thử đoán tuổi của cô ấy."
   },
   "x907-2": {
-    "ja": "赤道における経度1度当たりの長さ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "74909",
-    "author": "fcbond",
-    "vi": "Khoảng cách mỗi độ vĩ độ tại xích đạo."
+    "ja": "くじを引いたら当たりだった。",
+    "vi": "Tôi rút thăm và trúng thưởng.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x907-3": {
     "ja": "彼の議論は問題点から外れていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "117787",
     "author": "",
-    "vi": "Lý lẽ của ông không quan trọng."
+    "vi": "Lập luận của anh ấy đã đi chệch khỏi trọng tâm vấn đề."
   },
   "t908": {
     "ja": "ギターがうまくなるコツを知りたい。",
@@ -7972,10 +7858,10 @@ window.TANGO_EXAMPLES = {
   },
   "t909": {
     "ja": "僕は会った瞬間彼女を好きになった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81977",
     "author": "small_snow",
-    "vi": "Tôi đến gặp cô ấy ngay khi gặp cô ấy."
+    "vi": "Ngay khoảnh khắc gặp cô ấy, tôi đã thích cô ấy."
   },
   "t910": {
     "ja": "四角い箱を組み合わせて棚を作る。",
@@ -7986,28 +7872,26 @@ window.TANGO_EXAMPLES = {
   "x910-1": {
     "ja": "色の組み合わせを考える。",
     "vi": "Tôi suy nghĩ cách phối màu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t911": {
-    "ja": "身近にいないと忘れ去られる。",
-    "source": "Tatoeba · dịch máy",
-    "id": "144739",
-    "author": "",
-    "vi": "Biến đi, mất trí rồi."
+    "ja": "野菜は身近な店で買える。",
+    "vi": "Có thể mua rau ở các cửa hàng gần mình.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t912": {
     "ja": "私はこの暑い気候に耐えられない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160856",
     "author": "bunbuku",
-    "vi": "Tôi không thể chịu nổi thời tiết nóng thế này."
+    "vi": "Tôi không chịu nổi khí hậu nóng bức này."
   },
   "x912-1": {
     "ja": "冷たい天候が稲の発育を遅らせた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77666",
     "author": "",
-    "vi": "Thời tiết lạnh làm chậm sự phát triển của cây gạo."
+    "vi": "Thời tiết lạnh làm cây lúa sinh trưởng chậm."
   },
   "t913": {
     "ja": "一番いいシーズンを選んで、旅行に行く。",
@@ -8017,60 +7901,60 @@ window.TANGO_EXAMPLES = {
   },
   "x913-1": {
     "ja": "シーズンオフはホテルは割安だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "216599",
     "author": "mookeee",
-    "vi": "Khách sạn sẽ rẻ hơn vào mùa nghỉ."
+    "vi": "Ngoài mùa du lịch, khách sạn có giá rẻ hơn."
   },
   "t914": {
     "ja": "私は四季の中で夏が一番好きだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "156601",
     "author": "",
-    "vi": "Tôi thích mùa hè nhất trong bốn mùa."
+    "vi": "Trong bốn mùa, tôi thích mùa hè nhất."
   },
   "x914-1": {
     "ja": "日本では春夏秋冬を楽しめる。",
     "vi": "Ở Nhật có thể tận hưởng bốn mùa xuân hạ thu đông.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t915": {
     "ja": "風船がゆっくりふくらむ。",
     "vi": "Quả bóng từ từ phồng lên.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x915-1": {
     "ja": "子供が風船をふくらませた。",
     "vi": "Đứa trẻ thổi phồng quả bóng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t916": {
     "ja": "梅雨らしく空はどんよりしている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121511",
     "author": "Blanka_Meduzo",
-    "vi": "Bầu trời tối tăm và xám xịt - một bầu trời mùa mưa điển hình."
+    "vi": "Bầu trời âm u đúng là kiểu thời tiết mùa mưa."
   },
   "x916-1": {
     "ja": "今年は梅雨明けが遅かった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "171302",
     "author": "small_snow",
-    "vi": "Cuối mùa mưa đã đến vào cuối năm nay."
+    "vi": "Mùa mưa năm nay kết thúc muộn."
   },
   "x916-2": {
     "ja": "梅雨入りは来週以降になりそうだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121510",
     "author": "",
-    "vi": "Có vẻ như mùa mưa sẽ bắt đầu sau tuần tới."
+    "vi": "Có vẻ mùa mưa sẽ bắt đầu từ tuần sau trở đi."
   },
   "x916-3": {
     "ja": "明日から梅雨前線が活発になります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80614",
     "author": "tommy__san",
-    "vi": "Ngày mai mưa mùa sẽ đến."
+    "vi": "Từ ngày mai, dải front thời tiết mùa mưa sẽ hoạt động mạnh."
   },
   "t917": {
     "ja": "真夏ではなく、初夏が好きだ。",
@@ -8081,19 +7965,19 @@ window.TANGO_EXAMPLES = {
   "t918": {
     "ja": "日本の多くは温帯に属する。",
     "vi": "Phần lớn Nhật Bản thuộc vùng ôn đới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x918-1": {
     "ja": "沖縄は亜熱帯の気候だ。",
     "vi": "Okinawa có khí hậu cận nhiệt đới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x918-2": {
     "ja": "この種の植物は熱帯地方にのみ育ちます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "221278",
     "author": "bunbuku",
-    "vi": "Loại cây này chỉ mọc ở vùng nhiệt đới."
+    "vi": "Loại thực vật này chỉ sinh trưởng ở vùng nhiệt đới."
   },
   "t919": {
     "ja": "日本は温帯に属するが、亜熱帯化してきた。",
@@ -8103,17 +7987,17 @@ window.TANGO_EXAMPLES = {
   },
   "t920": {
     "ja": "勝ち負けの確率は五分五分だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147198",
     "author": "",
-    "vi": "Cơ hội chiến thắng hoặc thất bại là ngang nhau."
+    "vi": "Xác suất thắng và thua là năm mươi năm mươi."
   },
   "t921": {
     "ja": "５分も歩いた後、夕立に出会った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "235096",
     "author": "e4zh1nmcz",
-    "vi": "Chúng tôi đã đi bộ năm phút khi bị bắt gặp trong phòng tắm."
+    "vi": "Đi bộ được khoảng năm phút, tôi gặp một cơn mưa rào buổi chiều."
   },
   "t922": {
     "ja": "空がにわかに暗くなってきた。",
@@ -8123,17 +8007,17 @@ window.TANGO_EXAMPLES = {
   },
   "x922-1": {
     "ja": "私は今日の午後にわか雨に会った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "156957",
     "author": "mookeee",
-    "vi": "Chiều nay tôi bị bắt gặp trong phòng tắm."
+    "vi": "Chiều nay tôi gặp một cơn mưa rào bất chợt."
   },
   "t923": {
     "ja": "富士山は冬には雪でおおわれます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84932",
     "author": "small_snow",
-    "vi": "Núi Phú Sĩ phủ đầy tuyết vào mùa đông."
+    "vi": "Vào mùa đông, núi Phú Sĩ được tuyết bao phủ."
   },
   "t924": {
     "ja": "突然雨に降られて、びしょびしょになった。",
@@ -8143,31 +8027,31 @@ window.TANGO_EXAMPLES = {
   },
   "x924-1": {
     "ja": "彼らは雨でびしょぬれになった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97526",
     "author": "bunbuku",
-    "vi": "Chúng bị ướt hoàn toàn trong mưa."
+    "vi": "Họ bị mưa làm ướt sũng."
   },
   "t925": {
     "ja": "あいにく私はお金を持っていない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "234565",
     "author": "",
-    "vi": "Không may là tôi không có tiền."
+    "vi": "Tiếc là tôi không mang tiền."
   },
   "t926": {
     "ja": "列車は吹雪のため２時間遅れた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77482",
     "author": "mookeee",
-    "vi": "Vì bão tuyết, xe lửa bị hoãn hai tiếng đồng hồ."
+    "vi": "Tàu bị chậm hai giờ do bão tuyết."
   },
   "t927": {
     "ja": "つま先が凍えちゃう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11046772",
     "author": "small_snow",
-    "vi": "Ngón chân tôi lạnh cóng rồi."
+    "vi": "Đầu ngón chân tôi lạnh cóng mất rồi."
   },
   "t928": {
     "ja": "今朝は、とても冷え込んでいた。",
@@ -8178,261 +8062,255 @@ window.TANGO_EXAMPLES = {
   "x928-1": {
     "ja": "今朝の冷え込みは厳しかった。",
     "vi": "Sáng nay trời trở lạnh rất mạnh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t929": {
     "ja": "その会ではみんなが陽気だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "211911",
     "author": "",
-    "vi": "Mọi người đều rất thông minh ở bữa tiệc."
+    "vi": "Mọi người tại buổi gặp mặt đều rất vui vẻ."
   },
   "t930": {
-    "ja": "待てば海路の日和あり。",
-    "source": "Tatoeba · dịch máy",
-    "id": "137924",
-    "author": "small_snow",
-    "vi": "Mọi thứ đều đến với những ai chờ đợi."
+    "ja": "今日は散歩にぴったりの日和だ。",
+    "vi": "Hôm nay thời tiết rất lý tưởng để đi dạo.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x930-1": {
     "ja": "今日は絶好の行楽日和だ。",
     "vi": "Hôm nay thời tiết lý tưởng cho chuyến đi chơi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x930-2": {
     "ja": "暖かくて散歩日和だ。",
     "vi": "Trời ấm áp, rất thích hợp để đi dạo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t931": {
     "ja": "彼女は手で目から日差しを遮った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88840",
     "author": "",
-    "vi": "Cô ấy dùng tay để chiếu ánh sáng từ mắt."
+    "vi": "Cô ấy dùng tay che ánh nắng khỏi mắt."
   },
   "t932": {
     "ja": "彼の兄の方はいっそう背が高い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "117747",
     "author": "",
-    "vi": "Em trai hắn vẫn cao hơn."
+    "vi": "Anh trai của anh ấy còn cao hơn nữa."
   },
   "t933": {
     "ja": "花嫁姿の彼女は一段と美しかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "186593",
     "author": "",
-    "vi": "Cô ấy mặc đồ cưới đẹp hơn nhiều."
+    "vi": "Cô ấy trong trang phục cô dâu càng trở nên xinh đẹp."
   },
   "t934": {
     "ja": "彼らはその市の急速な発展に驚いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97928",
     "author": "",
-    "vi": "Họ ngạc nhiên trước sự phát triển nhanh chóng của thành phố."
+    "vi": "Họ kinh ngạc trước sự phát triển nhanh chóng của thành phố đó."
   },
   "t935": {
     "ja": "子供はぐんぐん成長する。",
     "vi": "Trẻ em lớn lên rất nhanh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t936": {
     "ja": "彼女はいくぶん疲れを感じていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "93344",
     "author": "bunbuku",
-    "vi": "Cô ấy cảm thấy mệt mỏi."
+    "vi": "Cô ấy cảm thấy hơi mệt."
   },
   "x936-1": {
     "ja": "彼の話にはいくらか真実味がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "115809",
     "author": "",
-    "vi": "Câu chuyện của anh ta có chút màu sắc của sự thật trong đó."
+    "vi": "Câu chuyện của anh ấy có một phần sự thật."
   },
   "t937": {
     "ja": "めっきり春らしくなったね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "194624",
     "author": "small_snow",
-    "vi": "Nó trở nên khá giống mùa xuân."
+    "vi": "Trời đã rõ rệt trở nên giống mùa xuân rồi nhỉ."
   },
   "t938": {
     "ja": "料理にあまりに時間がかかりすぎる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77938",
     "author": "mookeee",
-    "vi": "Nấu ăn tốn quá nhiều thời gian."
+    "vi": "Việc nấu ăn mất quá nhiều thời gian."
   },
   "t939": {
     "ja": "彼は一分の差で電車に乗り遅れた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109862",
     "author": "",
-    "vi": "Anh ta lỡ chuyến xe lửa một phút."
+    "vi": "Anh ấy lỡ tàu chỉ vì chậm một phút."
   },
   "t940": {
     "ja": "ダイヤモンドは本来堅いものだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "203870",
     "author": "",
-    "vi": "Kim cương chủ yếu là cứng."
+    "vi": "Kim cương vốn dĩ là vật cứng."
   },
   "t941": {
     "ja": "台風は午後２時頃関東地方に接近するでしょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137784",
     "author": "",
-    "vi": "Cơn bão sẽ tiếp cận quận Kanto vào khoảng hai giờ chiều."
+    "vi": "Cơn bão dự kiến sẽ tiến gần vùng Kanto vào khoảng hai giờ chiều."
   },
   "t942": {
     "ja": "最悪の事態に備えることが必要です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170771",
     "author": "",
-    "vi": "Cần phải chuẩn bị cho điều tồi tệ nhất."
+    "vi": "Cần chuẩn bị cho tình huống xấu nhất."
   },
   "t943": {
     "ja": "砂から金をより分けるのは難問だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170899",
     "author": "",
-    "vi": "Việc tách vàng ra khỏi cát là một vấn đề."
+    "vi": "Tách vàng khỏi cát là một vấn đề khó."
   },
   "t944": {
     "ja": "彼女の愛情あふれる手紙に感動した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94646",
     "author": "",
-    "vi": "Lá thư trìu mến của chị làm tôi xúc động."
+    "vi": "Tôi xúc động trước bức thư tràn đầy tình yêu thương của cô ấy."
   },
   "x944-1": {
     "ja": "大雨は洪水となって被害を与えた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137661",
     "author": "",
-    "vi": "Cơn mưa lớn khiến nước lũ gây ra thiệt hại."
+    "vi": "Mưa lớn gây lũ lụt và thiệt hại."
   },
   "t945": {
     "ja": "今夏の降水量は普通でなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172523",
     "author": "",
-    "vi": "Mùa hè năm nay chúng tôi có một lượng mưa khác thường."
+    "vi": "Lượng mưa mùa hè năm nay khác thường."
   },
   "x945-1": {
     "ja": "今年の雨量は例年より多い。",
     "vi": "Lượng mưa năm nay nhiều hơn mọi năm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x945-2": {
     "ja": "この冬は降雪量の記録を更新した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "220343",
     "author": "",
-    "vi": "Mùa đông này, kỷ lục tuyết rơi đã bị phá vỡ."
+    "vi": "Mùa đông năm nay đã phá kỷ lục về lượng tuyết rơi."
   },
   "t946": {
     "ja": "夜空を観測するために望遠鏡を購入した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "8672797",
     "author": "small_snow",
-    "vi": "Tôi mua kính viễn vọng để quan sát bầu trời đêm."
+    "vi": "Tôi mua kính thiên văn để quan sát bầu trời đêm."
   },
   "t947": {
-    "ja": "大気の上空でさえ汚染されている。",
-    "source": "Tatoeba · dịch máy",
-    "id": "137588",
-    "author": "",
-    "vi": "Ngay cả bầu khí quyển trên cũng bị ô nhiễm."
+    "ja": "工場から出る煙が大気を汚染する。",
+    "vi": "Khói từ nhà máy gây ô nhiễm không khí.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x947-1": {
     "ja": "気圧が急に下がった。",
     "vi": "Áp suất không khí giảm đột ngột.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t948": {
-    "ja": "この話題になるといつも荒れる。",
-    "source": "Tatoeba · dịch máy",
-    "id": "11027790",
-    "author": "KK_kaku_",
-    "vi": "Nó luôn khó khăn khi chủ đề này được nêu ra."
+    "ja": "台風が近づいて、海が荒れている。",
+    "vi": "Bão đang tiến gần khiến biển nổi sóng dữ dội.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t949": {
     "ja": "その塔はわずかに左へ傾いていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207517",
     "author": "arnab",
-    "vi": "Tháp hơi nghiêng về bên trái."
+    "vi": "Tòa tháp đó hơi nghiêng về bên trái."
   },
   "t950": {
     "ja": "小さな水たまりをまたいだ。",
     "vi": "Tôi bước qua vũng nước nhỏ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t951": {
     "ja": "呼びかけにすぐ応答する。",
     "vi": "Tôi lập tức đáp lại lời gọi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t952": {
     "ja": "音楽を聴いて彼女の神経が静まった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "188263",
     "author": "",
-    "vi": "Âm nhạc đã làm cô ấy bớt căng thẳng."
+    "vi": "Nghe nhạc khiến thần kinh cô ấy dịu lại."
   },
   "t953": {
     "ja": "富は幸福をもたらすとは限らない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84953",
     "author": "",
-    "vi": "Sự giàu sang không luôn mang lại hạnh phúc cho chúng ta."
+    "vi": "Sự giàu có không nhất thiết đem lại hạnh phúc."
   },
   "t954": {
     "ja": "それは我々に危害を及ぼすだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205305",
     "author": "",
-    "vi": "Nó sẽ gây hại cho chúng ta."
+    "vi": "Điều đó có thể gây nguy hại cho chúng ta."
   },
   "t955": {
     "ja": "博識の点で彼に及ぶものはいない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121464",
     "author": "",
-    "vi": "Không ai có thể đến gần Ngài với sự hiểu biết rộng."
+    "vi": "Về kiến thức sâu rộng, không ai sánh bằng anh ấy."
   },
   "t956": {
     "ja": "私が早く去るので彼らは残念がった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "167603",
     "author": "",
-    "vi": "Việc tôi đi sớm khiến họ cảm thấy hối tiếc."
+    "vi": "Họ cảm thấy tiếc vì tôi rời đi sớm."
   },
   "t957": {
     "ja": "ひとまず休憩しよう。",
     "vi": "Trước mắt hãy nghỉ ngơi một chút.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t958": {
     "ja": "私たちは夕食直後にそれを再開した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165051",
     "author": "",
-    "vi": "Chúng tôi bắt đầu lại ngay sau bữa tối."
+    "vi": "Chúng tôi tiếp tục việc đó ngay sau bữa tối."
   },
   "x958-1": {
     "ja": "試合の直前にはいつもあがっています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "151037",
     "author": "bunbuku",
-    "vi": "Tôi luôn cảm thấy lo lắng ngay trước trận đấu."
+    "vi": "Ngay trước trận đấu, tôi luôn hồi hộp."
   },
   "t959": {
     "ja": "今が行動する時だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172866",
     "author": "bunbuku",
     "vi": "Bây giờ là lúc hành động."
@@ -8440,371 +8318,363 @@ window.TANGO_EXAMPLES = {
   "x959-1": {
     "ja": "午後は自由行動です。",
     "vi": "Buổi chiều là thời gian hoạt động tự do.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x959-2": {
     "ja": "修学旅行では団体行動をする。",
     "vi": "Trong chuyến tham quan của trường, chúng tôi hoạt động theo nhóm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t960": {
     "ja": "万一失敗したらどうなるだろうか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81152",
     "author": "",
-    "vi": "Nếu chúng ta thất bại thì sao?"
+    "vi": "Nếu lỡ thất bại thì chuyện gì sẽ xảy ra?"
   },
   "t961": {
     "ja": "彼女は人の悪口を言う傾向がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88468",
     "author": "",
-    "vi": "Bà thường nói xấu người khác."
+    "vi": "Cô ấy có xu hướng nói xấu người khác."
   },
   "t962": {
     "ja": "費用は何千ドルにも達するだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85799",
     "author": "KK_kaku_",
-    "vi": "Chi phí sẽ lên đến hàng ngàn đô la."
+    "vi": "Chi phí có lẽ sẽ lên tới vài nghìn đô la."
   },
   "t963": {
     "ja": "嵐は、多くの災害を引き起こした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78419",
     "author": "mookeee",
-    "vi": "Cơn bão đã gây ra rất nhiều thiệt hại."
+    "vi": "Cơn bão đã gây ra nhiều thảm họa."
   },
   "x963-1": {
     "ja": "事故は人災だった。",
     "vi": "Vụ tai nạn là thảm họa do con người gây ra.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x963-2": {
     "ja": "彼らは長い間天災と闘わねばならなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96534",
     "author": "",
-    "vi": "Họ đã phải phấn đấu chống lại những tai họa thiên nhiên trong nhiều thế kỷ."
+    "vi": "Họ phải chống chọi với thiên tai trong thời gian dài."
   },
   "t964": {
     "ja": "私たちは大地が揺れるのを感じた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165457",
     "author": "",
-    "vi": "Chúng tôi cảm thấy trái đất rung chuyển."
+    "vi": "Chúng tôi cảm nhận được mặt đất rung chuyển."
   },
   "t965": {
     "ja": "彼は広大な土地を所有している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107364",
     "author": "",
-    "vi": "Hắn bị chiếm hữu bởi một mảnh đất rộng lớn."
+    "vi": "Anh ấy sở hữu một vùng đất rộng lớn."
   },
   "t966": {
     "ja": "その部族は年中砂漠に住んでいる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "206932",
     "author": "",
-    "vi": "Những bộ lạc đó sống trên sa mạc quanh năm."
+    "vi": "Bộ tộc đó sống trong sa mạc quanh năm."
   },
   "x966-1": {
     "ja": "砂丘を歩いた。",
     "vi": "Tôi đi bộ trên cồn cát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t967": {
     "ja": "谷は赤や黄色の葉で色づいていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137144",
     "author": "",
-    "vi": "Thung lũng đầy những lá đỏ và vàng."
+    "vi": "Thung lũng được nhuộm màu bởi lá đỏ và lá vàng."
   },
   "t968": {
     "ja": "滝のような汗が顔から流れ始めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137172",
     "author": "",
-    "vi": "Một thác mồ hôi bắt đầu đổ xuống mặt tôi."
+    "vi": "Mồ hôi bắt đầu chảy như thác trên mặt."
   },
   "t969": {
     "ja": "大きな岩が岸から川に突き出ていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137733",
     "author": "KK_kaku_",
-    "vi": "Một tảng đá lớn bị kẹt bên bờ sông."
+    "vi": "Một tảng đá lớn nhô từ bờ ra phía sông."
   },
   "t970": {
     "ja": "彼女は海辺に別荘を持っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90753",
     "author": "",
-    "vi": "Cô ấy có một ngôi nhà gần biển."
+    "vi": "Cô ấy có một biệt thự nghỉ dưỡng bên bờ biển."
   },
   "x970-1": {
     "ja": "僕達は浜辺で写真を撮って貰った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81687",
     "author": "bunbuku",
-    "vi": "Chúng tôi đã chụp ảnh trên bãi biển."
+    "vi": "Chúng tôi đã nhờ chụp ảnh trên bãi biển."
   },
   "t971": {
     "ja": "透明なガラスを使う。",
     "vi": "Sử dụng kính trong suốt.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t972": {
-    "ja": "真相は井戸の底にあり探りにくい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "144970",
-    "author": "",
-    "vi": "Sự thật khó tìm thấy ở đáy giếng."
+    "ja": "湖の底に石が沈んでいる。",
+    "vi": "Có những hòn đá chìm dưới đáy hồ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x972-1": {
-    "ja": "彼は海底で新しい生活を楽しんだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "109001",
-    "author": "",
-    "vi": "Anh ấy tận hưởng một cuộc sống mới dưới biển."
+    "ja": "海底には珍しい生き物がいる。",
+    "vi": "Dưới đáy biển có những sinh vật hiếm lạ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t973": {
     "ja": "植物や生き物は持っていませんね？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145985",
     "author": "bunbuku",
-    "vi": "Anh không có thực vật hay động vật nào đúng không?"
+    "vi": "Này, anh/chị không mang theo thực vật hay sinh vật sống phải không?"
   },
   "t974": {
     "ja": "彼は生物の試験でカンニングした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103190",
     "author": "",
-    "vi": "Anh ta đã gian lận trong kỳ thi sinh học."
+    "vi": "Anh ấy gian lận trong bài thi môn sinh học."
   },
   "t975": {
     "ja": "植物学は植物の研究を扱っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145982",
     "author": "",
-    "vi": "Botany nghiên cứu về cây cối."
+    "vi": "Thực vật học nghiên cứu về thực vật."
   },
   "t976": {
     "ja": "春に木々は新しい葉や芽を出す。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147625",
     "author": "",
-    "vi": "Cây mọc lá và chồi non vào mùa xuân."
+    "vi": "Vào mùa xuân, cây cối đâm chồi và ra lá mới."
   },
   "t977": {
     "ja": "彼は人間としてよくできた人です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103566",
     "author": "",
-    "vi": "Anh ta là một người có cá tính."
+    "vi": "Anh ấy là người có nhân cách tốt."
   },
   "x977-1": {
     "ja": "人類は多くの困難を克服してきた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "143909",
     "author": "KK_kaku_",
-    "vi": "Con người đã vượt qua rất nhiều khó khăn."
+    "vi": "Nhân loại đã vượt qua rất nhiều khó khăn."
   },
   "t978": {
     "ja": "この車は天然ガスで動く。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "221380",
     "author": "bunbuku",
-    "vi": "Chiếc xe này chạy bằng khí ga tự nhiên."
+    "vi": "Chiếc xe này chạy bằng khí thiên nhiên."
   },
   "x978-1": {
     "ja": "この車は天然ガスで動く。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "221380",
     "author": "bunbuku",
-    "vi": "Chiếc xe này chạy bằng khí ga tự nhiên."
+    "vi": "Chiếc xe này chạy bằng khí thiên nhiên."
   },
   "x978-2": {
     "ja": "天然自然が荒らされていくのは残念なことだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125019",
     "author": "",
-    "vi": "Thật xấu hổ cái cách mà tài nguyên thiên nhiên bị lãng phí."
+    "vi": "Thật đáng tiếc khi thiên nhiên đang bị tàn phá."
   },
   "t979": {
     "ja": "彼らはその書物を日光に当てた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97911",
     "author": "",
-    "vi": "Họ phơi bày sách cho mặt trời."
+    "vi": "Họ đem cuốn sách đó ra phơi nắng."
   },
   "x979-1": {
     "ja": "海辺で日光浴をした。",
     "vi": "Tôi tắm nắng bên bờ biển.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t980": {
-    "ja": "昇るにつれて空気は冷たくなった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "146439",
-    "author": "",
-    "vi": "Khi chúng tôi đi lên, không khí lạnh hơn."
+    "ja": "太陽が東から昇る。",
+    "vi": "Mặt trời mọc từ phía đông.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x980-1": {
     "ja": "太陽と月は東から昇り、西に沈む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "138143",
     "author": "small_snow",
-    "vi": "Mặt trời và mặt trăng mọc ở phía đông và lặn về phía tây."
+    "vi": "Mặt trời và mặt trăng mọc ở phía đông và lặn ở phía tây."
   },
   "t981": {
     "ja": "とても暑かったので日陰に入って休んだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "200590",
     "author": "KK_kaku_",
-    "vi": "Trời nóng đến nỗi tôi xuống bóng mát và nghỉ ngơi."
+    "vi": "Vì rất nóng nên tôi vào bóng râm nghỉ ngơi."
   },
   "x981-1": {
     "ja": "氷は日なたで溶けてしまった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85384",
     "author": "",
-    "vi": "Băng đã tan dưới ánh mặt trời."
+    "vi": "Băng đã tan dưới ánh nắng."
   },
   "t982": {
     "ja": "山は夕焼け色で燃えるようだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "169406",
     "author": "",
-    "vi": "Ngọn núi rực rỡ với những cái đèn hoàng hôn."
+    "vi": "Ngọn núi như rực cháy trong sắc hoàng hôn."
   },
   "t983": {
-    "ja": "彼らは興奮して跳び回っていた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "97318",
-    "author": "",
-    "vi": "Họ đã nhảy nhót trong sự phấn khích."
+    "ja": "鳥が庭を飛び回っている。",
+    "vi": "Chim đang bay khắp khu vườn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t984": {
     "ja": "たくさんの虫が野原で鳴いている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "203762",
     "author": "",
-    "vi": "Có rất nhiều côn trùng đang hót trên cánh đồng."
+    "vi": "Rất nhiều côn trùng đang kêu trên cánh đồng."
   },
   "t985": {
     "ja": "家の中はしんとしていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "187021",
     "author": "bunbuku",
-    "vi": "Tất cả đều im lặng trong nhà."
+    "vi": "Trong nhà im phăng phắc."
   },
   "x985-1": {
     "ja": "夜の町はひっそりしている。",
     "vi": "Thành phố về đêm im ắng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t986": {
     "ja": "私たちは昼は働き、夜は休息する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165436",
     "author": "KK_kaku_",
-    "vi": "Chúng tôi làm việc ban ngày và nghỉ ban đêm."
+    "vi": "Chúng tôi làm việc ban ngày và nghỉ ngơi ban đêm."
   },
   "t987": {
     "ja": "２、３日ゆっくりするといいですよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "235620",
     "author": "bunbuku",
-    "vi": "Nghỉ ngơi vài ngày sẽ tốt cho anh."
+    "vi": "Bạn nên thư thả nghỉ ngơi hai ba ngày."
   },
   "t988": {
     "ja": "休日は家でごろごろする。",
     "vi": "Ngày nghỉ tôi nằm dài ở nhà.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t989": {
     "ja": "だらだらせずに仕事を始めよう。",
     "vi": "Hãy bắt đầu làm việc, đừng lề mề.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t990": {
     "ja": "子供たちはのびのびと遊んでいる。",
     "vi": "Bọn trẻ chơi đùa thoải mái.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t991": {
     "ja": "そこではくつろぐ暇がなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213737",
     "author": "",
-    "vi": "Tôi không có cơ hội để thư giãn ở đó."
+    "vi": "Ở đó tôi không có thời gian thư giãn."
   },
   "t992": {
     "ja": "部屋にこもって勉強する。",
     "vi": "Tôi ở lì trong phòng để học.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x992-1": {
     "ja": "彼は最近家に引きこもっている。",
     "vi": "Gần đây anh ấy ở lì trong nhà.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t993": {
     "ja": "赤ちゃんがぐうぐう寝ている。",
     "vi": "Em bé đang ngủ khò khò.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t994": {
     "ja": "彼の冗談が一同をどっと笑わせた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116906",
     "author": "",
-    "vi": "Trò đùa của ông đã khiến công ty trở nên vui vẻ."
+    "vi": "Câu nói đùa của anh ấy khiến mọi người phá lên cười."
   },
   "t995": {
     "ja": "気持ちを切り替えて頑張ろう。",
     "vi": "Hãy thay đổi tâm trạng và cố gắng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t996": {
     "ja": "彼らはあれこれと話をしています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98212",
     "author": "",
-    "vi": "Họ đang nói về cái này và cái kia."
+    "vi": "Họ đang nói chuyện đủ thứ."
   },
   "x996-1": {
     "ja": "私たちは座ってあれやこれやの話をした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165781",
     "author": "",
-    "vi": "Chúng ta đã nói về chuyện này và chuyện kia."
+    "vi": "Chúng tôi ngồi nói đủ chuyện trên trời dưới đất."
   },
   "t997": {
     "ja": "彼らは芝生の上に横になっていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96896",
     "author": "bunbuku",
     "vi": "Họ nằm trên bãi cỏ."
   },
   "t998": {
     "ja": "転がる石には苔がつかない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124967",
     "author": "",
-    "vi": "Một hòn đá lăn không có rêu."
+    "vi": "Đá lăn thì không bám rêu."
   },
   "x998-1": {
     "ja": "子供たちが大きな雪の玉を転がしていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168794",
     "author": "",
-    "vi": "Bọn trẻ đang lăn một quả tuyết lớn."
+    "vi": "Bọn trẻ đang lăn một quả cầu tuyết lớn."
   },
   "t999": {
     "ja": "犬が低い声でうなった。",
     "vi": "Con chó gầm gừ bằng giọng trầm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1000": {
     "ja": "湖で彼女とボートに乗る。",
@@ -8820,55 +8690,55 @@ window.TANGO_EXAMPLES = {
   },
   "t1002": {
     "ja": "その展覧会は来月開かれるでしょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207666",
     "author": "",
-    "vi": "Cuộc triển lãm sẽ được tổ chức vào tháng tới."
+    "vi": "Triển lãm đó dự kiến được tổ chức vào tháng sau."
   },
   "x1002-1": {
     "ja": "展示会は大変印象的だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125006",
     "author": "tommy__san",
-    "vi": "Cuộc triển lãm rất ấn tượng."
+    "vi": "Buổi triển lãm rất ấn tượng."
   },
   "t1003": {
     "ja": "道でばったり彼女に会いましてね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123619",
     "author": "",
-    "vi": "Tôi vừa gặp cô ấy trên đường."
+    "vi": "Tôi tình cờ gặp cô ấy trên đường đấy."
   },
   "t1004": {
     "ja": "試合の展開にはらはらした。",
     "vi": "Tôi hồi hộp vì diễn biến trận đấu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1004-1": {
     "ja": "転びそうになってひやひやした。",
     "vi": "Tôi thót tim vì suýt ngã.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1005": {
     "ja": "お墓には供花が供えられていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76802",
     "author": "",
-    "vi": "Người ta đã tặng hoa tại mộ."
+    "vi": "Trên mộ có hoa được dâng cúng."
   },
   "x1005-1": {
     "ja": "彼はこの墓地に埋葬されている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113711",
     "author": "",
-    "vi": "Ông ấy được chôn trong nghĩa trang này."
+    "vi": "Anh ấy được chôn cất tại nghĩa trang này."
   },
   "t1006": {
     "ja": "他人のことに首を突っ込むな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "138531",
     "author": "small_snow",
-    "vi": "Đừng tò mò vào chuyện của người khác."
+    "vi": "Đừng chõ mũi vào chuyện của người khác."
   },
   "t1007": {
     "ja": "山に登って、遠くを見渡す。",
@@ -8878,10 +8748,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1008": {
     "ja": "人のことをじろじろ眺めるのは失礼だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144638",
     "author": "KK_kaku_",
-    "vi": "Nhìn chằm chằm vào người khác là không lịch sự."
+    "vi": "Nhìn người khác chằm chằm là bất lịch sự."
   },
   "t1009": {
     "ja": "ここからの眺めは最高だ。",
@@ -8898,19 +8768,19 @@ window.TANGO_EXAMPLES = {
   "t1011": {
     "ja": "父は子供をおぶった。",
     "vi": "Người bố cõng đứa trẻ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1011-1": {
     "ja": "子供をおんぶして歩く。",
     "vi": "Tôi cõng đứa trẻ đi bộ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1011-2": {
     "ja": "私はその重たい袋を背負って運んだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160045",
     "author": "bunbuku",
-    "vi": "Tôi mang cái túi nặng trên lưng."
+    "vi": "Tôi vác chiếc túi nặng đó trên lưng."
   },
   "t1012": {
     "ja": "日曜日は外出に最適な天気だった。",
@@ -8920,24 +8790,24 @@ window.TANGO_EXAMPLES = {
   },
   "t1013": {
     "ja": "私には高価な車を買う余裕がない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "164607",
     "author": "mookeee",
-    "vi": "Tôi không đủ tiền mua một chiếc xe đắt tiền."
+    "vi": "Tôi không có khả năng mua một chiếc xe đắt tiền."
   },
   "t1014": {
     "ja": "旅はよりよい教育法の一つである。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78201",
     "author": "",
-    "vi": "Du lịch là một trong những hình thức giáo dục tốt hơn."
+    "vi": "Du lịch là một trong những phương pháp học hỏi tốt."
   },
   "x1014-1": {
     "ja": "母は私の一人旅に反対したんです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "162674",
     "author": "bunbuku",
-    "vi": "Mẹ tôi phản đối việc tôi đi một mình."
+    "vi": "Mẹ phản đối việc tôi đi du lịch một mình."
   },
   "t1015": {
     "ja": "今年は夏のレジャーを楽しむ予定だ。",
@@ -8947,17 +8817,17 @@ window.TANGO_EXAMPLES = {
   },
   "x1015-1": {
     "ja": "大都市には多くの娯楽があります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137379",
     "author": "tommy__san",
-    "vi": "Các thành phố lớn có rất nhiều thú vui."
+    "vi": "Ở thành phố lớn có nhiều hình thức giải trí."
   },
   "t1016": {
     "ja": "彼を訪れるたびに私は歓迎された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95772",
     "author": "",
-    "vi": "Tôi được chào đón bất cứ khi nào tôi đến thăm."
+    "vi": "Mỗi khi đến thăm anh ấy, tôi đều được chào đón."
   },
   "t1017": {
     "ja": "異文化に接する体験は、きっと将来の役に立つ。",
@@ -8972,26 +8842,26 @@ window.TANGO_EXAMPLES = {
     "page": 186
   },
   "t1019": {
-    "ja": "旅行で異文化を見聞した。",
-    "vi": "Tôi mở mang hiểu biết về nền văn hóa khác qua chuyến đi.",
-    "source": "Ví dụ luyện tập"
+    "ja": "海外でさまざまな文化を見聞した。",
+    "vi": "Tôi đã có cơ hội nhìn thấy và tìm hiểu nhiều nền văn hóa khác nhau ở nước ngoài.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1019-1": {
     "ja": "現地で実際の生活を見聞きした。",
     "vi": "Tôi trực tiếp chứng kiến và nghe về đời sống tại địa phương.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1020": {
     "ja": "このバスで市内を巡れますよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "10900270",
     "author": "bunbuku",
-    "vi": "Chiếc xe buýt này sẽ đưa anh đi vòng quanh thành phố."
+    "vi": "Bạn có thể đi vòng quanh thành phố bằng xe buýt này."
   },
   "x1020-1": {
     "ja": "京都で名所巡りをした。",
     "vi": "Tôi tham quan các danh lam thắng cảnh ở Kyoto.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1021": {
     "ja": "夏休みのプランを立てる。",
@@ -9001,62 +8871,60 @@ window.TANGO_EXAMPLES = {
   },
   "x1021-1": {
     "ja": "明日の計画はどうなっていますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80572",
     "author": "",
-    "vi": "Chương trình cho ngày mai là gì?"
+    "vi": "Kế hoạch ngày mai như thế nào vậy?"
   },
   "t1022": {
     "ja": "急に旅行を思い立った。",
     "vi": "Tôi chợt nảy ra ý định đi du lịch.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1023": {
     "ja": "彼女は豪華な絹の服を着ていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90081",
     "author": "KK_kaku_",
-    "vi": "Cô ấy mặc đồ lụa giàu có."
+    "vi": "Cô ấy mặc bộ trang phục bằng lụa sang trọng."
   },
   "t1024": {
     "ja": "私達にもっとよいテーブルを手配するように私はウェイターに頼んだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "152009",
     "author": "blay_paul",
-    "vi": "Tôi đã nhờ bồi bàn tìm cho chúng ta một bàn tốt hơn."
+    "vi": "Tôi nhờ nhân viên phục vụ sắp xếp cho chúng tôi một bàn tốt hơn."
   },
   "x1024-1": {
     "ja": "警察は容疑者を指名手配した。",
     "vi": "Cảnh sát phát lệnh truy nã nghi phạm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1025": {
     "ja": "訪ねるときは前もって連絡します。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82631",
     "author": "",
-    "vi": "Khi tôi gọi anh, tôi sẽ cho anh biết trước."
+    "vi": "Khi đến thăm, tôi sẽ liên lạc trước."
   },
   "t1026": {
     "ja": "東京行きは一日に何便ありますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124166",
     "author": "bunbuku",
-    "vi": "Anh đề nghị bao nhiêu chuyến bay tới Tokyo một ngày?"
+    "vi": "Có bao nhiêu chuyến đến Tokyo mỗi ngày?"
   },
   "x1026-1": {
     "ja": "フライトの再確認をお願いします。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197103",
     "author": "KK_kaku_",
-    "vi": "Xin xác nhận lại chuyến bay."
+    "vi": "Vui lòng xác nhận lại chuyến bay."
   },
   "t1027": {
-    "ja": "彼らは空席を任命で充足した。",
-    "source": "Tatoeba · dịch máy",
-    "id": "97300",
-    "author": "",
-    "vi": "Họ sắp xếp chỗ trống theo lịch hẹn."
+    "ja": "電車に空席がある。",
+    "vi": "Trên tàu điện còn ghế trống.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1028": {
     "ja": "荷物が多すぎて、空港で超過料金を払った。",
@@ -9065,49 +8933,47 @@ window.TANGO_EXAMPLES = {
     "page": 188
   },
   "x1028-1": {
-    "ja": "寒いのでオーバーを着た。",
-    "vi": "Vì lạnh nên tôi mặc áo khoác ngoài.",
-    "source": "Ví dụ luyện tập"
+    "ja": "予定していた予算をオーバーした。",
+    "vi": "Tôi đã vượt quá ngân sách dự kiến.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1029": {
-    "ja": "彼の話はいろいろなところへ飛ぶ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "115795",
-    "author": "",
-    "vi": "Anh thường nhảy từ đề tài này sang đề tài khác khi nói chuyện."
+    "ja": "飛行機が空を飛んでいる。",
+    "vi": "Máy bay đang bay trên bầu trời.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1029-1": {
     "ja": "飛行機は無事に着陸した。",
     "vi": "Máy bay hạ cánh an toàn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1029-2": {
     "ja": "飛行機は離陸後に空港を二周した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85605",
     "author": "",
-    "vi": "Máy bay vòng quanh sân bay hai lần sau khi cất cánh."
+    "vi": "Sau khi cất cánh, máy bay bay hai vòng quanh sân bay."
   },
   "t1030": {
     "ja": "今朝車中で思いがけず彼にあった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172221",
     "author": "mookeee",
-    "vi": "Tôi tình cờ gặp anh ta trên xe lửa sáng nay."
+    "vi": "Sáng nay tôi bất ngờ gặp anh ấy trong xe."
   },
   "x1030-1": {
     "ja": "宝石は思いがけない場所で見つかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82730",
     "author": "bunbuku",
-    "vi": "Viên ngọc được tìm thấy ở một nơi không ngờ."
+    "vi": "Viên đá quý được tìm thấy ở một nơi không ngờ tới."
   },
   "t1031": {
     "ja": "人生という道を引き返すことはできない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144040",
     "author": "KK_kaku_",
-    "vi": "Không thể trở lại trên con đường của sự sống."
+    "vi": "Không thể quay ngược lại con đường gọi là cuộc đời."
   },
   "t1032": {
     "ja": "バスは間もなく目的地に着く。",
@@ -9117,22 +8983,22 @@ window.TANGO_EXAMPLES = {
   },
   "t1033": {
     "ja": "彼は数週間東京に滞在するだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103448",
     "author": "",
-    "vi": "Anh ấy sẽ ở lại Tokyo vài tuần."
+    "vi": "Có lẽ anh ấy sẽ lưu trú ở Tokyo vài tuần."
   },
   "x1033-1": {
     "ja": "駅前のホテルに宿泊した。",
     "vi": "Tôi ở lại khách sạn trước ga.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1034": {
     "ja": "彼らの費用の見積もりは大幅な計算違いだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98410",
     "author": "",
-    "vi": "Họ ước lượng chi phí đó rộng lớn."
+    "vi": "Bản dự toán chi phí của họ sai lệch rất lớn."
   },
   "t1035": {
     "ja": "旅先から友達に、はがきを送った。",
@@ -9154,10 +9020,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1037-1": {
     "ja": "この辺りの観光名所はどこですか？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224026",
     "author": "small_snow",
-    "vi": "Những điểm tham quan chính quanh đây là gì?"
+    "vi": "Những danh lam thắng cảnh quanh đây ở đâu vậy?"
   },
   "t1038": {
     "ja": "外国の市場には見たこともない野菜がある。",
@@ -9173,31 +9039,31 @@ window.TANGO_EXAMPLES = {
   },
   "x1039-1": {
     "ja": "この店では免税品を扱っていますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "220436",
     "author": "bunbuku",
-    "vi": "Anh có bài báo miễn thuế nào không?"
+    "vi": "Cửa hàng này có bán hàng miễn thuế không?"
   },
   "t1040": {
     "ja": "そこは風景が美しいことで有名だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213607",
     "author": "bunbuku",
-    "vi": "Nơi này nổi tiếng với vẻ đẹp kỳ lạ của nó."
+    "vi": "Nơi đó nổi tiếng vì phong cảnh đẹp."
   },
   "x1040-1": {
     "ja": "神戸の夜景はよく覚えている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144880",
     "author": "KK_kaku_",
-    "vi": "Tôi còn nhớ cảnh nhìn đêm ở Kobe."
+    "vi": "Tôi vẫn nhớ rõ cảnh đêm Kobe."
   },
   "t1041": {
     "ja": "ハワイでは１年中海水浴が楽しめる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "197790",
     "author": "tommy__san",
-    "vi": "Ở Hawaii, chúng ta có thể thưởng thức việc bơi lội trên biển quanh năm."
+    "vi": "Ở Hawaii có thể tắm biển quanh năm."
   },
   "t1042": {
     "ja": "こんな美しい海にもぐれるなんて、感動する。",
@@ -9207,29 +9073,27 @@ window.TANGO_EXAMPLES = {
   },
   "x1042-1": {
     "ja": "彼はダイビングの妙手だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112098",
     "author": "",
-    "vi": "Cậu ấy bơi giỏi lắm."
+    "vi": "Anh ấy là người rất giỏi lặn."
   },
   "t1043": {
-    "ja": "彼は少しも進歩の跡が見えない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "104102",
-    "author": "",
-    "vi": "Anh ta không có dấu hiệu tiến bộ."
+    "ja": "彼には少しも進歩の跡が見えない。",
+    "vi": "Không thấy anh ấy có chút dấu hiệu tiến bộ nào.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1043-1": {
     "ja": "彼らは雪の中に熊の足跡を見つけた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96709",
     "author": "",
-    "vi": "Họ tìm thấy dấu gấu trên tuyết."
+    "vi": "Họ tìm thấy dấu chân gấu trong tuyết."
   },
   "x1043-2": {
     "ja": "山の上に城跡がある。",
     "vi": "Trên núi có di tích lâu đài.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1044": {
     "ja": "スマホで現在の位置を調べる。",
@@ -9251,20 +9115,20 @@ window.TANGO_EXAMPLES = {
   },
   "t1047": {
     "ja": "私はこの出来事を永久に忘れない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160858",
     "author": "",
-    "vi": "Tôi sẽ ghi nhớ sự cố này mãi mãi."
+    "vi": "Tôi sẽ không bao giờ quên sự kiện này."
   },
   "t1048": {
     "ja": "室内の温度を測定する。",
     "vi": "Tôi đo nhiệt độ trong phòng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1048-1": {
     "ja": "学校で身体測定をした。",
     "vi": "Tôi được đo các chỉ số cơ thể ở trường.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1049": {
     "ja": "定期的に健康診断を受けている。",
@@ -9280,17 +9144,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1051": {
     "ja": "彼は体力をすべて使い果たした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102528",
     "author": "",
-    "vi": "Ông ấy kiệt sức rồi."
+    "vi": "Anh ấy đã dùng hết thể lực."
   },
   "x1051-1": {
     "ja": "雨のために彼らは気力をそがれた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "189587",
     "author": "",
-    "vi": "Cơn mưa làm họ suy giảm tinh thần."
+    "vi": "Mưa khiến họ mất hết tinh thần."
   },
   "t1052": {
     "ja": "健康のためには心身のバランスが大切だ。",
@@ -9307,21 +9171,21 @@ window.TANGO_EXAMPLES = {
   "t1054": {
     "ja": "食事が一つの食品にかたよらないようにする。",
     "vi": "Tôi cố gắng ăn uống không thiên lệch về một loại thực phẩm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1055": {
     "ja": "彼は分厚いめがねをかけた小柄な老人だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "100206",
     "author": "",
-    "vi": "Ông là một ông già nhỏ với kính dày."
+    "vi": "Ông cụ đó có vóc người nhỏ bé và đeo kính rất dày."
   },
   "x1055-1": {
     "ja": "彼女は太っているとはいえないまでも大柄な人だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88065",
     "author": "",
-    "vi": "Cô ta to con, không phải để nói mập."
+    "vi": "Cô ấy có dáng người to lớn, dù không thể gọi là béo."
   },
   "t1056": {
     "ja": "日本人女性は世界一寿命が長い。",
@@ -9332,14 +9196,14 @@ window.TANGO_EXAMPLES = {
   "x1056-1": {
     "ja": "事故で一人が死亡した。",
     "vi": "Một người tử vong trong vụ tai nạn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1056-2": {
     "ja": "日本人の平均寿命は大いに伸びた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "122279",
     "author": "",
-    "vi": "Tuổi thọ trung bình của người Nhật đã kéo dài rất nhiều."
+    "vi": "Tuổi thọ trung bình của người Nhật đã tăng đáng kể."
   },
   "t1057": {
     "ja": "一般に、男性より女性の方が寿命が長い。",
@@ -9355,10 +9219,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1058-1": {
     "ja": "彼女は足首をお湯に浸した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88098",
     "author": "",
-    "vi": "Cô ấy tắm mắt cá chân bằng nước nóng."
+    "vi": "Cô ấy ngâm mắt cá chân vào nước nóng."
   },
   "t1059": {
     "ja": "歩きすぎて、かかとが痛む。",
@@ -9381,7 +9245,7 @@ window.TANGO_EXAMPLES = {
   "t1062": {
     "ja": "彼女の髪はさらさらだ。",
     "vi": "Tóc cô ấy suôn mượt.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1063": {
     "ja": "毎日、筋肉をトレーニングしている。",
@@ -9391,10 +9255,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1063-1": {
     "ja": "太股が筋肉痛で歩くのもつらい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "3059312",
     "author": "tommy_san",
-    "vi": "Thậm chí đi bộ với cơ đùi đau nhức cũng đau."
+    "vi": "Cơ đùi đau khiến việc đi bộ cũng khó khăn."
   },
   "t1064": {
     "ja": "耳に軽い障がいを持っている。",
@@ -9405,7 +9269,7 @@ window.TANGO_EXAMPLES = {
   "x1064-1": {
     "ja": "障がい者が利用しやすい施設を作る。",
     "vi": "Xây dựng cơ sở thuận tiện cho người khuyết tật.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1065": {
     "ja": "人より努力して、障がいを乗り越えた。",
@@ -9420,11 +9284,9 @@ window.TANGO_EXAMPLES = {
     "page": 196
   },
   "x1066-1": {
-    "ja": "痛む傷口をおさえながら・・・。",
-    "source": "Tatoeba · dịch máy",
-    "id": "125669",
-    "author": "",
-    "vi": "Gây thương tích cho tôi..."
+    "ja": "転んでできた傷口を消毒した。",
+    "vi": "Tôi sát trùng vết thương do bị ngã.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1067": {
     "ja": "自分のいびきの音で目が覚めた。",
@@ -9434,29 +9296,27 @@ window.TANGO_EXAMPLES = {
   },
   "x1067-1": {
     "ja": "就寝中、寝言が多いのです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148239",
     "author": "",
-    "vi": "Tôi thường nói trong giấc ngủ."
+    "vi": "Tôi hay nói mê trong lúc ngủ."
   },
   "t1068": {
     "ja": "この忙しさでは体が持たない。",
     "vi": "Với mức độ bận rộn này cơ thể sẽ không chịu nổi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1069": {
     "ja": "今私たちに必要なのは休養です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172403",
     "author": "xtofu80",
-    "vi": "Cái chúng ta cần bây giờ là nghỉ ngơi."
+    "vi": "Điều chúng tôi cần bây giờ là nghỉ ngơi để hồi sức."
   },
   "t1070": {
-    "ja": "乞食は空腹と疲労でめまいがした。",
-    "source": "Tatoeba · dịch máy",
-    "id": "174202",
-    "author": "",
-    "vi": "Người ăn xin chóng mặt vì đói và mệt mỏi."
+    "ja": "長い仕事で疲労がたまっている。",
+    "vi": "Mệt mỏi đang tích tụ vì làm việc kéo dài.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1071": {
     "ja": "体の不調を感じたら、すぐに病院に行く。",
@@ -9467,7 +9327,7 @@ window.TANGO_EXAMPLES = {
   "x1071-1": {
     "ja": "今月は仕事が好調だ。",
     "vi": "Công việc tháng này diễn ra thuận lợi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1072": {
     "ja": "体調を崩したので、会社を休んだ。",
@@ -9477,10 +9337,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1072-1": {
     "ja": "きつい仕事で彼は体を壊しました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "226043",
     "author": "",
-    "vi": "Làm việc chăm chỉ làm sức khỏe anh bị thương."
+    "vi": "Công việc nặng nhọc khiến anh ấy đổ bệnh."
   },
   "t1073": {
     "ja": "少し寝たら、体がやや楽になった。",
@@ -9490,17 +9350,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1074": {
     "ja": "ベッドは寝心地満点だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "196789",
     "author": "bunbuku",
-    "vi": "Tôi thấy cái giường khá thoải mái."
+    "vi": "Nằm trên chiếc giường này cực kỳ thoải mái."
   },
   "t1075": {
     "ja": "彼女は大した詩人ではありません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88035",
     "author": "",
-    "vi": "Cô ấy không phải là một nhà thơ."
+    "vi": "Cô ấy không phải là một nhà thơ xuất sắc gì."
   },
   "t1076": {
     "ja": "症状は軽いが、念のため病院で診てもらう。",
@@ -9511,7 +9371,7 @@ window.TANGO_EXAMPLES = {
   "t1077": {
     "ja": "週に一度通院している。",
     "vi": "Tôi đi khám bệnh mỗi tuần một lần.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1078": {
     "ja": "念のため、レントゲンを撮ってもらった。",
@@ -9521,10 +9381,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1079": {
     "ja": "ライオンはさらに牙をむき出した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74564",
     "author": "fcbond",
-    "vi": "Con sư tử còn nhổ răng xa hơn nữa."
+    "vi": "Con sư tử lại nhe nanh ra dữ tợn hơn."
   },
   "t1080": {
     "ja": "筋肉がおとろえないように運動している。",
@@ -9547,12 +9407,12 @@ window.TANGO_EXAMPLES = {
   "t1083": {
     "ja": "手洗いで風邪を予防する。",
     "vi": "Rửa tay để phòng ngừa cảm lạnh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1083-1": {
     "ja": "病院で予防注射を受けた。",
     "vi": "Tôi được tiêm phòng ở bệnh viện.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1084": {
     "ja": "熱中症を防ぐために水分を補給した。",
@@ -9568,24 +9428,24 @@ window.TANGO_EXAMPLES = {
   },
   "x1085-1": {
     "ja": "彼は運動不足であまり食欲がない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "109785",
     "author": "",
-    "vi": "Anh ta không thích bị thiếu tập thể dục."
+    "vi": "Vì thiếu vận động nên anh ấy không mấy thèm ăn."
   },
   "x1085-2": {
     "ja": "私の体は睡眠不足でくたくただった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "163117",
     "author": "huizi99",
-    "vi": "Cơ thể tôi khóc đòi được ngủ."
+    "vi": "Tôi kiệt sức do thiếu ngủ."
   },
   "x1085-3": {
     "ja": "彼は勉強不足のせいで試験に落ちました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "493157",
     "author": "qahwa",
-    "vi": "Anh ta thi rớt vì chưa học đủ."
+    "vi": "Anh ấy thi trượt vì chưa học đủ."
   },
   "t1086": {
     "ja": "毎日、サプリメントをとっている。",
@@ -9601,15 +9461,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1088": {
     "ja": "流感の予防ワクチンの注射をした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78256",
     "author": "mookeee",
-    "vi": "Tôi được tiêm phòng chống cúm."
+    "vi": "Tôi đã tiêm vắc-xin phòng cúm."
   },
   "t1089": {
     "ja": "健康保険に加入する。",
     "vi": "Tôi tham gia bảo hiểm y tế.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1090": {
     "ja": "よい医師がいる病院を探している。",
@@ -9619,24 +9479,24 @@ window.TANGO_EXAMPLES = {
   },
   "t1091": {
     "ja": "あの方にくれぐれもよろしく。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76895",
     "author": "mookeee",
-    "vi": "Gửi lời chào tốt nhất đến ông ấy nhé."
+    "vi": "Xin hãy gửi lời thăm hỏi chân thành của tôi đến người đó."
   },
   "t1092": {
     "ja": "彼に詳しい具体的な指示を与えてください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "118564",
     "author": "",
-    "vi": "Xin hãy chỉ đường cụ thể và chi tiết cho ông ấy."
+    "vi": "Vui lòng đưa ra chỉ thị chi tiết và cụ thể cho anh ấy."
   },
   "x1092-1": {
     "ja": "彼らは抽象的な推論に興味を持っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96555",
     "author": "",
-    "vi": "Họ quan tâm đến lý luận trừu tượng."
+    "vi": "Họ quan tâm đến những lập luận trừu tượng."
   },
   "t1093": {
     "ja": "痛みの程度を人に説明するのは難しい。",
@@ -9646,24 +9506,22 @@ window.TANGO_EXAMPLES = {
   },
   "t1094": {
     "ja": "私は本に書かれた文字をぼうっと見ているだけだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "152810",
     "author": "",
-    "vi": "Tôi không thể làm gì ngoài việc nhìn chằm chằm vào tờ giấy."
+    "vi": "Tôi chỉ thẫn thờ nhìn những dòng chữ trong sách."
   },
   "x1094-1": {
     "ja": "彼はぼんやりした表情をしていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110899",
     "author": "",
-    "vi": "Anh ta có một cái nhìn trống rỗng."
+    "vi": "Anh ấy có vẻ mặt lơ đãng."
   },
   "x1094-2": {
-    "ja": "私は本に書かれた文字をぼうっと見ているだけだった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "152810",
-    "author": "",
-    "vi": "Tôi không thể làm gì ngoài việc nhìn chằm chằm vào tờ giấy."
+    "ja": "朝起きたばかりで、頭がぼうっとしている。",
+    "vi": "Vừa mới ngủ dậy nên đầu óc tôi còn lơ mơ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1095": {
     "ja": "今朝から頭がふらふらしている。",
@@ -9679,101 +9537,99 @@ window.TANGO_EXAMPLES = {
   },
   "t1097": {
     "ja": "体を捻ってから下までしゃがみます。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "467120",
     "author": "xtofu80",
-    "vi": "Sau khi vặn người, ngồi xuống."
+    "vi": "Sau khi vặn người, hãy hạ xuống tư thế ngồi xổm."
   },
   "t1098": {
     "ja": "彼らはついに視野から消えた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97792",
     "author": "",
-    "vi": "Cuối cùng họ cũng biến mất."
+    "vi": "Cuối cùng họ biến mất khỏi tầm nhìn."
   },
   "x1098-1": {
     "ja": "彼らはついに視界から消えた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97793",
     "author": "",
-    "vi": "Cuối cùng họ cũng biến mất."
+    "vi": "Cuối cùng họ đã khuất khỏi tầm mắt."
   },
   "t1099": {
     "ja": "ゆっくり呼吸してください。",
     "vi": "Hãy thở chậm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1099-1": {
     "ja": "緊張したら深呼吸する。",
     "vi": "Khi căng thẳng, tôi hít thở sâu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1100": {
-    "ja": "明日はあなたはつまっていますか。",
-    "source": "Tatoeba · dịch máy",
-    "id": "80477",
-    "author": "",
-    "vi": "Ngày mai anh đính hôn chưa?"
+    "ja": "鼻が詰まって息がしにくい。",
+    "vi": "Mũi bị tắc nên tôi khó thở.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1100-1": {
     "ja": "その箱にそんなに詰めると底が抜けるよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207227",
     "author": "",
-    "vi": "Nếu bạn chất đầy hộp, phía dưới sẽ rơi ra."
+    "vi": "Nếu nhét nhiều đồ như vậy vào hộp, đáy hộp sẽ bung ra mất."
   },
   "t1101": {
     "ja": "彼女と別れるなんて耐えられない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95072",
     "author": "",
-    "vi": "Tôi không thể chịu nổi việc mất cô ấy."
+    "vi": "Tôi không thể chịu nổi chuyện chia tay cô ấy."
   },
   "x1101-1": {
     "ja": "痛みをこらえて歩いた。",
     "vi": "Tôi cố chịu đau để bước đi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1102": {
     "ja": "最近便秘している。",
     "vi": "Gần đây tôi bị táo bón.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1103": {
     "ja": "風邪気味なので早く寝る。",
     "vi": "Tôi hơi bị cảm nên đi ngủ sớm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1103-1": {
     "ja": "今日は少し疲れ気味だ。",
     "vi": "Hôm nay tôi hơi mệt.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1103-2": {
     "ja": "最近やせ気味なので心配だ。",
     "vi": "Gần đây tôi hơi gầy nên thấy lo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1103-3": {
     "ja": "彼はいくぶん太り気味だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "114679",
     "author": "",
-    "vi": "Anh ta đang ở trong tình thế khó khăn."
+    "vi": "Anh ấy hơi có xu hướng tăng cân."
   },
   "t1104": {
     "ja": "いいえ、でもちょっと寒気がして。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "229452",
     "author": "small_snow",
-    "vi": "Không, nhưng tôi hơi lạnh."
+    "vi": "Không, nhưng tôi thấy hơi ớn lạnh."
   },
   "x1104-1": {
     "ja": "悪寒がするわ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "10153772",
     "author": "small_snow",
-    "vi": "Tôi bị cảm lạnh."
+    "vi": "Tôi thấy ớn lạnh."
   },
   "t1105": {
     "ja": "転んで、足をねじった。",
@@ -9784,7 +9640,7 @@ window.TANGO_EXAMPLES = {
   "x1105-1": {
     "ja": "コードがねじれている。",
     "vi": "Dây điện bị xoắn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1106": {
     "ja": "腕のしっしんが、かゆくて寝られない。",
@@ -9812,17 +9668,17 @@ window.TANGO_EXAMPLES = {
   },
   "x1109-1": {
     "ja": "ここ何年か異常気象がつづいている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224238",
     "author": "bunbuku",
-    "vi": "Chúng ta đã có thời tiết lạ mấy năm qua."
+    "vi": "Vài năm nay, thời tiết bất thường liên tục xảy ra."
   },
   "t1110": {
     "ja": "理論と実践が伴うとは限らない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78356",
     "author": "mookeee",
-    "vi": "Lý thuyết và thực hành không nhất thiết đi cùng nhau."
+    "vi": "Lý thuyết không nhất thiết luôn đi đôi với thực tiễn."
   },
   "t1111": {
     "ja": "彼の症状は単なるかぜではないようだ。",
@@ -9833,14 +9689,14 @@ window.TANGO_EXAMPLES = {
   "x1111-1": {
     "ja": "それはただの冗談だ。",
     "vi": "Đó chỉ là một câu đùa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1111-2": {
     "ja": "彼は単に冗談としてそれを言った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102277",
     "author": "",
-    "vi": "Anh ta nói đó chỉ là một trò đùa."
+    "vi": "Anh ấy nói vậy chỉ như một lời đùa thôi."
   },
   "t1112": {
     "ja": "この病気は伝染する可能性はないそうだ。",
@@ -9851,28 +9707,28 @@ window.TANGO_EXAMPLES = {
   "x1112-1": {
     "ja": "ウイルスに感染した。",
     "vi": "Tôi bị nhiễm virus.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1112-2": {
     "ja": "伝染病が不意にその町を襲った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124926",
     "author": "",
-    "vi": "Một căn bệnh truyền nhiễm đã giáng xuống thị trấn."
+    "vi": "Bệnh truyền nhiễm bất ngờ tấn công thị trấn đó."
   },
   "t1113": {
     "ja": "反応が早ければ点数が上がります。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121253",
     "author": "",
-    "vi": "Anh sẽ nhận được điểm nâu nếu anh trả lời nhanh."
+    "vi": "Nếu phản ứng nhanh, điểm số sẽ tăng lên."
   },
   "t1114": {
     "ja": "彼女は痛風を病んでいる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87827",
     "author": "bunbuku",
-    "vi": "Cô ấy bị ảnh hưởng bởi bệnh gout."
+    "vi": "Cô ấy mắc bệnh gút."
   },
   "t1115": {
     "ja": "事故で負傷し、救急車で運ばれた。",
@@ -9882,10 +9738,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1115-1": {
     "ja": "負傷者が現場から運ばれて行った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84270",
     "author": "KK_kaku_",
-    "vi": "Những người bị thương đã được đưa ra khỏi hiện trường."
+    "vi": "Người bị thương được đưa ra khỏi hiện trường."
   },
   "t1116": {
     "ja": "車にひかれた人が重体になっている。",
@@ -9895,43 +9751,43 @@ window.TANGO_EXAMPLES = {
   },
   "x1116-1": {
     "ja": "彼は交通事故で軽傷を負った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107464",
     "author": "",
-    "vi": "Anh ấy bị thương nhẹ trong một tai nạn giao thông."
+    "vi": "Anh ấy bị thương nhẹ trong một vụ tai nạn giao thông."
   },
   "x1116-2": {
     "ja": "彼は自動車事故で重傷を負った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "105184",
     "author": "bunbuku",
-    "vi": "Anh ta bị thương nặng trong tai nạn xe hơi."
+    "vi": "Anh ấy bị thương nặng trong tai nạn ô tô."
   },
   "t1117": {
     "ja": "熱中症を防ぐため水を飲む。",
     "vi": "Uống nước để phòng say nắng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1118": {
     "ja": "細菌が病気を引き起こすことがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170281",
     "author": "",
-    "vi": "Vi trùng có thể gây bệnh."
+    "vi": "Vi khuẩn đôi khi gây bệnh."
   },
   "x1118-1": {
     "ja": "それ、ウィルスの仕業じゃないかな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205968",
     "author": "",
-    "vi": "Có vẻ là do virus gây ra."
+    "vi": "Chuyện đó có lẽ là do virus gây ra."
   },
   "t1119": {
     "ja": "足元に気をつけなさい。さもないと手荷物につまずくよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "139841",
     "author": "",
-    "vi": "Cẩn thận bước chân, nếu không anh sẽ vấp phải cái hành lý đó."
+    "vi": "Hãy chú ý dưới chân, nếu không bạn sẽ vấp vào hành lý."
   },
   "t1120": {
     "ja": "日本の医療は、かなり進んでいる。",
@@ -9941,22 +9797,20 @@ window.TANGO_EXAMPLES = {
   },
   "x1120-1": {
     "ja": "サンプルは世界２００の医療機関から収集された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "216604",
     "author": "",
-    "vi": "Các mẫu được thu thập từ 200 tổ chức y tế trên toàn thế giới."
+    "vi": "Mẫu được thu thập từ 200 cơ sở y tế trên thế giới."
   },
   "x1120-2": {
     "ja": "医療技術が進歩している。",
     "vi": "Công nghệ y tế đang tiến bộ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1121": {
-    "ja": "飛行機は3000mの高度を飛んだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "85679",
-    "author": "",
-    "vi": "Chiếc máy bay bay ở độ cao 3000 mét."
+    "ja": "この病院では高度な医療を受けられる。",
+    "vi": "Tại bệnh viện này có thể tiếp nhận dịch vụ y tế trình độ cao.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1122": {
     "ja": "手術の実績で病院を選ぶ。",
@@ -9991,12 +9845,12 @@ window.TANGO_EXAMPLES = {
   "t1127": {
     "ja": "薬品は安全に保管する。",
     "vi": "Bảo quản dược phẩm an toàn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1127-1": {
     "ja": "彼女は薬品会社で働いている。",
     "vi": "Cô ấy làm việc tại một công ty dược phẩm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1128": {
     "ja": "説明書を読んで、薬の作用を知る。",
@@ -10007,7 +9861,7 @@ window.TANGO_EXAMPLES = {
   "t1129": {
     "ja": "一日一時間を目安に勉強する。",
     "vi": "Tôi lấy một giờ mỗi ngày làm mốc học tập.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1130": {
     "ja": "薬の副作用で気分が悪くなることがある。",
@@ -10017,10 +9871,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1131": {
     "ja": "それで余計に彼は不幸になった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205719",
     "author": "",
-    "vi": "Điều đó làm cho ông thêm bất hạnh."
+    "vi": "Điều đó càng khiến anh ấy bất hạnh hơn."
   },
   "t1132": {
     "ja": "家族に余計な心配をかけたくない。",
@@ -10031,36 +9885,36 @@ window.TANGO_EXAMPLES = {
   "t1133": {
     "ja": "肩をもんでもらった。",
     "vi": "Tôi được xoa bóp vai.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1133-1": {
     "ja": "足をマッサージする。",
     "vi": "Tôi mát-xa chân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1134": {
     "ja": "問題はだれが彼に真実を告げるかだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79844",
     "author": "small_snow",
-    "vi": "Vấn đề là ai sẽ nói cho anh ta sự thật."
+    "vi": "Vấn đề là ai sẽ nói sự thật cho anh ấy."
   },
   "x1134-1": {
     "ja": "医師は患者に病名を告知した。",
     "vi": "Bác sĩ thông báo tên bệnh cho bệnh nhân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1135": {
     "ja": "失敗することも覚悟している。",
     "vi": "Tôi đã chuẩn bị tinh thần cho cả khả năng thất bại.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1136": {
     "ja": "彼女は病気の母を看病している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87004",
     "author": "",
-    "vi": "Nó đang chăm sóc mẹ nó bị bệnh."
+    "vi": "Cô ấy đang chăm sóc mẹ bị bệnh."
   },
   "t1137": {
     "ja": "あの医師は患者への配慮が不足している。",
@@ -10076,41 +9930,41 @@ window.TANGO_EXAMPLES = {
   },
   "x1138-1": {
     "ja": "遺伝子の突然変異がなければ、進化は起こりえない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "2485598",
     "author": "tommy_san",
-    "vi": "Nếu không có sự biến đổi ngẫu nhiên của gen thì sẽ không có sự tiến hóa."
+    "vi": "Nếu không có đột biến gen thì sự tiến hóa không thể xảy ra."
   },
   "t1139": {
     "ja": "私たちは困難を克服するため協力し合った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "165786",
     "author": "",
-    "vi": "Chúng tôi cùng nhau vượt qua khó khăn."
+    "vi": "Chúng tôi hợp tác với nhau để vượt qua khó khăn."
   },
   "t1140": {
     "ja": "彼はリハビリの後、毎朝散歩するようになりました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110338",
     "author": "",
-    "vi": "Ông ấy đến đây đi dạo mỗi sáng sau khi hồi phục."
+    "vi": "Sau khi phục hồi chức năng, anh ấy bắt đầu đi bộ mỗi sáng."
   },
   "x1140-1": {
     "ja": "リハビリテーションを続ける。",
     "vi": "Tôi tiếp tục phục hồi chức năng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1141": {
     "ja": "彼女は肌を太陽にさらさなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87533",
     "author": "",
-    "vi": "Cô ấy không phơi nắng."
+    "vi": "Cô ấy không để da tiếp xúc với ánh nắng."
   },
   "x1141-1": {
     "ja": "素肌を大切にケアする。",
     "vi": "Tôi chăm sóc làn da tự nhiên cẩn thận.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1142": {
     "ja": "毎日、素肌の手入れに時間をかける。",
@@ -10126,15 +9980,15 @@ window.TANGO_EXAMPLES = {
   },
   "x1143-1": {
     "ja": "スキンケアが重要よ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11052339",
     "author": "small_snow",
-    "vi": "Chăm sóc da là điều quan trọng."
+    "vi": "Việc chăm sóc da rất quan trọng đấy."
   },
   "x1143-2": {
     "ja": "毎日のヘアケアが大切だ。",
     "vi": "Chăm sóc tóc hằng ngày rất quan trọng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1144": {
     "ja": "きれいな肌を維持したい。",
@@ -10144,15 +9998,15 @@ window.TANGO_EXAMPLES = {
   },
   "x1144-1": {
     "ja": "体調を保つために何をしていますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137962",
     "author": "",
-    "vi": "Anh làm gì để giữ thể hình?"
+    "vi": "Bạn làm những gì để duy trì tình trạng sức khỏe tốt?"
   },
   "x1144-2": {
     "ja": "健康な体をキープする。",
     "vi": "Tôi duy trì cơ thể khỏe mạnh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1145": {
     "ja": "ようやく肌の機能が回復した。",
@@ -10161,18 +10015,16 @@ window.TANGO_EXAMPLES = {
     "page": 209
   },
   "t1146": {
-    "ja": "彼はいないのでかえって目立った。",
-    "source": "Tatoeba · dịch máy",
-    "id": "114420",
-    "author": "",
-    "vi": "Ông đã được hiển thị bởi sự vắng mặt của mình."
+    "ja": "薬を飲んだら、かえって気分が悪くなった。",
+    "vi": "Uống thuốc xong, tôi ngược lại còn thấy khó chịu hơn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1147": {
     "ja": "昇進がより一層働く刺激となった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "146435",
     "author": "",
-    "vi": "Sự thăng tiến là động lực thúc đẩy chúng ta làm việc chăm chỉ hơn."
+    "vi": "Việc thăng chức trở thành động lực để tôi làm việc nhiều hơn nữa."
   },
   "t1148": {
     "ja": "かかとが乾燥して、かさかさだ。",
@@ -10182,10 +10034,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1149": {
     "ja": "このままではわが国の国際競争力はさらに低下する恐れが大きい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74511",
     "author": "fcbond",
-    "vi": "Với tốc độ này, rủi ro cao là vị trí cạnh tranh của đất nước chúng ta sẽ giảm xa hơn nữa."
+    "vi": "Nếu cứ tiếp tục thế này, năng lực cạnh tranh quốc tế của nước ta có nguy cơ suy giảm thêm."
   },
   "t1150": {
     "ja": "日焼けの跡がくっきりついてしまった。",
@@ -10208,26 +10060,26 @@ window.TANGO_EXAMPLES = {
   "x1152-1": {
     "ja": "体脂肪を減らすため運動する。",
     "vi": "Tôi tập thể dục để giảm mỡ cơ thể.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1153": {
     "ja": "運動不足で肥満することがある。",
     "vi": "Thiếu vận động có thể gây béo phì.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1154": {
     "ja": "私は必ず減量するつもりだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "153101",
     "author": "",
-    "vi": "Tôi sẽ giảm cân."
+    "vi": "Tôi nhất định sẽ giảm cân."
   },
   "t1155": {
     "ja": "輸入量の急激な増加に我々は驚いた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79431",
     "author": "KK_kaku_",
-    "vi": "Sự gia tăng nhanh chóng của hàng nhập khẩu làm chúng tôi ngạc nhiên."
+    "vi": "Chúng tôi bất ngờ vì lượng nhập khẩu tăng đột biến."
   },
   "t1156": {
     "ja": "半年もダイエットしているのに、一向にやせない。",
@@ -10243,15 +10095,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1158": {
     "ja": "彼はまっすぐな姿勢で立っていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110793",
     "author": "",
-    "vi": "Ông đứng ở vị trí ngay thẳng."
+    "vi": "Anh ấy đứng trong tư thế thẳng."
   },
   "t1159": {
     "ja": "熱が続いたので医者にかかった。",
     "vi": "Vì bị sốt kéo dài nên tôi đi khám bác sĩ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1160": {
     "ja": "きれいになるために手術に依存する女性が多い。",
@@ -10261,36 +10113,36 @@ window.TANGO_EXAMPLES = {
   },
   "x1160-1": {
     "ja": "彼はアルコールを一切飲まない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "114774",
     "author": "bunbuku",
-    "vi": "Anh ta không bao giờ uống rượu."
+    "vi": "Anh ấy hoàn toàn không uống rượu."
   },
   "t1161": {
     "ja": "自分の姿を鏡にうつして見なさい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "149832",
     "author": "",
-    "vi": "Nhìn vào gương đi."
+    "vi": "Hãy nhìn hình ảnh của mình phản chiếu trong gương."
   },
   "x1161-1": {
     "ja": "壁に映った彼の影は悲しそうだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83466",
     "author": "",
-    "vi": "Cái bóng của hắn trên tường trông buồn lắm."
+    "vi": "Bóng của anh ấy chiếu trên tường trông thật buồn."
   },
   "x1161-2": {
     "ja": "その映画は今夜放映される。",
     "vi": "Bộ phim đó được phát sóng tối nay.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1162": {
     "ja": "あの騒音にはもう我慢できないよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "161566",
     "author": "bunbuku",
-    "vi": "Tôi không thể chịu đựng tiếng ồn đó lâu hơn nữa."
+    "vi": "Tôi không chịu nổi tiếng ồn đó nữa."
   },
   "t1163": {
     "ja": "最近、近所でのトラブルが続出している。",
@@ -10300,17 +10152,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1164": {
     "ja": "彼は冗談が分かって思わず笑った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103977",
     "author": "",
-    "vi": "Khi thấy câu chuyện cười, ông cười mặc dù bản thân mình."
+    "vi": "Hiểu được câu nói đùa, anh ấy bất giác bật cười."
   },
   "t1165": {
     "ja": "直美は鞄をもう一方の手に移した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125736",
     "author": "",
-    "vi": "Na - ô - mi đổi túi từ tay này sang tay kia."
+    "vi": "Naomi chuyển túi sang tay bên kia."
   },
   "t1166": {
     "ja": "ごみ捨てが原因で近所同士が対立している。",
@@ -10320,38 +10172,36 @@ window.TANGO_EXAMPLES = {
   },
   "t1167": {
     "ja": "私はその質問に答えることを拒否する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "237019",
     "author": "mookeee",
-    "vi": "Tôi từ chối trả lời câu hỏi."
+    "vi": "Tôi từ chối trả lời câu hỏi đó."
   },
   "t1168": {
     "ja": "唯一の解決法は法に訴えることだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79430",
     "author": "",
-    "vi": "Phương thuốc duy nhất của anh là đi đến pháp luật."
+    "vi": "Cách giải quyết duy nhất là nhờ pháp luật can thiệp."
   },
   "t1169": {
-    "ja": "裁判は１０日間継続して行われた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "170272",
-    "author": "",
-    "vi": "Phiên tòa kéo dài mười ngày liên tiếp."
+    "ja": "その事件について裁判が行われた。",
+    "vi": "Phiên tòa xét xử vụ việc đó đã được tiến hành.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1169-1": {
     "ja": "彼は裁判官に寛大な処置を願った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "106861",
     "author": "",
-    "vi": "Ông nài xin quan tòa tha thứ."
+    "vi": "Anh ấy xin thẩm phán xử lý khoan hồng."
   },
   "x1169-2": {
     "ja": "裁判所は彼が無罪であると判決を下した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170246",
     "author": "",
-    "vi": "Tòa tuyên bố ông vô tội."
+    "vi": "Tòa án tuyên anh ấy vô tội."
   },
   "t1170": {
     "ja": "あの人には関わらない方がいい。",
@@ -10368,38 +10218,38 @@ window.TANGO_EXAMPLES = {
   "x1171-1": {
     "ja": "子供が高くジャンプした。",
     "vi": "Đứa trẻ nhảy lên cao.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1172": {
     "ja": "犯罪を防ぐ対策が必要だ。",
     "vi": "Cần các biện pháp phòng chống tội phạm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1172-1": {
     "ja": "彼は強盗の罪で刑務所に送られた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "108374",
     "author": "",
-    "vi": "Anh ta bị tống vào tù vì tội cướp."
+    "vi": "Anh ấy bị đưa vào tù vì tội cướp."
   },
   "x1172-2": {
     "ja": "警察は殺人事件を捜査している。",
     "vi": "Cảnh sát đang điều tra vụ án giết người.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1173": {
     "ja": "部屋の中で暴れまわってはいけない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84175",
     "author": "",
-    "vi": "Đừng chạy lung tung trong phòng."
+    "vi": "Không được chạy nhảy làm loạn trong phòng."
   },
   "t1174": {
     "ja": "弟の乱暴はこのごろ目に余る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125454",
     "author": "bunbuku",
-    "vi": "Gần đây anh trai tôi hay ồn ào quá."
+    "vi": "Gần đây em trai tôi cư xử thô bạo quá mức chịu đựng."
   },
   "t1175": {
     "ja": "どんな理由があっても、暴力はいけない。",
@@ -10410,7 +10260,7 @@ window.TANGO_EXAMPLES = {
   "t1176": {
     "ja": "友達をおどかしてはいけない。",
     "vi": "Không được dọa bạn bè.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1177": {
     "ja": "犯人は、この窓から侵入したようだ。",
@@ -10426,36 +10276,36 @@ window.TANGO_EXAMPLES = {
   },
   "t1179": {
     "ja": "彼はまったくの見知らぬ人だった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110791",
     "author": "tommy__san",
-    "vi": "Ông ấy là một người hoàn toàn xa lạ."
+    "vi": "Anh ấy là một người hoàn toàn xa lạ."
   },
   "t1180": {
     "ja": "彼は彼女に近寄って握手をした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101007",
     "author": "",
-    "vi": "Anh ta đến chỗ cô ấy và họ bắt tay nhau."
+    "vi": "Anh ấy lại gần cô ấy và bắt tay."
   },
   "t1181": {
     "ja": "二人の距離が縮まった。",
     "vi": "Khoảng cách giữa hai người thu hẹp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1181-1": {
     "ja": "命が縮む思いをした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80755",
     "author": "",
-    "vi": "Tôi cảm thấy đời mình đã ngắn ngủi."
+    "vi": "Tôi có cảm giác sợ đến thót tim."
   },
   "x1181-2": {
     "ja": "すさんだ生活を送るのは、命を縮めるようなものだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "214694",
     "author": "",
-    "vi": "Cuộc sống trong làn đường nhanh giống như đốt nến ở cả hai đầu."
+    "vi": "Sống buông thả chẳng khác gì rút ngắn tuổi thọ."
   },
   "t1182": {
     "ja": "暗い道で無理やりバッグを取られた。",
@@ -10465,15 +10315,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1183": {
     "ja": "捜査を立ち消えにしてほしくない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "140589",
     "author": "",
-    "vi": "Tôi không muốn cuộc điều tra bị thiêu rụi."
+    "vi": "Tôi không muốn cuộc điều tra bị bỏ dở."
   },
   "t1184": {
     "ja": "会議の日程が確定した。",
     "vi": "Lịch họp đã được xác định.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1185": {
     "ja": "あの男が犯人であることは明らかだ。",
@@ -10483,10 +10333,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1186": {
     "ja": "あの男は新聞の記述と一致する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "230597",
     "author": "KK_kaku_",
-    "vi": "Người đàn ông trả lời cho lời miêu tả trên báo."
+    "vi": "Người đàn ông kia khớp với mô tả đăng trên báo."
   },
   "t1187": {
     "ja": "犯人が自ら警察に現れた。",
@@ -10502,17 +10352,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1189": {
     "ja": "彼女は汚れの無い心の持ち主です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90988",
     "author": "",
-    "vi": "Cô ấy có trái tim trong sáng."
+    "vi": "Cô ấy là người có tâm hồn trong sáng."
   },
   "t1190": {
     "ja": "彼はその計画にあくまで反対した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112971",
     "author": "",
-    "vi": "Ông ta phản đối kế hoạch cuối cùng."
+    "vi": "Anh ấy kiên quyết phản đối kế hoạch đó đến cùng."
   },
   "t1191": {
     "ja": "これは実に不思議な事件だ。",
@@ -10534,17 +10384,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1194": {
     "ja": "これで僕もようやく浮かばれる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "218753",
     "author": "",
-    "vi": "Sau đó tôi có thể có được một số yên bình tâm trí của tôi."
+    "vi": "Như vậy cuối cùng tôi cũng thấy được an ủi, đền đáp."
   },
   "t1195": {
     "ja": "電流は磁力を発生することができる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "124757",
     "author": "",
-    "vi": "Một dòng điện có thể tạo ra từ trường."
+    "vi": "Dòng điện có thể sinh ra lực từ."
   },
   "t1196": {
     "ja": "未だに飲酒運転が相次いでいる。",
@@ -10560,59 +10410,57 @@ window.TANGO_EXAMPLES = {
   },
   "t1198": {
     "ja": "一瞬魔が差して盗んでしまった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "190553",
     "author": "",
-    "vi": "Tôi đã đánh cắp nó khi tôi mất kiểm soát bản thân mình trong giây lát."
+    "vi": "Trong một khoảnh khắc bị cám dỗ, tôi đã trót lấy trộm."
   },
   "t1199": {
-    "ja": "何人も運命より賢明ではあり得ない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "187372",
-    "author": "",
-    "vi": "Không ai có thể khôn ngoan hơn số phận."
+    "ja": "そんなことはあり得ない。",
+    "vi": "Chuyện như thế không thể xảy ra.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1199-1": {
     "ja": "ことによっては意外な結末もあり得る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "2257377",
     "author": "JimBreen",
-    "vi": "Tùy theo tình hình, có khả năng sẽ có một kết thúc bất ngờ."
+    "vi": "Tùy tình huống, cũng có thể có kết cục bất ngờ."
   },
   "t1200": {
     "ja": "ボクシングは必ずしも荒っぽいスポーツではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "196405",
     "author": "",
-    "vi": "Đấm bốc không phải lúc nào cũng là một môn thể thao khó chơi."
+    "vi": "Quyền Anh không nhất thiết là môn thể thao thô bạo."
   },
   "t1201": {
     "ja": "幼い少年は父親の肩の上に座った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78916",
     "author": "",
-    "vi": "Thằng bé ngồi trên vai cha nó."
+    "vi": "Cậu bé nhỏ tuổi ngồi trên vai bố."
   },
   "x1201-1": {
     "ja": "彼らはその少女は小柄だと言った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97909",
     "author": "",
-    "vi": "Họ miêu tả cô gái nhỏ bé."
+    "vi": "Họ nói cô bé đó có vóc người nhỏ nhắn."
   },
   "x1201-2": {
     "ja": "その青年は向かいの家から出てきた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208631",
     "author": "",
-    "vi": "Người thanh niên bước ra từ nhà đối diện."
+    "vi": "Chàng thanh niên đó bước ra từ ngôi nhà đối diện."
   },
   "x1201-3": {
     "ja": "その中年の男は暴行のかどで訴えられた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207843",
     "author": "",
-    "vi": "Người đàn ông trung niên bị buộc tội hành hung."
+    "vi": "Người đàn ông trung niên đó bị buộc tội hành hung."
   },
   "t1202": {
     "ja": "この道路は警察の取り締まりが厳しくなっている。",
@@ -10622,31 +10470,27 @@ window.TANGO_EXAMPLES = {
   },
   "x1202-1": {
     "ja": "不正アクセスは、法律で取り締まるべき。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85072",
     "author": "",
-    "vi": "Nên có luật cấm hack máy tính."
+    "vi": "Việc truy cập trái phép nên bị nghiêm trị bằng pháp luật."
   },
   "t1203": {
     "ja": "私たちはそれを防止する強硬な対策を講じた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "166322",
     "author": "",
-    "vi": "Chúng tôi đã có những biện pháp mạnh mẽ để ngăn chặn nó."
+    "vi": "Chúng tôi đã áp dụng biện pháp mạnh để ngăn chặn việc đó."
   },
   "x1203-1": {
-    "ja": "なお、危険防止の為、サブアド利用をお奨めします。",
-    "source": "Tatoeba · dịch máy",
-    "id": "75118",
-    "author": "fcbond",
-    "vi": "Hơn nữa, vì sự an toàn của bạn, chúng tôi khuyên bạn nên sử dụng địa chỉ email thay thế."
+    "ja": "危険防止のため、工事現場に入らないでください。",
+    "vi": "Để phòng ngừa nguy hiểm, xin đừng vào công trường.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1204": {
-    "ja": "彼女はすべての事情を利用する。",
-    "source": "Tatoeba · dịch máy",
-    "id": "92675",
-    "author": "",
-    "vi": "Chị xem xét mọi hoàn cảnh."
+    "ja": "事情があって、会議に参加できなかった。",
+    "vi": "Vì có hoàn cảnh riêng, tôi không thể tham dự cuộc họp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1205": {
     "ja": "警察が事故の目撃者の有無を調べている。",
@@ -10656,52 +10500,52 @@ window.TANGO_EXAMPLES = {
   },
   "t1206": {
     "ja": "事故を目撃したのはそこでした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150811",
     "author": "",
-    "vi": "Chính tại đó mà tôi đã thấy tai nạn."
+    "vi": "Chính ở đó tôi đã chứng kiến vụ tai nạn."
   },
   "x1206-1": {
     "ja": "彼は証言をするために召喚された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104034",
     "author": "",
-    "vi": "Anh ta được gọi đến để đưa ra bằng chứng."
+    "vi": "Anh ấy được triệu tập để lấy lời khai."
   },
   "x1206-2": {
     "ja": "私たちはその事故の目撃者であった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "166387",
     "author": "bunbuku",
-    "vi": "Chúng tôi là nhân chứng của vụ tai nạn."
+    "vi": "Chúng tôi là nhân chứng của vụ tai nạn đó."
   },
   "t1207": {
     "ja": "空模様から判断すると、雪が降りそうだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "179291",
     "author": "mookeee",
-    "vi": "Dựa trên vẻ ngoài của bầu trời, tuyết sẽ rơi."
+    "vi": "Xét tình trạng bầu trời, có vẻ sắp có tuyết."
   },
   "t1208": {
     "ja": "私はその映画を見逃してしまった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160289",
     "author": "",
-    "vi": "Tôi nhớ xem phim."
+    "vi": "Tôi đã bỏ lỡ bộ phim đó."
   },
   "t1209": {
     "ja": "容疑者の行方はまだ分からない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78903",
     "author": "mookeee",
-    "vi": "Vị trí của nghi phạm vẫn chưa rõ."
+    "vi": "Tung tích nghi phạm vẫn chưa được xác định."
   },
   "t1210": {
     "ja": "労使紛争はいまだに困った問題だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77387",
     "author": "",
-    "vi": "Tranh cãi về công nghiệp vẫn là một vấn đề."
+    "vi": "Tranh chấp lao động đến nay vẫn là vấn đề nan giải."
   },
   "t1211": {
     "ja": "事故の原因は未だに不明だ。",
@@ -10711,71 +10555,71 @@ window.TANGO_EXAMPLES = {
   },
   "x1211-1": {
     "ja": "彼は行方不明になったと思われた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107320",
     "author": "",
-    "vi": "Anh ta bị coi là mất tích."
+    "vi": "Người ta cho rằng anh ấy đã mất tích."
   },
   "t1212": {
     "ja": "過去の過失をあまり後悔するな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "186489",
     "author": "",
-    "vi": "Đừng đau buồn về lỗi lầm trong quá khứ."
+    "vi": "Đừng quá hối tiếc về những sơ suất trong quá khứ."
   },
   "t1213": {
     "ja": "本能に従うと道を誤ることが多い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81463",
     "author": "",
-    "vi": "Bản năng thường là một hướng dẫn kém."
+    "vi": "Làm theo bản năng thường khiến người ta chọn sai đường."
   },
   "t1214": {
     "ja": "その子供たちはいつも親ともめる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "210160",
     "author": "",
-    "vi": "Những đứa trẻ đó luôn gặp rắc rối với cha mẹ."
+    "vi": "Những đứa trẻ đó lúc nào cũng cãi vã với cha mẹ."
   },
   "x1214-1": {
     "ja": "彼はここでもめ事を起こそうとしているんだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113842",
     "author": "",
-    "vi": "Hắn ở đây để cố gây rắc rối."
+    "vi": "Anh ấy đang định gây chuyện ở đây đấy."
   },
   "t1215": {
     "ja": "選挙の結果を予測するのは難しい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141035",
     "author": "",
-    "vi": "Thật khó để tính được kết quả của cuộc bầu cử."
+    "vi": "Rất khó dự đoán kết quả bầu cử."
   },
   "x1215-1": {
     "ja": "予期しない問題が起きた。",
     "vi": "Một vấn đề ngoài dự kiến đã xảy ra.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1215-2": {
     "ja": "彼は予期せぬ障害に出会った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "99204",
     "author": "",
-    "vi": "Anh gặp một trở ngại bất ngờ."
+    "vi": "Anh ấy gặp trở ngại không lường trước."
   },
   "t1216": {
     "ja": "あんな恐ろしい男のために流す涙はない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "229552",
     "author": "",
-    "vi": "Tôi không thể rơi nước mắt cho tên khủng khiếp đó."
+    "vi": "Chẳng có giọt nước mắt nào đáng rơi vì người đàn ông đáng sợ như thế."
   },
   "x1216-1": {
     "ja": "その川はゆっくりと海まで流れる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208505",
     "author": "",
-    "vi": "Dòng sông chảy từ từ ra biển."
+    "vi": "Con sông đó chảy chậm rãi ra biển."
   },
   "t1217": {
     "ja": "大きな化学工場が爆発した。",
@@ -10785,52 +10629,52 @@ window.TANGO_EXAMPLES = {
   },
   "t1218": {
     "ja": "やせるために食事を抜く人がいる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "193101",
     "author": "small_snow",
-    "vi": "Để giảm cân một số người bỏ qua bữa ăn."
+    "vi": "Có người bỏ bữa để giảm cân."
   },
   "x1218-1": {
     "ja": "虫歯はひとりでにぬけてしまった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126312",
     "author": "",
-    "vi": "Cái răng bị hư tự nó mọc ra."
+    "vi": "Chiếc răng sâu tự nhiên rụng mất."
   },
   "t1219": {
     "ja": "その町は火災で焼け野原になった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207795",
     "author": "",
-    "vi": "Thành phố đã bị hủy diệt bởi lửa."
+    "vi": "Thị trấn đó bị cháy rụi vì hỏa hoạn."
   },
   "x1219-1": {
     "ja": "森林火災の防止はすべての人が負う義務です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "145066",
     "author": "",
-    "vi": "Phòng cháy rừng là trách nhiệm của tất cả mọi người."
+    "vi": "Phòng chống cháy rừng là nghĩa vụ của tất cả mọi người."
   },
   "t1220": {
     "ja": "消防車はほかの乗り物に優先する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "146392",
     "author": "",
-    "vi": "Động cơ chữa cháy được ưu tiên trên các phương tiện khác."
+    "vi": "Xe cứu hỏa được ưu tiên hơn các phương tiện khác."
   },
   "t1221": {
     "ja": "彼は少なくとも週に一度車を洗う。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104082",
     "author": "",
-    "vi": "Anh ta rửa xe ít nhất một lần mỗi tuần."
+    "vi": "Anh ấy rửa xe ít nhất một lần mỗi tuần."
   },
   "t1222": {
     "ja": "この犬は山岳地で人を救助するよう訓練されています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "222096",
     "author": "",
-    "vi": "Con chó này được huấn luyện để cứu người trên núi."
+    "vi": "Con chó này được huấn luyện để cứu người ở vùng núi."
   },
   "t1223": {
     "ja": "選挙の前に、それぞれの政党の政策を調べる。",
@@ -10846,69 +10690,69 @@ window.TANGO_EXAMPLES = {
   },
   "x1224-1": {
     "ja": "風がおさまると急に静かになった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "84067",
     "author": "KK_kaku_",
-    "vi": "Có một sự tĩnh lặng bất ngờ khi gió giảm."
+    "vi": "Khi gió dịu xuống, mọi thứ đột nhiên trở nên yên tĩnh."
   },
   "t1225": {
     "ja": "彼はその政党の主導権をにぎった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112595",
     "author": "mookeee",
-    "vi": "Ông ta nắm quyền lãnh đạo đảng phái chính trị."
+    "vi": "Anh ấy nắm quyền lãnh đạo đảng chính trị đó."
   },
   "x1225-1": {
     "ja": "野党は所得税減税法案を提出した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79583",
     "author": "",
-    "vi": "Đảng đối lập đưa ra một dự luật để giảm thuế thu nhập."
+    "vi": "Đảng đối lập đã đệ trình dự luật giảm thuế thu nhập."
   },
   "x1225-2": {
     "ja": "与党は前の選挙で過半数を占めた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78931",
     "author": "",
-    "vi": "Chính phủ đã chiếm đa số trong cuộc bầu cử cuối cùng."
+    "vi": "Đảng cầm quyền chiếm quá nửa số ghế trong cuộc bầu cử trước."
   },
   "t1226": {
     "ja": "以下に掲げる人が合格です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191224",
     "author": "",
-    "vi": "Những người sau đã vượt qua cuộc kiểm tra."
+    "vi": "Những người có tên liệt kê dưới đây đã đỗ."
   },
   "t1227": {
     "ja": "英語は外交や観光事業に有効である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "189138",
     "author": "",
-    "vi": "Tiếng Anh rất hữu ích trong ngoại giao và du lịch."
+    "vi": "Tiếng Anh hữu ích trong ngoại giao và ngành du lịch."
   },
   "x1227-1": {
     "ja": "彼はビジネスマンではなく外交官だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111180",
     "author": "",
-    "vi": "Ông ta không phải là doanh nhân mà là nhà ngoại giao."
+    "vi": "Anh ấy là một nhà ngoại giao, không phải doanh nhân."
   },
   "t1228": {
     "ja": "私はこのことにコメントする資格はない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "161012",
     "author": "",
-    "vi": "Tôi không có quyền bình luận về chuyện này."
+    "vi": "Tôi không có tư cách bình luận về việc này."
   },
   "t1229": {
-    "ja": "会議で意見を発言した。",
-    "vi": "Tôi phát biểu ý kiến tại cuộc họp.",
-    "source": "Ví dụ luyện tập"
+    "ja": "会議では積極的に発言した。",
+    "vi": "Tôi tích cực phát biểu tại cuộc họp.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1229-1": {
     "ja": "失言して相手を傷つけた。",
     "vi": "Tôi lỡ lời khiến đối phương tổn thương.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1230": {
     "ja": "国会の生放送を見る。",
@@ -10918,10 +10762,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1231": {
     "ja": "それを議論する時間はまだ十分ある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "204610",
     "author": "",
-    "vi": "Chúng ta vẫn còn đủ thời gian để thảo luận."
+    "vi": "Vẫn còn đủ thời gian để thảo luận về điều đó."
   },
   "t1232": {
     "ja": "国会の日程が延びた。",
@@ -10931,48 +10775,48 @@ window.TANGO_EXAMPLES = {
   },
   "x1232-1": {
     "ja": "教育の年限を今より延ばすべきだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "180347",
     "author": "",
-    "vi": "Giáo dục nên được thực hiện nhiều hơn bây giờ."
+    "vi": "Nên kéo dài số năm đi học hơn hiện nay."
   },
   "t1233": {
     "ja": "大臣は記者団との会見を拒んだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137489",
     "author": "",
-    "vi": "Ông bộ trưởng từ chối phỏng vấn các phóng viên."
+    "vi": "Bộ trưởng từ chối gặp giới báo chí."
   },
   "x1233-1": {
     "ja": "総理大臣は彼を外務大臣に任命した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "140303",
     "author": "",
-    "vi": "Thủ tướng đã đề cử ông ấy làm Ngoại trưởng."
+    "vi": "Thủ tướng bổ nhiệm anh ấy làm Bộ trưởng Ngoại giao."
   },
   "x1233-2": {
     "ja": "彼らは、橋本を総理大臣に選んだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "98346",
     "author": "",
-    "vi": "Họ đã bầu Hashimoto làm Thủ tướng."
+    "vi": "Họ bầu ông Hashimoto làm Thủ tướng."
   },
   "t1234": {
     "ja": "反対党議員はその法案に激怒した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121238",
     "author": "",
-    "vi": "Các thành viên của đảng đối lập đã nổi giận chống lại dự luật."
+    "vi": "Các nghị sĩ đối lập vô cùng tức giận trước dự luật đó."
   },
   "x1234-1": {
     "ja": "区会議員が住民の意見を聞いた。",
     "vi": "Đại biểu hội đồng quận lắng nghe ý kiến người dân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1234-2": {
     "ja": "市会議員の選挙が行われた。",
     "vi": "Cuộc bầu cử đại biểu hội đồng thành phố đã diễn ra.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1235": {
     "ja": "来月全国的な選挙が行われる。",
@@ -10982,17 +10826,17 @@ window.TANGO_EXAMPLES = {
   },
   "x1235-1": {
     "ja": "彼は双方の候補者から票を奪った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102877",
     "author": "",
-    "vi": "Ông ấy đã thu hút cả hai ứng cử viên bỏ phiếu."
+    "vi": "Anh ấy giành phiếu bầu từ cả hai ứng cử viên."
   },
   "x1235-2": {
     "ja": "彼は選挙権がある年齢に達していません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "102986",
     "author": "",
-    "vi": "Nó chưa đủ lớn để bỏ phiếu."
+    "vi": "Anh ấy chưa đến tuổi có quyền bầu cử."
   },
   "t1236": {
     "ja": "選挙の候補者が駅前で演説する。",
@@ -11008,15 +10852,15 @@ window.TANGO_EXAMPLES = {
   },
   "x1237-1": {
     "ja": "彼には熱烈な支持者が大勢いる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "118773",
     "author": "",
-    "vi": "Anh ta có rất nhiều người ủng hộ nhiệt tình."
+    "vi": "Anh ấy có rất nhiều người ủng hộ nhiệt thành."
   },
   "x1237-2": {
     "ja": "内閣の支持率が下がった。",
     "vi": "Tỷ lệ ủng hộ nội các giảm.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1238": {
     "ja": "会場で各々、候補者の名前を書いて箱に入れる。",
@@ -11032,10 +10876,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1240": {
     "ja": "不正を働くと逮捕される危険がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85069",
     "author": "",
-    "vi": "Nếu anh ăn gian, anh sẽ có cơ hội bị bắt."
+    "vi": "Nếu làm điều sai trái, có nguy cơ bị bắt."
   },
   "t1241": {
     "ja": "日本には思想の自由がある。",
@@ -11045,10 +10889,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1242": {
     "ja": "彼らは税法の改正を支持している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96723",
     "author": "",
-    "vi": "Họ ủng hộ việc cải cách luật thuế."
+    "vi": "Họ ủng hộ việc sửa đổi luật thuế."
   },
   "t1243": {
     "ja": "明日から新しい法律が実施される。",
@@ -11070,24 +10914,24 @@ window.TANGO_EXAMPLES = {
   },
   "t1246": {
     "ja": "彼女に事実を隠すことはできない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94822",
     "author": "",
-    "vi": "Không thể phủ nhận sự thật từ cô ấy."
+    "vi": "Không thể giấu sự thật với cô ấy."
   },
   "t1247": {
     "ja": "彼女に事実を隠すことはできない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94822",
     "author": "",
-    "vi": "Không thể phủ nhận sự thật từ cô ấy."
+    "vi": "Không thể che giấu sự thật với cô ấy."
   },
   "x1247-1": {
     "ja": "男はこんもりした森に隠れていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "127220",
     "author": "",
-    "vi": "Người đàn ông đang trốn trong một khu rừng dày đặc."
+    "vi": "Người đàn ông ẩn nấp trong khu rừng rậm."
   },
   "t1248": {
     "ja": "この国は大きな問題を抱えている。",
@@ -11096,25 +10940,23 @@ window.TANGO_EXAMPLES = {
     "page": 227
   },
   "t1249": {
-    "ja": "彼女のフェチが緊縛と支配でしょう。",
-    "source": "Tatoeba · dịch máy",
-    "id": "75760",
-    "author": "mookeee",
-    "vi": "Tôi đoán cô ta đang bị nô lệ và thống trị."
+    "ja": "その企業は市場を支配している。",
+    "vi": "Doanh nghiệp đó đang chi phối thị trường.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1250": {
     "ja": "彼女は私をうそつきだと非難した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "89292",
     "author": "bunbuku",
-    "vi": "Cô ta buộc tội tôi là kẻ nói dối."
+    "vi": "Cô ấy chỉ trích tôi là kẻ nói dối."
   },
   "t1251": {
     "ja": "要求されたものは全て送りました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78807",
     "author": "",
-    "vi": "Mọi thứ được yêu cầu giờ đã được gửi đi."
+    "vi": "Tôi đã gửi tất cả những thứ được yêu cầu."
   },
   "t1252": {
     "ja": "先週の日曜日にデモが行われた。",
@@ -11123,25 +10965,23 @@ window.TANGO_EXAMPLES = {
     "page": 228
   },
   "t1253": {
-    "ja": "地球はおよそ５０億年前に生まれた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "126975",
-    "author": "",
-    "vi": "Trái đất đã xuất hiện cách đây khoảng năm ngàn triệu năm."
+    "ja": "地球はおよそ46億年前に誕生した。",
+    "vi": "Trái Đất hình thành khoảng 4,6 tỷ năm trước.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1253-1": {
     "ja": "彼女のおおよその年齢しか知らない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94737",
     "author": "",
-    "vi": "Chúng ta chỉ có thể biết tuổi của cô ấy."
+    "vi": "Tôi chỉ biết độ tuổi xấp xỉ của cô ấy."
   },
   "t1254": {
     "ja": "この事実はお互いに関連し合っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "209808",
     "author": "",
-    "vi": "Những sự kiện này liên quan đến nhau."
+    "vi": "Những sự thật này có liên quan đến nhau."
   },
   "t1255": {
     "ja": "国民の意見を反映した社会であってほしい。",
@@ -11151,10 +10991,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1256": {
     "ja": "彼の努力は会社の成長に貢献した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116443",
     "author": "",
-    "vi": "Nỗ lực của ông ấy góp phần vào sự phát triển của công ty tôi."
+    "vi": "Nỗ lực của anh ấy đã đóng góp vào sự phát triển của công ty."
   },
   "t1257": {
     "ja": "恵まれない子ども達のために、毎年寄付している。",
@@ -11165,7 +11005,7 @@ window.TANGO_EXAMPLES = {
   "x1257-1": {
     "ja": "被災地のために募金した。",
     "vi": "Tôi quyên góp cho vùng bị thiên tai.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1258": {
     "ja": "世界の人が平等な社会を望んでいる。",
@@ -11176,12 +11016,12 @@ window.TANGO_EXAMPLES = {
   "x1258-1": {
     "ja": "男女平等を実現したい。",
     "vi": "Tôi muốn hiện thực hóa bình đẳng giới.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1258-2": {
     "ja": "不平等な扱いに反対する。",
     "vi": "Tôi phản đối cách đối xử bất bình đẳng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1259": {
     "ja": "社会が災害からの復興をサポートする。",
@@ -11197,10 +11037,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1261": {
     "ja": "貨幣は銀行制度を通じて流通する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "186520",
     "author": "",
-    "vi": "Tiền được lưu thông qua hệ thống ngân hàng."
+    "vi": "Tiền tệ lưu thông thông qua hệ thống ngân hàng."
   },
   "t1262": {
     "ja": "景気が徐々に回復している。",
@@ -11210,10 +11050,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1262-1": {
     "ja": "ここ２、３年は不況が続いている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224828",
     "author": "KK_kaku_",
-    "vi": "Mấy năm qua thời buổi này thật tồi tệ."
+    "vi": "Suy thoái kinh tế đã kéo dài suốt hai, ba năm nay."
   },
   "t1263": {
     "ja": "私の国ではインフレが続いている。",
@@ -11224,12 +11064,12 @@ window.TANGO_EXAMPLES = {
   "x1263-1": {
     "ja": "インフレーションで物価が上がった。",
     "vi": "Giá cả tăng do lạm phát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1263-2": {
     "ja": "デフレで物価が下がった。",
     "vi": "Giá cả giảm do giảm phát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1264": {
     "ja": "新しい政策が景気回復を加速させることを願う。",
@@ -11245,10 +11085,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1265-1": {
     "ja": "この6年あまりで初めて失業率が6％を下回った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "4717772",
     "author": "riumutu",
-    "vi": "Lần đầu tiên trong hơn 6 năm, tỷ lệ thất nghiệp dưới 6%."
+    "vi": "Lần đầu tiên trong hơn sáu năm qua, tỷ lệ thất nghiệp xuống dưới 6%."
   },
   "t1266": {
     "ja": "経済の専門家が将来の日本経済を予測する。",
@@ -11263,18 +11103,16 @@ window.TANGO_EXAMPLES = {
     "page": 230
   },
   "t1268": {
-    "ja": "撥ね付けられるほどに増すわが思い。",
-    "source": "Tatoeba · dịch máy",
-    "id": "77094",
-    "author": "",
-    "vi": "Càng thúc đẩy tình yêu của tôi, nó càng phát triển."
+    "ja": "経験を積むにつれて、自信が増してきた。",
+    "vi": "Càng tích lũy kinh nghiệm, tôi càng tự tin hơn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1269": {
     "ja": "彼は水準を満たしていなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103486",
     "author": "",
-    "vi": "Anh ta không đạt tiêu chuẩn."
+    "vi": "Anh ấy không đáp ứng được tiêu chuẩn."
   },
   "t1270": {
     "ja": "少子化は深刻な問題だ。",
@@ -11296,10 +11134,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1273": {
     "ja": "その靴の値段の高さには驚かされた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "211339",
     "author": "",
-    "vi": "Tôi ngạc nhiên khi thấy đôi giày đắt thế nào."
+    "vi": "Tôi ngạc nhiên vì giá của đôi giày đó quá cao."
   },
   "t1274": {
     "ja": "企業は若者のニーズに応えて、商品を作る。",
@@ -11315,10 +11153,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1275-1": {
     "ja": "彼はゆっくりうなずいて了解の意を示した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "110486",
     "author": "",
-    "vi": "Ông gật đầu từ từ trong sự hiểu biết."
+    "vi": "Anh ấy từ từ gật đầu để thể hiện rằng mình đã hiểu và đồng ý."
   },
   "t1276": {
     "ja": "個人情報は確実に守られるべきだ。",
@@ -11329,28 +11167,28 @@ window.TANGO_EXAMPLES = {
   "x1276-1": {
     "ja": "マイナンバーの確認が必要だ。",
     "vi": "Cần xác nhận mã số định danh cá nhân.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1277": {
     "ja": "彼女のプライバシーに介入するな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94666",
     "author": "",
-    "vi": "Đừng xâm phạm quyền riêng tư của cô ấy."
+    "vi": "Đừng can thiệp vào đời tư của cô ấy."
   },
   "t1278": {
     "ja": "この習慣は日本人の間にすっかり定着した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "221249",
     "author": "",
-    "vi": "Phong tục này đã trở nên vững chắc trong vòng người Nhật Bản."
+    "vi": "Thói quen này đã trở nên phổ biến và ăn sâu vào đời sống của người Nhật."
   },
   "t1279": {
     "ja": "勉強と部活動を両立させるのは難しい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83306",
     "author": "KK_kaku_",
-    "vi": "Thật khó để thành công trong cả việc học lẫn các hoạt động của câu lạc bộ."
+    "vi": "Thật khó để cân bằng việc học với hoạt động câu lạc bộ."
   },
   "t1280": {
     "ja": "日本の宅配便のシステムは世界から注目されている。",
@@ -11360,17 +11198,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1281": {
     "ja": "私は煙のために息ができなかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "158245",
     "author": "",
     "vi": "Tôi không thể thở được vì khói."
   },
   "t1282": {
     "ja": "その老人は１０年前に公の生活から引退した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "206161",
     "author": "",
-    "vi": "Ông già đã về hưu từ cuộc sống công cộng 10 năm trước."
+    "vi": "Ông lão đó đã rút khỏi đời sống công chúng từ mười năm trước."
   },
   "t1283": {
     "ja": "マスコミが首相の会見に集まり、取材している。",
@@ -11380,10 +11218,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1283-1": {
     "ja": "その情報は口コミで瞬く間に知れ渡った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11485763",
     "author": "small_snow",
-    "vi": "Tin tức nhanh chóng lan truyền qua lời nói."
+    "vi": "Thông tin ấy nhanh chóng lan truyền qua lời truyền miệng."
   },
   "t1284": {
     "ja": "メディアを通して世界の状況を知る。",
@@ -11393,10 +11231,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1285": {
     "ja": "彼女は金融市場の取材を担当している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90384",
     "author": "",
-    "vi": "Cô ta bao vây Phố Wall."
+    "vi": "Cô ấy phụ trách đưa tin về thị trường tài chính."
   },
   "t1286": {
     "ja": "マスコミがこの事件を、いっせいに報道した。",
@@ -11407,24 +11245,24 @@ window.TANGO_EXAMPLES = {
   "x1286-1": {
     "ja": "毎朝報道番組を見る。",
     "vi": "Tôi xem bản tin mỗi sáng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1287": {
     "ja": "テレビ中継された大阪での追跡劇の末、彼は逮捕された。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "201927",
     "author": "",
-    "vi": "Anh ta bị cảnh sát bắt sau một cuộc truy đuổi trên TV ở Osaka."
+    "vi": "Anh ta bị bắt sau cuộc truy đuổi tại Osaka được truyền hình trực tiếp."
   },
   "x1287-1": {
     "ja": "試合は衛星中継された。",
     "vi": "Trận đấu được tiếp sóng qua vệ tinh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1287-2": {
     "ja": "コンサートを生中継する。",
     "vi": "Buổi hòa nhạc được truyền hình trực tiếp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1288": {
     "ja": "ニュース番組でアナウンサーが間違いを訂正した。",
@@ -11441,7 +11279,7 @@ window.TANGO_EXAMPLES = {
   "t1290": {
     "ja": "面白いコマーシャルを見た。",
     "vi": "Tôi xem một quảng cáo thú vị.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1291": {
     "ja": "弟は世界の国旗に、とても詳しい。",
@@ -11463,22 +11301,22 @@ window.TANGO_EXAMPLES = {
   },
   "t1294": {
     "ja": "多くの先進国が財政危機に直面している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "138319",
     "author": "",
-    "vi": "Nhiều nước phát triển phải đối mặt với khủng hoảng tài chính."
+    "vi": "Nhiều nước phát triển đang đối mặt với khủng hoảng tài chính."
   },
   "x1294-1": {
     "ja": "後進国の教育支援について学んだ。",
     "vi": "Tôi tìm hiểu về hỗ trợ giáo dục tại các nước kém phát triển.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1294-2": {
     "ja": "発展途上国の人口増加は急速だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "121311",
     "author": "",
-    "vi": "Sự gia tăng dân số ở các nước đang phát triển rất nhanh."
+    "vi": "Dân số ở các nước đang phát triển tăng nhanh."
   },
   "t1295": {
     "ja": "グルジアの呼称はジョージアに変わった。",
@@ -11488,41 +11326,39 @@ window.TANGO_EXAMPLES = {
   },
   "t1296": {
     "ja": "両地域は宗教と文化が違っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77978",
     "author": "mookeee",
-    "vi": "Hai vùng khác nhau về tôn giáo và văn hóa."
+    "vi": "Hai khu vực khác nhau về tôn giáo và văn hóa."
   },
   "t1297": {
     "ja": "異文化の生活に適応するのは一般に難しい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "191014",
     "author": "",
-    "vi": "Thường thì khó thích nghi với đời sống văn hóa nước ngoài."
+    "vi": "Nhìn chung, thích nghi với cuộc sống trong một nền văn hóa khác là điều khó khăn."
   },
   "x1297-1": {
     "ja": "異文化交流を通して視野が広がった。",
     "vi": "Tầm nhìn của tôi rộng hơn nhờ giao lưu văn hóa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1298": {
     "ja": "彼女はそこへ行くことを否定した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92631",
     "author": "",
-    "vi": "Cô ấy phủ nhận đã ở đó."
+    "vi": "Cô ấy phủ nhận việc mình sẽ đến đó."
   },
   "x1298-1": {
     "ja": "彼の意見を肯定した。",
     "vi": "Tôi đồng tình với ý kiến của anh ấy.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1299": {
-    "ja": "移民は流れを成してその国に入った。",
-    "source": "Tatoeba · dịch máy",
-    "id": "191006",
-    "author": "",
-    "vi": "Dân nhập cư tràn vào đất liền."
+    "ja": "多くの移民が新しい生活を求めてこの国にやって来た。",
+    "vi": "Nhiều người nhập cư đã đến đất nước này để tìm kiếm một cuộc sống mới.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1300": {
     "ja": "留学してから、ものの見方が変わった。",
@@ -11543,37 +11379,33 @@ window.TANGO_EXAMPLES = {
     "page": 235
   },
   "t1303": {
-    "ja": "彼は餓えたものに食物を供給した。",
-    "source": "Tatoeba · dịch máy",
-    "id": "109098",
-    "author": "",
-    "vi": "Ngài cung cấp thức ăn cho những người đói."
+    "ja": "飢えている人々に食料を届けた。",
+    "vi": "Người ta đã chuyển lương thực đến những người đang bị đói.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1304": {
-    "ja": "漁夫の利を占めるつもりはない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "182130",
-    "author": "",
-    "vi": "Tôi không có ý định đi câu cá ở vùng nước hỗn loạn."
+    "ja": "売上の半分を海外市場が占めている。",
+    "vi": "Thị trường nước ngoài chiếm một nửa doanh thu.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1305": {
     "ja": "ここにかつて住んでいたのですか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "224491",
     "author": "bunbuku",
-    "vi": "Anh từng sống ở đây à?"
+    "vi": "Trước đây bạn từng sống ở đây à?"
   },
   "t1306": {
     "ja": "弁護士は彼の無罪を強く主張した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83263",
     "author": "",
-    "vi": "Luật sư khăng khăng đòi vô tội."
+    "vi": "Luật sư khẳng định mạnh mẽ rằng anh ấy vô tội."
   },
   "x1306-1": {
     "ja": "必要な時は自己主張する。",
     "vi": "Tôi bày tỏ quan điểm của mình khi cần thiết.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1307": {
     "ja": "アメリカと中国が経済問題に関して交渉する。",
@@ -11583,17 +11415,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1308": {
     "ja": "彼はその模造品を本物と比較した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112384",
     "author": "",
-    "vi": "Anh ấy so sánh bản sao với bản gốc."
+    "vi": "Anh ấy so sánh đồ giả đó với hàng thật."
   },
   "x1308-1": {
     "ja": "その州は鉱物資源が比較的豊富だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "209453",
     "author": "",
-    "vi": "Tỉnh này tương đối giàu tài nguyên khoáng sản."
+    "vi": "Bang đó có tài nguyên khoáng sản tương đối phong phú."
   },
   "t1309": {
     "ja": "首相は世界経済に危機が迫っていると述べた。",
@@ -11603,10 +11435,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1309-1": {
     "ja": "今年の終わりに経済危機がくるだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "171375",
     "author": "",
-    "vi": "Sẽ có một cuộc khủng hoảng kinh tế vào cuối năm nay."
+    "vi": "Có lẽ khủng hoảng kinh tế sẽ xảy ra vào cuối năm nay."
   },
   "t1310": {
     "ja": "世界中でテロが起きている。",
@@ -11621,11 +11453,9 @@ window.TANGO_EXAMPLES = {
     "page": 236
   },
   "t1312": {
-    "ja": "私は彼の突然の出現に我を忘れた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "153808",
-    "author": "",
-    "vi": "Tôi đã ở bên cạnh bản thân mình với sự xuất hiện đột ngột của ông."
+    "ja": "この問題は深刻だ。現に、多くの人が困っている。",
+    "vi": "Vấn đề này rất nghiêm trọng. Thực tế, nhiều người đang gặp khó khăn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1313": {
     "ja": "世界で少子化と高齢化が進んでいる。",
@@ -11636,7 +11466,7 @@ window.TANGO_EXAMPLES = {
   "x1313-1": {
     "ja": "少子高齢化が社会問題になっている。",
     "vi": "Tỷ lệ sinh giảm và dân số già hóa đang trở thành vấn đề xã hội.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1314": {
     "ja": "世界の人口は主にアフリカで増えている。",
@@ -11646,71 +11476,71 @@ window.TANGO_EXAMPLES = {
   },
   "t1315": {
     "ja": "彼は新しい環境にすばやく慣れた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103825",
     "author": "",
-    "vi": "Ông nhanh chóng quen với môi trường mới."
+    "vi": "Anh ấy nhanh chóng thích nghi với môi trường mới."
   },
   "x1315-1": {
     "ja": "子供には幸福な家庭環境が必要だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "168670",
     "author": "mookeee",
-    "vi": "Con cái cần một môi trường gia đình hạnh phúc."
+    "vi": "Trẻ em cần một môi trường gia đình hạnh phúc."
   },
   "x1315-2": {
     "ja": "彼のその論文は環境問題を扱っている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "118287",
     "author": "",
-    "vi": "Tờ báo của ông ta về những vấn đề môi trường."
+    "vi": "Bài luận đó của anh ấy đề cập đến vấn đề môi trường."
   },
   "x1315-3": {
     "ja": "自然環境の悪化を阻止しましょう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150091",
     "author": "",
-    "vi": "Hãy ngăn chặn sự suy thoái của môi trường tự nhiên."
+    "vi": "Hãy ngăn chặn sự xuống cấp của môi trường tự nhiên."
   },
   "t1316": {
     "ja": "地球温暖化を防ぐ対策が必要だ。",
     "vi": "Cần các biện pháp ngăn chặn sự nóng lên toàn cầu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1316-1": {
     "ja": "地球温暖化は野生動物にも深刻な問題を引き起こしうる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126935",
     "author": "tommy__san",
-    "vi": "Sự nóng lên toàn cầu cũng có thể gây ra những vấn đề nghiêm trọng cho thú hoang."
+    "vi": "Sự nóng lên toàn cầu có thể gây ra những vấn đề nghiêm trọng cả với động vật hoang dã."
   },
   "t1317": {
     "ja": "彼は新素材の開発に従事している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103759",
     "author": "",
-    "vi": "Anh tham gia vào việc phát triển những vật liệu mới."
+    "vi": "Anh ấy đang tham gia phát triển vật liệu mới."
   },
   "t1318": {
     "ja": "彼らはその問題の調査をはじめた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "97845",
     "author": "",
-    "vi": "Họ bắt đầu tìm hiểu vấn đề."
+    "vi": "Họ đã bắt đầu điều tra vấn đề đó."
   },
   "t1319": {
     "ja": "僕はエネルギーを使い果たした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82121",
     "author": "mookeee",
-    "vi": "Tôi đã kiệt sức."
+    "vi": "Tôi đã dùng hết năng lượng của mình."
   },
   "x1319-1": {
     "ja": "わが国はエネルギー資源が不足してきた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "192016",
     "author": "",
-    "vi": "Đất nước chúng ta đang cạn kiệt nguồn năng lượng."
+    "vi": "Nước ta đang dần thiếu hụt tài nguyên năng lượng."
   },
   "t1320": {
     "ja": "天然資源は無限ではない。",
@@ -11721,7 +11551,7 @@ window.TANGO_EXAMPLES = {
   "x1320-1": {
     "ja": "可能性は無限大だ。",
     "vi": "Khả năng là vô hạn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1321": {
     "ja": "資源を大切にするために節電する。",
@@ -11732,19 +11562,19 @@ window.TANGO_EXAMPLES = {
   "x1321-1": {
     "ja": "シャワーの時間を短くして節水する。",
     "vi": "Tiết kiệm nước bằng cách rút ngắn thời gian tắm vòi sen.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1322": {
     "ja": "エコな生活を心がける。",
     "vi": "Tôi cố gắng sống thân thiện với môi trường.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1322-1": {
     "ja": "社会エコロジーが現代の環境保護の第２の流れであるという観点を特に強調しておきたい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "149229",
     "author": "",
-    "vi": "Tôi muốn nhấn mạnh đặc biệt đến khái niệm rằng sinh thái xã hội là trường thứ hai của chủ nghĩa môi trường đương đại."
+    "vi": "Tôi đặc biệt muốn nhấn mạnh quan điểm rằng sinh thái học xã hội là dòng tư tưởng thứ hai của phong trào bảo vệ môi trường hiện đại."
   },
   "t1323": {
     "ja": "省エネが地球の温暖化を防ぐ。",
@@ -11753,18 +11583,16 @@ window.TANGO_EXAMPLES = {
     "page": 238
   },
   "t1324": {
-    "ja": "大気の上空でさえ汚染されている。",
-    "source": "Tatoeba · dịch máy",
-    "id": "137588",
-    "author": "",
-    "vi": "Ngay cả bầu khí quyển trên cũng bị ô nhiễm."
+    "ja": "大気が工場の排気ガスによって汚染されている。",
+    "vi": "Không khí đang bị ô nhiễm bởi khí thải từ nhà máy.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1324-1": {
     "ja": "環境汚染は、異常気象を誘発している。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "9112507",
     "author": "small_snow",
-    "vi": "Sự ô nhiễm môi trường gây ra điều kiện thời tiết bất thường."
+    "vi": "Ô nhiễm môi trường đang gây ra các hiện tượng thời tiết bất thường."
   },
   "t1325": {
     "ja": "世界で森林の面積が減少している。",
@@ -11774,74 +11602,72 @@ window.TANGO_EXAMPLES = {
   },
   "t1326": {
     "ja": "法律を守る事はとても大切である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82656",
     "author": "",
-    "vi": "Giữ luật pháp là rất quan trọng."
+    "vi": "Tuân thủ pháp luật là điều rất quan trọng."
   },
   "t1327": {
     "ja": "その人の人柄は友を見ればわかる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "208768",
     "author": "",
-    "vi": "Một người đàn ông có thể được công ty của mình biết đến."
+    "vi": "Có thể biết tính cách của một người qua bạn bè của họ."
   },
   "x1327-1": {
     "ja": "彼は金持ちで、その上家柄がよい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "108187",
     "author": "",
-    "vi": "Nó giàu có, và, hơn nữa, được sinh ra tốt đẹp."
+    "vi": "Anh ấy giàu có, hơn nữa còn xuất thân từ gia đình danh giá."
   },
   "x1327-2": {
     "ja": "料理には土地柄が表れる。",
     "vi": "Đặc trưng địa phương thể hiện trong món ăn.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1328": {
     "ja": "この材料の性質を調べる。",
     "vi": "Tôi nghiên cứu tính chất của vật liệu này.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1329": {
     "ja": "北を向くと、東は右側になる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82457",
     "author": "small_snow",
-    "vi": "Nếu anh hướng về phía bắc, phía đông sẽ ở bên phải anh."
+    "vi": "Khi quay mặt về phía bắc, phía đông sẽ ở bên phải."
   },
   "x1329-1": {
     "ja": "人にはそれぞれ向き不向きがある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "144663",
     "author": "tommy_san",
-    "vi": "Mỗi người có một nghề riêng."
+    "vi": "Mỗi người đều có những việc phù hợp và những việc không phù hợp với mình."
   },
   "t1330": {
     "ja": "サミさんは、すごく温厚な方だったみたいだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "11521642",
     "author": "small_snow",
-    "vi": "Sami dường như là một người đàn ông rất nhẹ dạ."
+    "vi": "Hình như anh Sami là một người rất hiền hậu."
   },
   "x1330-1": {
     "ja": "彼は生まれつき温和な気質だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103251",
     "author": "",
-    "vi": "Anh ta có bản năng nhẹ nhàng."
+    "vi": "Anh ấy có tính tình ôn hòa bẩm sinh."
   },
   "t1331": {
     "ja": "彼は社交的な人だ。",
     "vi": "Anh ấy là người hòa đồng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1331-1": {
-    "ja": "内向的な奴でいることの自由はずっと愛してきた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "123233",
-    "author": "",
-    "vi": "Tôi luôn thích sự tự do đến từ việc hướng nội."
+    "ja": "内向的な性格なので、一人で過ごす時間が好きだ。",
+    "vi": "Vì có tính cách hướng nội nên tôi thích dành thời gian ở một mình.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1332": {
     "ja": "あの姉妹の姉はおとなしく、妹は活発だ。",
@@ -11851,22 +11677,22 @@ window.TANGO_EXAMPLES = {
   },
   "t1333": {
     "ja": "彼は私が今まで会ったうちで一番頑固な子供だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "106408",
     "author": "",
-    "vi": "Nó là đứa trẻ ngoan cố nhất mà tôi từng thấy."
+    "vi": "Cậu ấy là đứa trẻ bướng bỉnh nhất mà tôi từng gặp."
   },
   "t1334": {
     "ja": "素朴な味が好きだ。",
     "vi": "Tôi thích hương vị giản dị.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1335": {
     "ja": "彼は彼女の無邪気な外見にだまされた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "100859",
     "author": "",
-    "vi": "Ông đã bị lừa bởi vẻ bề ngoài vô tội của bà."
+    "vi": "Anh ấy bị vẻ ngoài ngây thơ của cô ấy đánh lừa."
   },
   "t1336": {
     "ja": "私の上司は誰に対しても謙虚だ。",
@@ -11876,10 +11702,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1337": {
     "ja": "彼は昔は無口な男でした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103124",
     "author": "bunbuku",
-    "vi": "Ông ấy từng là một người trầm lặng."
+    "vi": "Trước đây anh ấy là một người đàn ông ít nói."
   },
   "t1338": {
     "ja": "人見知りする性格なので、友達が少ない。",
@@ -11890,12 +11716,12 @@ window.TANGO_EXAMPLES = {
   "t1339": {
     "ja": "おく病な犬は音に驚いた。",
     "vi": "Con chó nhút nhát giật mình vì âm thanh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1339-1": {
     "ja": "自分をおく病者だと思っていた。",
     "vi": "Tôi từng nghĩ mình là người nhút nhát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1340": {
     "ja": "おく病な性格なので、大胆な人がうらやましい。",
@@ -11906,7 +11732,7 @@ window.TANGO_EXAMPLES = {
   "x1340-1": {
     "ja": "小心な性格を変えたい。",
     "vi": "Tôi muốn thay đổi tính cách nhút nhát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1341": {
     "ja": "彼は初めて会ったのに、なれなれしい人だ。",
@@ -11917,14 +11743,14 @@ window.TANGO_EXAMPLES = {
   "x1341-1": {
     "ja": "店員はフレンドリーな人だった。",
     "vi": "Nhân viên cửa hàng rất thân thiện.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1341-2": {
     "ja": "最初は彼がよそよそしいように見えた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170436",
     "author": "",
-    "vi": "Ông trông không thân thiện lúc đầu."
+    "vi": "Lúc đầu anh ấy có vẻ lạnh nhạt và xa cách."
   },
   "t1342": {
     "ja": "彼女が、あんなに厚かましい人とは知らなかった。",
@@ -11934,24 +11760,24 @@ window.TANGO_EXAMPLES = {
   },
   "x1342-1": {
     "ja": "彼女は彼の図々しさに悩まされていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "87287",
     "author": "bunbuku",
-    "vi": "Cô ấy rất khó chịu với thần kinh của anh ta."
+    "vi": "Cô ấy khổ sở vì sự trơ tráo của anh ta."
   },
   "t1343": {
     "ja": "持てば持つほど、欲張りになる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "150707",
     "author": "",
-    "vi": "Càng có nhiều, ông càng muốn."
+    "vi": "Càng có nhiều, con người càng trở nên tham lam."
   },
   "x1343-1": {
     "ja": "欲張って食べ過ぎないように。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "634957",
     "author": "blay_paul",
-    "vi": "Đừng để bị cuốn đi và ăn quá nhiều."
+    "vi": "Đừng tham ăn mà ăn quá nhiều nhé."
   },
   "t1344": {
     "ja": "あきらめず、ねばり強く頑張ろう。",
@@ -11961,15 +11787,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1345": {
     "ja": "彼は大ざっぱな性格だ。",
-    "vi": "Anh ấy có tính cách đại khái, không chú ý tiểu tiết.",
-    "source": "Ví dụ luyện tập"
+    "vi": "Anh ấy có tính cách xuề xòa, không chú ý tiểu tiết.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1346": {
     "ja": "彼はだらしない生活をしてきた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111986",
     "author": "",
-    "vi": "Anh ta có một cuộc sống phóng túng."
+    "vi": "Anh ấy đã sống một cuộc sống thiếu nề nếp."
   },
   "t1347": {
     "ja": "彼は時間にルーズで、いつも人を待たせる。",
@@ -11979,17 +11805,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1348": {
     "ja": "短気なのを別にすれば、彼女は申し分がない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "127364",
     "author": "",
-    "vi": "Ngoài tính khí nóng nảy, cô ấy không sao."
+    "vi": "Ngoài tính nóng nảy ra, cô ấy không có gì để chê."
   },
   "x1348-1": {
     "ja": "私は気が短いし、口も軽い男だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74010",
     "author": "fcbond",
-    "vi": "Tôi thiếu kiềm chế, và là một kẻ phóng đãng."
+    "vi": "Tôi là người đàn ông nóng tính và hay lỡ miệng."
   },
   "t1349": {
     "ja": "彼のやり方はひきょうだ。",
@@ -12000,7 +11826,7 @@ window.TANGO_EXAMPLES = {
   "x1349-1": {
     "ja": "ひきょう者だと言われた。",
     "vi": "Tôi bị gọi là kẻ hèn nhát.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1350": {
     "ja": "妹は、かなりプライドが高い。",
@@ -12010,10 +11836,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1351": {
     "ja": "彼はその男を典型的な紳士と評した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "112545",
     "author": "",
-    "vi": "Anh ta mô tả người đàn ông đó như một quý ông mẫu mực."
+    "vi": "Anh ấy nhận xét người đàn ông đó là một quý ông điển hình."
   },
   "t1352": {
     "ja": "今年の新入社員は要領がいい。",
@@ -12028,18 +11854,14 @@ window.TANGO_EXAMPLES = {
     "page": 245
   },
   "t1354": {
-    "ja": "物事を整頓するのはとても難しい。",
-    "source": "Tatoeba · dịch máy",
-    "id": "83749",
-    "author": "",
-    "vi": "Rất khó để sắp xếp mọi việc."
+    "ja": "物事を順序立てて考えることは大切だ。",
+    "vi": "Suy nghĩ mọi việc theo trình tự là điều quan trọng.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1355": {
-    "ja": "憂いの反面には喜びがあるものだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "79270",
-    "author": "",
-    "vi": "Mỗi đám mây đều có một niềm hy vọng."
+    "ja": "この仕事は大変な反面、やりがいがある。",
+    "vi": "Công việc này tuy vất vả nhưng cũng rất đáng làm.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1356": {
     "ja": "このホテルは、とても快適だ。",
@@ -12091,22 +11913,22 @@ window.TANGO_EXAMPLES = {
   },
   "t1364": {
     "ja": "常に前向きでいようと心掛けているんだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "8623629",
     "author": "bunbuku",
-    "vi": "Lúc nào tôi cũng cố lạc quan."
+    "vi": "Tôi luôn cố gắng giữ thái độ tích cực."
   },
   "x1364-1": {
     "ja": "ポジティブな考え方を持つ。",
     "vi": "Tôi giữ cách suy nghĩ tích cực.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1364-2": {
     "ja": "女優は後ろ向きに舞台から落ちた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "147225",
     "author": "KK_kaku_",
-    "vi": "Nữ diễn viên ngã ngửa trên sân khấu."
+    "vi": "Nữ diễn viên ngã ngửa khỏi sân khấu."
   },
   "t1365": {
     "ja": "最近、家族にめでたいことが続いている。",
@@ -12116,10 +11938,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1365-1": {
     "ja": "彼らは先輩に昇進おめでとうと言った。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96694",
     "author": "",
-    "vi": "Họ chúc mừng sự thăng chức của ông ấy."
+    "vi": "Họ chúc mừng đàn anh được thăng chức."
   },
   "t1366": {
     "ja": "今日は何だかラッキーな日だ。",
@@ -12129,15 +11951,15 @@ window.TANGO_EXAMPLES = {
   },
   "x1366-1": {
     "ja": "天気がこんなにいいなんてついてるね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "125198",
     "author": "bunbuku",
-    "vi": "Thật may là thời tiết lại tốt."
+    "vi": "Thời tiết đẹp thế này, chúng ta thật may mắn nhỉ."
   },
   "x1366-2": {
     "ja": "幸運なことに電車に間に合った。",
     "vi": "May mắn là tôi đã kịp chuyến tàu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1367": {
     "ja": "彼女と出会ってから、穏やかで幸福な毎日だ。",
@@ -12148,7 +11970,7 @@ window.TANGO_EXAMPLES = {
   "x1367-1": {
     "ja": "不幸な出来事が続いた。",
     "vi": "Những chuyện không may liên tiếp xảy ra.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1368": {
     "ja": "彼は入社後、張り切って仕事に取り組んでいる。",
@@ -12158,10 +11980,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1369": {
     "ja": "彼女に会えると思うとわくわくする。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94857",
     "author": "bunbuku",
-    "vi": "Tôi rất hào hứng khi thấy cô ấy."
+    "vi": "Nghĩ đến việc được gặp cô ấy, tôi thấy vô cùng háo hức."
   },
   "t1370": {
     "ja": "デートの日の朝はそわそわと落ち着かない。",
@@ -12172,24 +11994,24 @@ window.TANGO_EXAMPLES = {
   "t1371": {
     "ja": "美しい音楽にうっとりした。",
     "vi": "Tôi say mê bản nhạc tuyệt đẹp.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1372": {
     "ja": "無事だと聞いてほっとした。",
     "vi": "Tôi nhẹ nhõm khi nghe tin anh ấy bình an.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1372-1": {
     "ja": "悩みを話して気分がすっとした。",
     "vi": "Tôi thấy nhẹ nhõm sau khi chia sẻ nỗi lo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1373": {
     "ja": "気分転換に今朝は外で食事しませんか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172270",
     "author": "bunbuku",
-    "vi": "Sáng nay mình ra ngoài ăn để đổi gió nhé?"
+    "vi": "Sáng nay chúng ta ra ngoài ăn để thay đổi tâm trạng nhé?"
   },
   "t1374": {
     "ja": "一日中雨だと、ゆううつになる。",
@@ -12216,54 +12038,52 @@ window.TANGO_EXAMPLES = {
     "page": 250
   },
   "t1378": {
-    "ja": "強気な者はお金を儲け、弱気な者はお金を儲け、欲深い取引者は損失ぞ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "9255486",
-    "author": "cafe",
-    "vi": "Bò kiếm tiền, gấu kiếm tiền, heo bị giết."
+    "ja": "失敗が続いて、彼は少し弱気になっている。",
+    "vi": "Thất bại liên tiếp khiến anh ấy hơi mất tự tin.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1378-1": {
     "ja": "彼は強気な態度を取った。",
     "vi": "Anh ấy tỏ thái độ mạnh bạo.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1379": {
     "ja": "ただ気分が落ち込んでいるだけさ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "203626",
     "author": "",
-    "vi": "Anh vừa bị sa thải."
+    "vi": "Chỉ là tôi đang cảm thấy buồn chán thôi."
   },
   "t1380": {
     "ja": "最後に読めば、失望することはないだろう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170569",
     "author": "",
-    "vi": "Anh sẽ không bị thất vọng nếu anh đọc hết cuốn sách."
+    "vi": "Đọc sau cùng thì có lẽ bạn sẽ không thất vọng đâu."
   },
   "x1380-1": {
     "ja": "結果を見て失望感を覚えた。",
     "vi": "Tôi cảm thấy thất vọng khi thấy kết quả.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1381": {
     "ja": "失敗しても絶望しないでください。",
     "vi": "Dù thất bại cũng đừng tuyệt vọng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1381-1": {
     "ja": "私はしばしば絶望感に襲われた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "160629",
     "author": "",
-    "vi": "Tôi thường bị tuyệt vọng bắt giữ."
+    "vi": "Tôi thường xuyên bị cảm giác tuyệt vọng bao trùm."
   },
   "x1381-2": {
     "ja": "絶望的な戦いの中、貴君の師団が善戦したことは高く評価されている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "75226",
     "author": "fcbond",
-    "vi": "Sư đoàn của anh được ca ngợi rất nhiều vì đã chiến đấu rất tốt trong một cuộc xung đột vô vọng."
+    "vi": "Việc sư đoàn của ngài chiến đấu anh dũng trong trận chiến tuyệt vọng được đánh giá rất cao."
   },
   "t1382": {
     "ja": "弟はすぐに傷つくタイプだ。",
@@ -12273,7 +12093,7 @@ window.TANGO_EXAMPLES = {
   },
   "x1382-1": {
     "ja": "他人を傷つけることはよくない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "138473",
     "author": "",
     "vi": "Làm tổn thương người khác là điều không tốt."
@@ -12286,17 +12106,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1384": {
     "ja": "あの先生の話にはうんざりするよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "230655",
     "author": "",
-    "vi": "Ông giáo sư đó đang đưa tôi lên tường."
+    "vi": "Tôi chán ngấy những lời giảng của thầy đó rồi."
   },
   "x1384-1": {
     "ja": "シンジってうざくねぇ？うぜーよね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "418632",
     "author": "blay_paul",
-    "vi": "Không phải Shinji là nỗi đau sao?"
+    "vi": "Shinji phiền phức thật đấy, đúng không?"
   },
   "t1385": {
     "ja": "初めての仕事で戸惑ってしまった。",
@@ -12305,11 +12125,9 @@ window.TANGO_EXAMPLES = {
     "page": 251
   },
   "x1385-1": {
-    "ja": "日本語の一人称の多さに日本人自身も選択を戸惑います。",
-    "source": "Tatoeba · dịch máy",
-    "id": "9614725",
-    "author": "Sim5634",
-    "vi": "Nhiều đại từ đầu tiên trong tiếng Nhật gây ra sự nhầm lẫn nào đó cho người Nhật."
+    "ja": "突然の質問に戸惑いを感じた。",
+    "vi": "Tôi cảm thấy bối rối trước câu hỏi bất ngờ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1386": {
     "ja": "街で部長に会ったが、声をかけるのをためらった。",
@@ -12319,10 +12137,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1387": {
     "ja": "いろいろお手数をかけて申し訳ない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "228451",
     "author": "",
-    "vi": "Tôi xin lỗi vì đã gây rắc rối cho anh."
+    "vi": "Tôi rất xin lỗi vì đã gây nhiều phiền hà cho bạn."
   },
   "t1388": {
     "ja": "長い間苦労をかけて、すまなかったね。",
@@ -12332,45 +12150,43 @@ window.TANGO_EXAMPLES = {
   },
   "t1389": {
     "ja": "彼にしたがうより他に仕方がない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "119090",
     "author": "",
-    "vi": "Tôi không thể làm gì khác hơn là vâng lời anh ta."
+    "vi": "Không còn cách nào khác ngoài việc làm theo anh ấy."
   },
   "x1389-1": {
     "ja": "彼の発言は他に解釈のしようがない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116346",
     "author": "",
-    "vi": "Lời nhận xét của ông không cho phép giải thích thêm."
+    "vi": "Phát biểu của anh ấy không thể được hiểu theo cách nào khác."
   },
   "t1390": {
-    "ja": "すぐに集中力を無くしてしまった。",
-    "source": "Tatoeba · dịch máy",
-    "id": "74761",
-    "author": "fcbond",
-    "vi": "Tôi lập tức mất tập trung."
+    "ja": "しまった、電車に財布を忘れた！",
+    "vi": "Chết rồi, tôi để quên ví trên tàu mất rồi!",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1391": {
     "ja": "動物はなぜ火を恐れると思いますか。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123752",
     "author": "tommy__san",
-    "vi": "Anh nghĩ tại sao động vật lại sợ lửa?"
+    "vi": "Bạn nghĩ tại sao động vật sợ lửa?"
   },
   "t1392": {
     "ja": "自分の行動を思い出すと情けないよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "149854",
     "author": "bunbuku",
-    "vi": "Khi nghĩ lại những gì tôi đã làm, tôi cảm thấy mình khá ngu ngốc."
+    "vi": "Nghĩ lại hành động của mình, tôi thấy thật đáng xấu hổ."
   },
   "t1393": {
     "ja": "聞くは一時の恥、聞かぬは一生の恥。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "83629",
     "author": "DanaDescalza",
-    "vi": "Không có gì là mất mát khi hỏi."
+    "vi": "Hỏi thì xấu hổ một lúc, không hỏi thì xấu hổ cả đời."
   },
   "t1394": {
     "ja": "今、別に悩みはない。",
@@ -12380,10 +12196,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1395": {
     "ja": "彼女が何を言ったって構わない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95504",
     "author": "",
-    "vi": "Những gì cô ấy nói chẳng khác biệt gì."
+    "vi": "Cô ấy nói gì tôi cũng không bận tâm."
   },
   "t1396": {
     "ja": "生徒は先生の質問にはきはき答えた。",
@@ -12393,34 +12209,34 @@ window.TANGO_EXAMPLES = {
   },
   "t1397": {
     "ja": "彼女はいつも清潔な感じがする。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88369",
     "author": "bunbuku",
-    "vi": "Cô ấy luôn gọn gàng và ngăn nắp."
+    "vi": "Cô ấy luôn tạo ấn tượng gọn gàng, sạch sẽ."
   },
   "x1397-1": {
     "ja": "僕は散らかっている家は我慢できるが、不潔な家は嫌いだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81883",
     "author": "",
-    "vi": "Tôi có thể chịu đựng được một căn nhà không được tốt đẹp, nhưng tôi không thích nó bị dơ bẩn."
+    "vi": "Tôi chịu được nhà cửa bừa bộn, nhưng ghét nhà cửa bẩn thỉu."
   },
   "t1398": {
     "ja": "客観的なデータで判断する。",
     "vi": "Đánh giá dựa trên dữ liệu khách quan.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1398-1": {
     "ja": "主観的な意見だけでは判断できない。",
     "vi": "Không thể đánh giá chỉ dựa trên ý kiến chủ quan.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1399": {
     "ja": "冷静な判断を必要とする状況である。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "77654",
     "author": "mookeee",
-    "vi": "Tình hình đòi hỏi chúng ta phải đánh giá khéo léo."
+    "vi": "Đây là tình huống đòi hỏi phải phán đoán một cách bình tĩnh."
   },
   "t1400": {
     "ja": "彼女が怒るのはもっともだと思う。",
@@ -12431,14 +12247,14 @@ window.TANGO_EXAMPLES = {
   "t1401": {
     "ja": "褒められて彼女は謙そんした。",
     "vi": "Cô ấy tỏ ra khiêm nhường khi được khen.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1402": {
     "ja": "彼は年をとっていてもまだ若々しい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101363",
     "author": "",
-    "vi": "Ông ấy già rồi, nhưng ông ấy mặc rất đẹp."
+    "vi": "Dù đã có tuổi, anh ấy vẫn rất trẻ trung."
   },
   "t1403": {
     "ja": "ユニークな建築物を見るのが好きだ。",
@@ -12448,10 +12264,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1404": {
     "ja": "投書は視聴者からの唯一の声です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "885563",
     "author": "xtofu80",
-    "vi": "Thư từ là tiếng nói duy nhất của khán giả."
+    "vi": "Thư góp ý là tiếng nói duy nhất từ phía khán giả."
   },
   "t1405": {
     "ja": "彼の小説は文章が洗練されている。",
@@ -12462,26 +12278,26 @@ window.TANGO_EXAMPLES = {
   "t1406": {
     "ja": "品格のある態度が大切だ。",
     "vi": "Thái độ có phẩm cách rất quan trọng.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1406-1": {
     "ja": "彼は怒るといつも下品な言葉を使う。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "101802",
     "author": "bunbuku",
-    "vi": "Hắn dùng ngôn ngữ thô tục mỗi khi nổi giận."
+    "vi": "Mỗi khi tức giận, anh ta luôn dùng lời lẽ thô tục."
   },
   "x1406-2": {
     "ja": "彼女は上品な態度をしています。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "88645",
     "author": "",
-    "vi": "Cô ấy có cách cư xử thanh lịch."
+    "vi": "Cô ấy có phong thái thanh lịch."
   },
   "t1407": {
     "ja": "この部屋は広々としている。",
     "vi": "Căn phòng này rộng rãi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1408": {
     "ja": "このパンはふわふわしていて、おいしそうだ。",
@@ -12515,29 +12331,29 @@ window.TANGO_EXAMPLES = {
   },
   "x1412-1": {
     "ja": "貴重品は傷がつくと価値が下がる。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "183028",
     "author": "KK_kaku_",
-    "vi": "Một vật có giá trị sẽ giảm giá trị nếu nó bị hư hại."
+    "vi": "Đồ quý sẽ giảm giá trị nếu bị trầy xước."
   },
   "t1413": {
     "ja": "彼らは質素な服装をしていた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "96898",
     "author": "",
-    "vi": "Họ đã ăn mặc rõ ràng."
+    "vi": "Họ ăn mặc giản dị."
   },
   "x1413-1": {
     "ja": "こんな贅沢は私には手が届かない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "217301",
     "author": "",
-    "vi": "Tôi không thể làm thế được."
+    "vi": "Tôi không đủ khả năng chi trả cho sự xa xỉ như thế này."
   },
   "t1414": {
     "ja": "同様な問題が別の場所でも起きた。",
     "vi": "Vấn đề tương tự cũng xảy ra ở nơi khác.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1415": {
     "ja": "兄はいつも憎らしいことを言う。",
@@ -12565,24 +12381,22 @@ window.TANGO_EXAMPLES = {
   },
   "t1419": {
     "ja": "彼女が誠実だなんてとんでもない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95318",
     "author": "",
-    "vi": "Cô ấy chắc chắn không thành thật."
+    "vi": "Cô ấy mà thành thật ư? Không thể nào!"
   },
   "t1420": {
     "ja": "それは決して容易な仕事ではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205234",
     "author": "",
-    "vi": "Đó không phải là một công việc dễ dàng."
+    "vi": "Đó hoàn toàn không phải là một công việc dễ dàng."
   },
   "x1420-1": {
-    "ja": "彼は彼女を安易な餌で誘き寄せた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "100818",
-    "author": "",
-    "vi": "Hắn dụ dỗ cô ấy bằng đồ trang sức."
+    "ja": "安易な判断は大きな失敗につながることがある。",
+    "vi": "Phán đoán một cách dễ dãi đôi khi dẫn đến thất bại lớn.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1421": {
     "ja": "彼の答えは、いつも無難だ。",
@@ -12592,41 +12406,41 @@ window.TANGO_EXAMPLES = {
   },
   "t1422": {
     "ja": "彼女は決して平凡な生徒ではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90304",
     "author": "",
-    "vi": "Cô ấy không phải là sinh viên bình thường."
+    "vi": "Cô ấy hoàn toàn không phải là một học sinh bình thường."
   },
   "x1422-1": {
     "ja": "彼女の非凡な才能が経験不足を補う。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "94055",
     "author": "",
-    "vi": "Thiên tài của cô ấy bù đắp cho sự thiếu kinh nghiệm của mình."
+    "vi": "Tài năng xuất chúng của cô ấy bù đắp cho sự thiếu kinh nghiệm."
   },
   "t1423": {
     "ja": "恥を知れ、みっともない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126803",
     "author": "",
-    "vi": "Thật đáng xấu hổ!"
+    "vi": "Biết xấu hổ đi, thật khó coi!"
   },
   "t1424": {
     "ja": "見苦しい言い訳はよせよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "10987717",
     "author": "small_snow",
-    "vi": "Vì Chúa, thôi cái lời bào chữa thảm hại của anh đi!"
+    "vi": "Đừng đưa ra những lời bào chữa khó coi như vậy."
   },
   "t1425": {
     "ja": "みにくい争いは避けたい。",
     "vi": "Tôi muốn tránh những cuộc tranh cãi xấu xa.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1426": {
     "ja": "ぼろぼろな服を捨てた。",
     "vi": "Tôi vứt bộ quần áo tả tơi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1427": {
     "ja": "あわれな子どもの話を聞き、涙が出た。",
@@ -12636,36 +12450,36 @@ window.TANGO_EXAMPLES = {
   },
   "t1428": {
     "ja": "日本はいろんな原料に乏しい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "122519",
     "author": "",
-    "vi": "Nhật Bản thiếu vật liệu thô."
+    "vi": "Nhật Bản thiếu nhiều loại nguyên liệu."
   },
   "x1428-1": {
     "ja": "肥沃な土壌は豊かな作物を産する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "85836",
     "author": "",
-    "vi": "Đất đai màu mỡ sinh ra những vụ mùa tốt."
+    "vi": "Đất đai màu mỡ cho ra mùa màng phong phú."
   },
   "t1429": {
     "ja": "中途半端なことはしたくない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "126452",
     "author": "small_snow",
-    "vi": "Tôi không thích để mọi thứ lên trên trời."
+    "vi": "Tôi không muốn làm việc gì một cách nửa vời."
   },
   "t1430": {
     "ja": "初めての仕事でまごまごした。",
     "vi": "Tôi lúng túng trong công việc lần đầu.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1431": {
     "ja": "彼の行動は言っている事と矛盾する。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "117372",
     "author": "mookeee",
-    "vi": "Hành vi của anh ta trái ngược với những gì anh ta nói."
+    "vi": "Hành động của anh ấy mâu thuẫn với những gì anh ấy nói."
   },
   "t1432": {
     "ja": "人を見て、にやにやするのはやめなさい。",
@@ -12675,29 +12489,29 @@ window.TANGO_EXAMPLES = {
   },
   "t1433": {
     "ja": "道はとてもでこぼこだった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "123587",
     "author": "",
     "vi": "Con đường rất gồ ghề."
   },
   "t1434": {
     "ja": "若さにはそれなりの利点がある。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "148766",
     "author": "",
-    "vi": "Tuổi trẻ có lợi thế."
+    "vi": "Tuổi trẻ có những lợi thế riêng của nó."
   },
   "t1435": {
     "ja": "結果を聞きたがるのは気が早いよ。",
     "vi": "Muốn nghe kết quả bây giờ là quá nôn nóng đấy.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1435-1": {
     "ja": "妹はせっかちだからよく忘れ物をする。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81395",
     "author": "",
-    "vi": "Chị tôi luôn vội vàng đến nỗi thường bỏ lại mọi thứ phía sau."
+    "vi": "Em gái tôi hay quên đồ vì tính hấp tấp."
   },
   "t1436": {
     "ja": "仕事でミスした翌朝は、とても気が重い。",
@@ -12713,10 +12527,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1437-1": {
     "ja": "あの２人はとてもうまが合います。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "231379",
     "author": "",
-    "vi": "Hai người đó thực sự rất hợp với nhau."
+    "vi": "Hai người đó rất hợp tính nhau."
   },
   "t1438": {
     "ja": "木村さんは、よく気が利く人だ。",
@@ -12732,15 +12546,15 @@ window.TANGO_EXAMPLES = {
   },
   "t1440": {
     "ja": "私は、気が強い女が嫌なんです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74541",
     "author": "fcbond",
-    "vi": "Tôi ghét phụ nữ mạnh mẽ."
+    "vi": "Tôi không thích phụ nữ có tính cách quá mạnh mẽ."
   },
   "x1440-1": {
     "ja": "彼は気が弱くて断れない。",
     "vi": "Anh ấy rụt rè nên không thể từ chối.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1441": {
     "ja": "彼は気が小さいのに、大きなことを言う。",
@@ -12751,7 +12565,7 @@ window.TANGO_EXAMPLES = {
   "t1442": {
     "ja": "周りの人に気を遣う。",
     "vi": "Tôi để ý và quan tâm đến những người xung quanh.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1443": {
     "ja": "飲み会に誘われたが、あまり気が進まない。",
@@ -12767,10 +12581,10 @@ window.TANGO_EXAMPLES = {
   },
   "x1444-1": {
     "ja": "他人のいうことを気にかけるな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "138537",
     "author": "mookeee",
-    "vi": "Đừng lo về những gì người khác nói."
+    "vi": "Đừng bận tâm đến những gì người khác nói."
   },
   "t1445": {
     "ja": "あの人の態度は気にくわない。",
@@ -12792,17 +12606,15 @@ window.TANGO_EXAMPLES = {
   },
   "x1447-1": {
     "ja": "彼は心が広いために尊敬されている。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "103864",
     "author": "",
-    "vi": "Người ta ngưỡng mộ ông vì sự rộng lượng của trí óc."
+    "vi": "Anh ấy được tôn trọng vì có tấm lòng rộng lượng."
   },
   "t1448": {
-    "ja": "心が動くね。",
-    "source": "Tatoeba · dịch máy",
-    "id": "145606",
-    "author": "bunbuku",
-    "vi": "Nghe hấp dẫn đấy."
+    "ja": "彼女の真剣な言葉に心が動いた。",
+    "vi": "Tôi đã cảm động trước những lời chân thành của cô ấy.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1449": {
     "ja": "彼女は常に周囲に心を配っている。",
@@ -12813,7 +12625,7 @@ window.TANGO_EXAMPLES = {
   "x1449-1": {
     "ja": "彼女の心配りに感謝した。",
     "vi": "Tôi biết ơn sự chu đáo của cô ấy.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1450": {
     "ja": "日本に来て、茶道に心を引かれた。",
@@ -12823,10 +12635,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1451": {
     "ja": "見知らぬ人には心を許すな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "175129",
     "author": "",
-    "vi": "Anh phải coi chừng người lạ."
+    "vi": "Đừng dễ dàng mở lòng với người lạ."
   },
   "t1452": {
     "ja": "ニュースで事件を知って、胸が痛んだ。",
@@ -12843,7 +12655,7 @@ window.TANGO_EXAMPLES = {
   "t1454": {
     "ja": "旅行を前に胸をはずませた。",
     "vi": "Tôi háo hức trước chuyến đi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1455": {
     "ja": "日本は生活費が高いので、頭が痛い。",
@@ -12853,10 +12665,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1456": {
     "ja": "僕たちの先生って本当に頭が固いよね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "82351",
     "author": "mookeee",
-    "vi": "Cô giáo của chúng ta rất cứng đầu, phải không?"
+    "vi": "Thầy giáo của chúng ta thực sự rất bảo thủ nhỉ."
   },
   "t1457": {
     "ja": "あの人の態度には本当に頭にくる。",
@@ -12866,10 +12678,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1458": {
     "ja": "彼の努力には、頭が下がるよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116452",
     "author": "",
-    "vi": "Tôi phải giao nó cho anh ta, anh ta làm việc chăm chỉ."
+    "vi": "Tôi rất khâm phục những nỗ lực của anh ấy."
   },
   "t1459": {
     "ja": "社長は顔が広くて、有名人の知り合いも多い。",
@@ -12892,14 +12704,14 @@ window.TANGO_EXAMPLES = {
   "t1462": {
     "ja": "幼い子供から目が離せない。",
     "vi": "Không thể rời mắt khỏi đứa trẻ nhỏ.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1463": {
     "ja": "目が回るほど忙しいよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80015",
     "author": "mookeee",
-    "vi": "Tôi quá bận nên đầu óc tôi quay cuồng."
+    "vi": "Tôi bận đến mức tối mắt tối mũi."
   },
   "t1464": {
     "ja": "寂しくなると、国の両親の顔が目に浮かぶ。",
@@ -12909,50 +12721,48 @@ window.TANGO_EXAMPLES = {
   },
   "t1465": {
     "ja": "毎日学校に行く途中で、私は犬を目にする。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "81292",
     "author": "",
-    "vi": "Trên đường đến trường mỗi ngày, tôi thấy chó."
+    "vi": "Mỗi ngày trên đường đến trường, tôi đều nhìn thấy một con chó."
   },
   "t1466": {
-    "ja": "目に付くものが欲しいものだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "79970",
-    "author": "",
-    "vi": "Những gì bạn thấy là những gì bạn muốn."
+    "ja": "店に入ると、色鮮やかなポスターが目に付いた。",
+    "vi": "Khi bước vào cửa hàng, một tấm áp phích đầy màu sắc đập vào mắt tôi.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1467": {
     "ja": "私は自分の目をうたがった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "156205",
     "author": "bunbuku",
     "vi": "Tôi không thể tin vào mắt mình."
   },
   "t1468": {
     "ja": "彼はその絵に目を向けた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "113045",
     "author": "bunbuku",
-    "vi": "Anh ta chú ý đến bức tranh."
+    "vi": "Anh ấy hướng mắt về bức tranh đó."
   },
   "t1469": {
     "ja": "戻ってきてから、目を通すから。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "79880",
     "author": "",
-    "vi": "Tôi sẽ xem lại sau khi quay lại."
+    "vi": "Tôi sẽ xem qua sau khi trở về."
   },
   "t1470": {
     "ja": "先生の忠告は耳が痛い。",
     "vi": "Lời khuyên của giáo viên khiến tôi ngại vì nói đúng điểm yếu của mình.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1471": {
     "ja": "私の父は非常に年寄りなので耳が遠い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "162788",
     "author": "",
-    "vi": "Cha tôi quá già đến nỗi khó nghe."
+    "vi": "Cha tôi đã rất cao tuổi nên bị lãng tai."
   },
   "t1472": {
     "ja": "彼について悪いうわさを耳にした。",
@@ -12962,55 +12772,55 @@ window.TANGO_EXAMPLES = {
   },
   "t1473": {
     "ja": "彼女はその少年の話に耳を傾けた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "92410",
     "author": "",
-    "vi": "Cô ấy nghe lời anh ta."
+    "vi": "Cô ấy chăm chú lắng nghe câu chuyện của cậu bé."
   },
   "t1474": {
     "ja": "それは耳を疑うような話で、にわかには信じられない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "7562231",
     "author": "Sonata",
-    "vi": "Tôi không thể tin vào tai mình, và sẽ không chấp nhận nó mà không có lý do gì khác."
+    "vi": "Đó là một chuyện khiến người nghe không tin nổi vào tai mình, khó mà tin ngay được."
   },
   "t1475": {
     "ja": "彼は口がうまいので注意しよう。",
     "vi": "Anh ấy khéo ăn nói nên hãy cẩn thận.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1476": {
     "ja": "彼は口が堅い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107430",
     "author": "",
-    "vi": "Anh ta là một người đàn ông chặt chẽ."
+    "vi": "Anh ấy rất kín miệng."
   },
   "t1477": {
     "ja": "彼女は口が軽い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90159",
     "author": "",
-    "vi": "Cô ta là một cái hộp chat."
+    "vi": "Cô ấy không biết giữ bí mật."
   },
   "t1478": {
     "ja": "彼は口が重い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "107429",
     "author": "",
-    "vi": "Anh ta là người ít nói."
+    "vi": "Anh ấy là người ít nói."
   },
   "t1479": {
     "ja": "し、しまったぁ！つい口がすべった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74516",
     "author": "fcbond",
-    "vi": "Tôi không cố ý để lộ chuyện đó."
+    "vi": "Chết rồi! Tôi lỡ lời mất rồi."
   },
   "x1479-1": {
-    "ja": "つい口を滑らして秘密を話した。",
+    "ja": "つい口を滑らせて秘密を話してしまった。",
     "vi": "Tôi vô tình lỡ lời tiết lộ bí mật.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1480": {
     "ja": "あの人は口が悪いし、不親切だ。",
@@ -13020,43 +12830,41 @@ window.TANGO_EXAMPLES = {
   },
   "t1481": {
     "ja": "彼の前でそのことを口にするな。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "116648",
     "author": "",
-    "vi": "Đừng nói chuyện đó trước mặt anh ta."
+    "vi": "Đừng nhắc đến chuyện đó trước mặt anh ấy."
   },
   "t1482": {
-    "ja": "これはあなたの口に合わないかもしれない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "218672",
-    "author": "",
-    "vi": "Điều này có thể không phù hợp với sở thích của bạn."
+    "ja": "この料理は私の口に合う。",
+    "vi": "Món ăn này hợp khẩu vị của tôi.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1482-1": {
     "ja": "これはあなたの口に合わないかもしれない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "218672",
     "author": "",
-    "vi": "Điều này có thể không phù hợp với sở thích của bạn."
+    "vi": "Món này có thể không hợp khẩu vị của bạn."
   },
   "t1483": {
     "ja": "お前が口を出すことではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "226980",
     "author": "",
-    "vi": "Đó là chuyện của tôi."
+    "vi": "Đó không phải chuyện để cậu xen vào."
   },
   "t1484": {
     "ja": "今は手がふさがっている。",
     "vi": "Hiện tại tôi đang bận tay.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1485": {
     "ja": "先生は今、手があいていません。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "141642",
     "author": "",
-    "vi": "Hiện giờ bác sĩ không rảnh."
+    "vi": "Bây giờ thầy giáo đang bận, chưa rảnh tay."
   },
   "t1486": {
     "ja": "これは、ずいぶん手がかかる仕事だ。",
@@ -13066,10 +12874,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1487": {
     "ja": "今仕事から手が離せない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172406",
     "author": "bunbuku",
-    "vi": "Bây giờ tôi không thể trốn tránh công việc."
+    "vi": "Bây giờ tôi không thể rời tay khỏi công việc."
   },
   "t1488": {
     "ja": "ずっと欲しかったバッグを手に入れた。",
@@ -13079,24 +12887,24 @@ window.TANGO_EXAMPLES = {
   },
   "x1488-1": {
     "ja": "待つ人にはすべての物が手に入る。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "137927",
     "author": "",
-    "vi": "Mọi thứ đều đến với người đang chờ đợi."
+    "vi": "Người biết chờ đợi sẽ có được mọi thứ."
   },
   "t1489": {
     "ja": "私が手にしてるのは貝の化石です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "167691",
     "author": "",
-    "vi": "Những gì tôi có trong tay là vỏ sò hóa thạch."
+    "vi": "Thứ tôi đang cầm trên tay là hóa thạch vỏ sò."
   },
   "t1490": {
     "ja": "もうっ、全然勉強が手につかないわよっ！！",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "76390",
     "author": "mookeee",
-    "vi": "Đủ rồi, tôi không học được gì hết!"
+    "vi": "Trời ơi, tôi chẳng thể tập trung học được chút nào cả!"
   },
   "t1491": {
     "ja": "おとといからゲームに夢中で、宿題に手をつけていない。",
@@ -13106,10 +12914,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1492": {
     "ja": "盲人に手を貸すのは親切な行為だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "80159",
     "author": "",
-    "vi": "Giúp đỡ một người mù là một hành động tử tế."
+    "vi": "Giúp đỡ người khiếm thị là một hành động tử tế."
   },
   "t1493": {
     "ja": "仕事の手を休めて、コーヒーを飲んだ。",
@@ -13125,10 +12933,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1495": {
     "ja": "駆け出しの新聞記者にしては腕がいい。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "179511",
     "author": "",
-    "vi": "Cô đang làm tốt cho một phóng viên trẻ."
+    "vi": "Anh ấy rất có tay nghề so với một phóng viên mới vào nghề."
   },
   "t1496": {
     "ja": "料理の腕を磨こうと、教室に通っている。",
@@ -13144,10 +12952,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1498": {
     "ja": "その知らせを聞いて彼はがっくりと肩を落とした。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "207916",
     "author": "bunbuku",
-    "vi": "Vai bị trẹo khi nghe tin."
+    "vi": "Nghe tin đó, anh ấy rũ vai xuống vì thất vọng."
   },
   "t1499": {
     "ja": "兄の言葉に、いちいち腹が立つ。",
@@ -13169,10 +12977,10 @@ window.TANGO_EXAMPLES = {
   },
   "t1502": {
     "ja": "ちょっと足をのばして、次の町まで行ってみようよ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "202743",
     "author": "",
-    "vi": "Hãy tiếp tục đi và xem thị trấn kế tiếp."
+    "vi": "Hãy đi xa thêm một chút, đến thị trấn kế tiếp xem sao."
   },
   "t1503": {
     "ja": "暑い中、足を運んでいただき、申し訳ありません。",
@@ -13182,17 +12990,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1504": {
     "ja": "他人の足を引っ張るような真似はやめろ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "138493",
     "author": "small_snow",
-    "vi": "Đừng cản đường người khác."
+    "vi": "Đừng làm những việc gây cản trở người khác."
   },
   "t1505": {
     "ja": "妻がいないと何かと不自由だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "170380",
     "author": "tommy__san",
-    "vi": "Tôi thấy bất tiện khi vợ tôi đi vắng."
+    "vi": "Khi vợ tôi vắng nhà, nhiều việc trở nên bất tiện."
   },
   "t1506": {
     "ja": "母は何だかんだとうるさい。",
@@ -13207,23 +13015,21 @@ window.TANGO_EXAMPLES = {
     "page": 272
   },
   "t1508": {
-    "ja": "彼のねらいが何だかわかってきた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "118273",
-    "author": "bunbuku",
-    "vi": "Tôi bắt đầu thấy những gì ông đã nhận được."
+    "ja": "何だか今日は体がだるい。",
+    "vi": "Không hiểu sao hôm nay tôi thấy cơ thể uể oải.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1509": {
     "ja": "なにしろ、独り者で。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "199101",
     "author": "",
-    "vi": "Tôi vẫn còn độc thân."
+    "vi": "Dù sao thì tôi cũng còn độc thân mà."
   },
   "t1510": {
     "ja": "何とも言えない気持ちになった。",
     "vi": "Tôi có một cảm xúc khó diễn tả.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1511": {
     "ja": "この件、どうかよろしくお願いいたします。",
@@ -13233,17 +13039,17 @@ window.TANGO_EXAMPLES = {
   },
   "t1512": {
     "ja": "私はどうにか一人でやっていける。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "159341",
     "author": "",
-    "vi": "Tôi tự lo được."
+    "vi": "Tôi vẫn có thể xoay xở sống một mình."
   },
   "t1513": {
     "ja": "彼はどうしても言葉が出なかった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "111727",
     "author": "",
-    "vi": "Anh ta không nghe được lời nói."
+    "vi": "Anh ấy cố thế nào cũng không thốt ra được lời nào."
   },
   "t1514": {
     "ja": "うちのチームなんか、どうせ勝てない。",
@@ -13265,17 +13071,17 @@ window.TANGO_EXAMPLES = {
   },
   "x1516-1": {
     "ja": "ともかく、君の知ったことではない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "199779",
     "author": "",
-    "vi": "Dù sao đi nữa, đó không phải là việc của anh."
+    "vi": "Dù sao đi nữa, đó cũng không phải chuyện của cậu."
   },
   "x1516-2": {
     "ja": "とりあえずこれをやってしまおう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "199704",
     "author": "bunbuku",
-    "vi": "Hãy làm việc này đầu tiên."
+    "vi": "Trước mắt, hãy làm xong việc này đã."
   },
   "t1517": {
     "ja": "今の日本語力では、とても日本で就職できない。",
@@ -13291,113 +13097,105 @@ window.TANGO_EXAMPLES = {
   },
   "x1518-1": {
     "ja": "彼女が恥ずかしがりやなので、なおいっそう好きです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "95290",
     "author": "",
-    "vi": "Tôi thích cô ấy vì sự nhút nhát của cô ấy."
+    "vi": "Tôi càng thích cô ấy hơn vì cô ấy hay ngại ngùng."
   },
   "t1519": {
     "ja": "いかに成功に近くても失敗は失敗。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "229278",
     "author": "",
-    "vi": "Một vụ bắn hụt cũng bằng một dặm."
+    "vi": "Dù gần thành công đến mức nào, thất bại vẫn là thất bại."
   },
   "t1520": {
     "ja": "いかにもビルのやりそうなことだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "229281",
     "author": "small_snow",
-    "vi": "Đó là Bill."
+    "vi": "Đúng là chuyện mà Bill có thể làm."
   },
   "t1521": {
     "ja": "それで船長は彼の世話をしました。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205724",
     "author": "",
-    "vi": "Vì vậy, thuyền trưởng đã chăm sóc cho anh ta."
+    "vi": "Vì vậy, thuyền trưởng đã chăm sóc anh ấy."
   },
   "x1521-1": {
     "ja": "そのため大勢の人が亡くなった。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "212984",
     "author": "",
-    "vi": "Vậy nên có nhiều người đã qua đời."
+    "vi": "Vì thế, rất nhiều người đã thiệt mạng."
   },
   "x1521-2": {
-    "ja": "その結果は彼を満足させるだろう。",
-    "source": "Tatoeba · dịch máy",
-    "id": "211113",
-    "author": "",
-    "vi": "Kết quả sẽ làm ông thỏa mãn."
+    "ja": "毎日練習した。その結果、試験に合格できた。",
+    "vi": "Tôi luyện tập mỗi ngày. Kết quả là tôi đã thi đỗ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1521-3": {
-    "ja": "本当に好き嫌いが激しいんだから。",
-    "source": "Tatoeba · dịch máy",
-    "id": "81528",
-    "author": "bunbuku",
-    "vi": "Anh có quá nhiều sở thích và không thích."
+    "ja": "明日は早い。だから、今日はもう寝よう。",
+    "vi": "Ngày mai phải dậy sớm. Vì vậy, hôm nay hãy đi ngủ thôi.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1522": {
     "ja": "そこで私は自分の計画を断念した。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "213718",
     "author": "",
-    "vi": "Vì thế tôi từ bỏ kế hoạch của mình."
+    "vi": "Vì thế tôi đã từ bỏ kế hoạch của mình."
   },
   "t1523": {
-    "ja": "するとあなたは幸せでしょう。",
-    "source": "Tatoeba · dịch máy",
-    "id": "214097",
-    "author": "",
-    "vi": "Rồi con sẽ hạnh phúc."
+    "ja": "ドアを開けた。すると、猫が飛び出してきた。",
+    "vi": "Tôi mở cửa. Ngay lúc đó, một con mèo nhảy ra ngoài.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1524": {
     "ja": "なぜなら新聞記者だったからです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "199225",
     "author": "",
-    "vi": "Bởi vì tôi là phóng viên báo chí."
+    "vi": "Bởi vì tôi từng là phóng viên báo chí."
   },
   "x1524-1": {
     "ja": "今日は早く帰る。なぜかというと、明日試験があるからだ。",
     "vi": "Hôm nay tôi về sớm vì ngày mai có kỳ thi.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1525": {
     "ja": "というのも、以前彼に会ったことがあったからだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "201766",
     "author": "",
-    "vi": "Như tôi đã thấy trước đây."
+    "vi": "Đó là vì trước đây tôi đã từng gặp anh ấy."
   },
   "x1525-1": {
-    "ja": "彼が忙しかったというのは本当だ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "119483",
-    "author": "",
-    "vi": "Rằng ông ấy rất bận rộn là đúng."
+    "ja": "今日は出かけない。というのは、明日試験があるからだ。",
+    "vi": "Hôm nay tôi không ra ngoài. Lý do là ngày mai có kỳ thi.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1526": {
     "ja": "つまり、父は母より２歳年上です。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "202532",
     "author": "",
-    "vi": "Có nghĩa là cha lớn hơn mẹ hai tuổi."
+    "vi": "Nói cách khác, bố tôi hơn mẹ tôi hai tuổi."
   },
   "x1526-1": {
     "ja": "すなわち彼はそれをしたくないのだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "214578",
     "author": "",
-    "vi": "Nói cách khác, anh ta không muốn làm thế."
+    "vi": "Tức là anh ấy không muốn làm việc đó."
   },
   "x1526-2": {
     "ja": "要するに彼は何にでも飽きるのだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "78816",
     "author": "",
-    "vi": "Nói cách khác, hắn làm hỏng mọi thứ."
+    "vi": "Tóm lại, anh ấy dễ chán mọi thứ."
   },
   "t1527": {
     "ja": "弟はゲームが大好きで、いわゆるオタクだ。",
@@ -13406,201 +13204,187 @@ window.TANGO_EXAMPLES = {
     "page": 276
   },
   "t1528": {
-    "ja": "氷はとても厚く、その上を歩けた。",
-    "source": "Tatoeba · dịch máy",
-    "id": "85388",
-    "author": "",
-    "vi": "Băng quá dày để bước đi."
+    "ja": "この部屋は広い。その上、日当たりもいい。",
+    "vi": "Căn phòng này rộng rãi. Hơn nữa, còn có nhiều ánh nắng.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1528-1": {
     "ja": "それに、みんなに仲間もできるしね。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205709",
     "author": "",
-    "vi": "Và, chúng ta có được công ty của nhau."
+    "vi": "Thêm vào đó, mọi người cũng sẽ có bạn bè nữa."
   },
   "t1529": {
     "ja": "そればかりか、会社の直営店の商品は、たいていよその店より高価だったのです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205522",
     "author": "",
-    "vi": "Và không chỉ thế, hàng hóa trong cửa hàng của công ty thường đắt hơn những nơi khác."
+    "vi": "Không chỉ vậy, hàng hóa tại các cửa hàng do công ty trực tiếp quản lý thường đắt hơn những cửa hàng khác."
   },
   "x1529-1": {
     "ja": "彼は英語が話せる。そればかりでなく日本語も上手だ。",
     "vi": "Anh ấy nói được tiếng Anh, hơn nữa còn giỏi tiếng Nhật.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1530": {
     "ja": "自分でそれをせよ、しかも直ちに。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "149970",
     "author": "",
-    "vi": "Tự làm và làm ngay đi."
+    "vi": "Hãy tự làm việc đó, hơn nữa phải làm ngay lập tức."
   },
   "t1531": {
-    "ja": "何よ！またその子の肩を持つ気！？",
-    "source": "Tatoeba · dịch máy",
-    "id": "75451",
-    "author": "fcbond",
-    "vi": "Anh lại về phe cô ấy nữa sao?"
+    "ja": "この講座では文法を学ぶ。また、会話の練習も行う。",
+    "vi": "Trong khóa học này, chúng ta học ngữ pháp. Ngoài ra, còn luyện hội thoại.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1532": {
     "ja": "英語は簡単でない、しかし面白い。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "189135",
     "author": "bunbuku",
-    "vi": "Tiếng Anh không dễ dàng, nhưng thú vị."
+    "vi": "Tiếng Anh không dễ, nhưng rất thú vị."
   },
   "x1532-1": {
     "ja": "彼は自慢するけれども、臆病者だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "104787",
     "author": "",
-    "vi": "Với tất cả sự khoe khoang, hắn là một kẻ hèn nhát."
+    "vi": "Anh ta hay khoe khoang nhưng lại nhút nhát."
   },
   "x1532-2": {
     "ja": "だがすでに、賽は投げられた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "74595",
     "author": "fcbond",
-    "vi": "Tuy nhiên, người chết đã bị quăng xuống rồi."
+    "vi": "Nhưng mọi chuyện đã được quyết định rồi."
   },
   "t1533": {
     "ja": "ところが地球の磁場はごく弱いものです。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "200873",
     "author": "",
-    "vi": "Nhưng từ trường của trái đất rất yếu."
+    "vi": "Tuy nhiên, từ trường của Trái Đất rất yếu."
   },
   "t1534": {
     "ja": "それでもやはり、彼は罰せられた。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205744",
     "author": "",
-    "vi": "Ông ấy cũng bị trừng phạt như vậy."
+    "vi": "Dù vậy, anh ta vẫn bị trừng phạt."
   },
   "t1535": {
     "ja": "大雨にもかかわらず、試合は行われた。",
     "vi": "Dù trời mưa lớn, trận đấu vẫn diễn ra.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1536": {
     "ja": "忙しい。そうはいっても、少しは休みたい。",
     "vi": "Tôi bận. Dù vậy, tôi vẫn muốn nghỉ một chút.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1536-1": {
     "ja": "彼女は歌手といってもお粗末なものだ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "90824",
     "author": "",
-    "vi": "Cô ấy là một lý do tồi cho một ca sĩ."
+    "vi": "Cô ấy tuy được gọi là ca sĩ nhưng hát khá tệ."
   },
   "t1537": {
     "ja": "初めてなの？それにしては上手だね。",
     "vi": "Đây là lần đầu sao? Vậy mà bạn làm giỏi đấy.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1538": {
-    "ja": "直美は鞄をもう一方の手に移した。",
-    "source": "Tatoeba · dịch máy",
-    "id": "125736",
-    "author": "",
-    "vi": "Na - ô - mi đổi túi từ tay này sang tay kia."
+    "ja": "兄は外で働いている。一方、弟は自宅で仕事をしている。",
+    "vi": "Anh trai làm việc bên ngoài. Trong khi đó, em trai làm việc tại nhà.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1538-1": {
     "ja": "私は貧しい、それに対して私の兄弟たちはとても裕福だ。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "153070",
     "author": "",
-    "vi": "Tôi nghèo, trong khi anh em tôi rất giàu."
+    "vi": "Tôi nghèo, trái lại các anh chị em của tôi rất giàu có."
   },
   "t1539": {
-    "ja": "彼女はその本をただ同然で買った。",
-    "source": "Tatoeba · dịch máy",
-    "id": "92294",
-    "author": "",
-    "vi": "Cô ấy mua cuốn sách mà không có gì."
+    "ja": "参加してもいい。ただ、事前に申し込む必要がある。",
+    "vi": "Bạn có thể tham gia. Có điều, bạn phải đăng ký trước.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1540": {
     "ja": "参加は無料です。ただし、予約が必要です。",
     "vi": "Tham gia miễn phí. Tuy nhiên, cần đặt trước.",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "x1540-1": {
-    "ja": "彼が娘を自慢するのはもっともだ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "119452",
-    "author": "",
-    "vi": "Ông rất có thể hãnh diện về con gái mình."
+    "ja": "この道は近い。もっとも、夜は少し危険だ。",
+    "vi": "Con đường này gần. Tuy nhiên, vào ban đêm thì hơi nguy hiểm.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1541": {
-    "ja": "私の祖父は８０歳でなお活発的だ。",
-    "source": "Tatoeba · dịch máy",
-    "id": "163179",
-    "author": "mookeee",
-    "vi": "Ông nội tôi vẫn còn hoạt động lúc 80 tuổi."
+    "ja": "受付は午後5時までです。なお、土日は休みです。",
+    "vi": "Quầy tiếp nhận làm việc đến 5 giờ chiều. Ngoài ra, thứ Bảy và Chủ nhật nghỉ.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1542": {
     "ja": "今は彼らは小型車または中型車を好む。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "172631",
     "author": "",
-    "vi": "Bây giờ họ thích những chiếc xe nhỏ hay cỡ trung."
+    "vi": "Hiện tại họ thích xe cỡ nhỏ hoặc xe cỡ trung."
   },
   "x1542-1": {
-    "ja": "明日あるいは晴れるかもしれない。",
-    "source": "Tatoeba · dịch máy",
-    "id": "80630",
-    "author": "",
-    "vi": "Có thể ngày mai sẽ ổn thôi."
+    "ja": "会議には電車、あるいはバスで来てください。",
+    "vi": "Hãy đến cuộc họp bằng tàu điện hoặc xe buýt.",
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1543": {
     "ja": "君のコップ？それとも妹のコップ？",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "178542",
     "author": "",
-    "vi": "Đây là ly của anh hay của em gái anh?"
+    "vi": "Đây là cốc của bạn hay cốc của em gái bạn?"
   },
   "t1544": {
     "ja": "ところで、明日の予定は何ですか。",
     "vi": "Nhân tiện, lịch ngày mai của bạn là gì?",
-    "source": "Ví dụ luyện tập"
+    "source": "Ví dụ luyện tập (đã rà soát)"
   },
   "t1545": {
     "ja": "さて次の話題に移ることにしよう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "216758",
     "author": "Yassan",
-    "vi": "Hãy nói về chủ đề tiếp theo."
+    "vi": "Nào, chúng ta hãy chuyển sang chủ đề tiếp theo."
   },
   "t1546": {
     "ja": "それでは音楽をお楽しみください。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205764",
     "author": "",
-    "vi": "Bây giờ hãy để tôi giải trí với âm nhạc."
+    "vi": "Bây giờ, xin mời quý vị thưởng thức âm nhạc."
   },
   "x1546-1": {
     "ja": "いや、それなら僕がやってみよう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "228508",
     "author": "",
-    "vi": "Không, vậy thì tôi sẽ thử."
+    "vi": "À, nếu vậy thì để tôi thử làm xem sao."
   },
   "x1546-2": {
     "ja": "それじゃ、彼の顔が立たない。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "205823",
     "author": "Fukuko",
-    "vi": "Điều đó sẽ khiến hắn không thể giữ thể diện."
+    "vi": "Thế thì anh ấy sẽ mất mặt."
   },
   "x1546-3": {
     "ja": "では２時間後にここを出発しよう。",
-    "source": "Tatoeba · dịch máy",
+    "source": "Tatoeba · dịch Việt đã rà soát",
     "id": "202150",
     "author": "",
-    "vi": "Chúng ta sẽ bắt đầu ở đây trong 2 giờ nữa."
+    "vi": "Vậy thì hai tiếng nữa chúng ta sẽ xuất phát từ đây nhé."
   }
 };

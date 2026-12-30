@@ -760,6 +760,33 @@
   window.addEventListener('focus', synchronize);
   document.addEventListener('visibilitychange', synchronize);
   setInterval(() => { if (!document.hidden) synchronize(); }, 20000);
+
+  // Let an already open tab detect a new release without discarding study progress.
+  const refreshBuild = $('refresh-build');
+  const currentBuild = document.querySelector('meta[name="study-build"]').content;
+  async function checkForUpdate() {
+    if (localFile || document.hidden || !navigator.onLine || !refreshBuild.hidden) return;
+    try {
+      const response = await fetch(location.pathname, { cache: 'no-store' });
+      if (!response.ok) return;
+      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const nextBuild = page.querySelector('meta[name="study-build"]')?.content;
+      if (nextBuild && nextBuild !== currentBuild) refreshBuild.hidden = false;
+    } catch {
+      // A temporary network failure should not interrupt study.
+    }
+  }
+  refreshBuild.addEventListener('click', async () => {
+    refreshBuild.disabled = true;
+    await synchronize(true);
+    location.reload();
+  });
+  if (!localFile) {
+    window.addEventListener('focus', checkForUpdate);
+    document.addEventListener('visibilitychange', checkForUpdate);
+    setInterval(checkForUpdate, 300000);
+    checkForUpdate();
+  }
   $('logout').addEventListener('click', async () => {
     if (!localFile) {
       if (pending.progress || running || Object.keys(pending.stars).length) await synchronize(true);

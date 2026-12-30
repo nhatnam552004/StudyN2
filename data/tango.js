@@ -2614,7 +2614,7 @@ window.TANGO_DECKS = {
         },
         {
           "id": "t189",
-          "term": "噛じる",
+          "term": "かじる（齧る）",
           "reading": "かじる",
           "han": "(GIẢO)",
           "meaning": "cắn",
@@ -8425,8 +8425,8 @@ window.TANGO_DECKS = {
         },
         {
           "id": "t613",
-          "term": "デイスプレイ",
-          "reading": "でいすぷれい",
+          "term": "ディスプレイ",
+          "reading": "でぃすぷれい",
           "han": "—",
           "meaning": "màn hình",
           "number": 613,
@@ -9402,9 +9402,9 @@ window.TANGO_DECKS = {
         },
         {
           "id": "t680",
-          "term": "起任（する）",
-          "reading": "きにん",
-          "han": "KHỞI NHẬM",
+          "term": "着任（する）",
+          "reading": "ちゃくにん",
+          "han": "TRƯỚC NHẬM",
           "meaning": "nhậm chức",
           "number": 680,
           "kind": "vocab",
@@ -10075,7 +10075,7 @@ window.TANGO_DECKS = {
           "term": "肩書き",
           "reading": "かたがき",
           "han": "KIÊN THƯ",
-          "meaning": "Địa chỉ người nhận ghi trên phong bì thư",
+          "meaning": "Chức danh, chức vụ, danh xưng",
           "number": 729,
           "kind": "vocab",
           "source": "Tango N2 - từ mở rộng"
@@ -14429,7 +14429,7 @@ window.TANGO_DECKS = {
           "term": "オーバー(する)",
           "reading": "おーばー",
           "han": "—",
-          "meaning": "Áo khoác ngoài",
+          "meaning": "Vượt quá, vượt mức dự kiến",
           "number": 1028,
           "kind": "vocab",
           "source": "Tango N2 - từ mở rộng"

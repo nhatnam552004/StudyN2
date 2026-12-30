@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Update the build token and asset query strings when publishing a new release. -->
+  <meta name="study-build" content="20261230-review1">
   <meta name="theme-color" content="#faf9f6">
   <meta name="description" content="Học Kanji Master và Tango 2500 N2 theo chương bằng flashcard.">
   <title>Study N2 · Flashcards</title>
@@ -13,12 +15,12 @@
       document.documentElement.dataset.mode = 'light';
     }
   </script>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="data/cards.js"></script>
-  <script defer src="data/tango.js"></script>
-  <script defer src="data/kanji-examples.js"></script>
-  <script defer src="data/tango-examples.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20261230-review1">
+  <script defer src="data/cards.js?v=20261230-review1"></script>
+  <script defer src="data/tango.js?v=20261230-review1"></script>
+  <script defer src="data/kanji-examples.js?v=20261230-review1"></script>
+  <script defer src="data/tango-examples.js?v=20261230-review1"></script>
+  <script defer src="app.js?v=20261230-review1"></script>
 </head>
 <body>
   <div id="storage-warning" role="alert" hidden>Không lưu được trên trình duyệt này. Tiến độ có thể mất khi đóng trang.</div>
@@ -95,6 +97,7 @@
           <button type="button" id="sync" title="Đồng bộ ngay" aria-live="polite">Đang kết nối…</button>
           <button id="logout" type="button" title="nam">Đăng xuất</button>
         </div>
+        <button id="refresh-build" type="button" hidden>Có bản mới · Tải lại</button>
         <div id="card-status" role="status"></div>
         <div class="card-stage">
           <div id="flashcard" class="flashcard" role="button" tabindex="0" aria-label="Lật thẻ">
